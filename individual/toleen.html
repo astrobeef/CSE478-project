@@ -5,10 +5,65 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Toleen | Data Visualization Project</title>
     <link rel="stylesheet" href="../global.css">
+    <link rel="stylesheet" href="./toleen.css">
     <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
 <body>
+    <main id="detainer-story" class="detainer-story">
+        <noscript>This visualization requires JavaScript. Its source tables are available in the data folder.</noscript>
+        <p class="load-status" role="status">Loading local detainer data…</p>
 
+        <div class="story-layout" hidden>
+            <aside class="year-overview" aria-label="Fiscal year overview">
+                <p class="overview-label">2003</p>
+                <svg viewBox="0 0 24 440" aria-hidden="true"></svg>
+                <p class="overview-label">2025</p>
+            </aside>
+
+            <!-- D3 fills the timeline with fiscal years, paragraphs, and their source links. -->
+            <div class="timeline" aria-label="History by fiscal year"></div>
+
+            <section class="map-panel" aria-labelledby="map-title">
+                <h1 id="map-title">
+                    <span>Number of detainers sent in the United States in </span><span class="title-year"></span>
+                </h1>
+                <div class="map-summary">
+                    <p class="fiscal-period"></p>
+                    <p class="national-summary"><strong></strong><span> recorded requests nationally</span></p>
+                </div>
+
+                <div class="map-body">
+                    <svg class="map-svg" viewBox="0 0 820 450" role="group" aria-label="Detainer requests by receiving agency state"></svg>
+                    <div class="map-legend">
+                        <h2>Detainer requests</h2>
+                        <div class="legend-bands"></div>
+                        <p class="legend-missing">
+                            <span class="missing-swatch"></span>
+                            <span>No published row</span>
+                        </p>
+                    </div>
+                </div>
+
+                <p class="visual-description">Selected immigration milestones provide context for annual detainer requests.</p>
+                <div class="data-notes">
+                    <p class="coverage-note"></p>
+                    <p class="early-coverage-note"></p>
+                </div>
+                <p class="data-links">
+                    <a href="https://tracreports.org/phptools/immigration/newdetain/" target="_blank" rel="noopener">TRAC data</a>
+                    <span> · Notification-only notices excluded</span>
+                </p>
+            </section>
+        </div>
+
+        <div class="state-tooltip" id="state-tooltip" role="tooltip" hidden>
+            <strong class="tooltip-state"></strong>
+            <span class="tooltip-year"></span>
+            <strong class="tooltip-value"></strong>
+            <span class="tooltip-description"></span>
+        </div>
+        <p class="sr-only live-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    </main>
     <script src="./toleen.js"></script>
 </body>
 </html>
