@@ -13,10 +13,10 @@
 <body>
     <main>
         <!-- Preview control. The shared page will use its map and timeline. -->
-        <label for="preview-state">State</label>
+        <h1>Arrest episodes in April 2026</h1>
+        <label for="preview-state">Location</label>
         <select id="preview-state" disabled>
-            <option value="">Select a state</option>
-            <option value="Vermont">Vermont</option>
+            <option value="">United States</option>
         </select>
 
         <section id="arrest-sankey" aria-label="Arrest episodes by detention match, first facility and stay outcome" hidden>
@@ -25,8 +25,6 @@
                     <svg viewBox="0 0 1080 365" role="group"></svg>
                 </div>
                 <div class="flow-control" hidden>
-                    <span>One dot per arrest episode</span>
-                    <button type="button">Play flow</button>
                     <input type="range" min="0" max="1000" value="0" aria-label="Progress along arrest paths">
                 </div>
                 <p class="detail" role="status"></p>
@@ -34,29 +32,29 @@
         </section>
     </main>
     <script>
+        // Preview data only. The shared page can pass its own rows to updateArrestSankey.
         const previewState = document.querySelector("#preview-state");
         let previewData;
-        document.addEventListener("DOMContentLoaded", () => { previewState.disabled = false; });
-        previewState.addEventListener("change", async () => {
-            if (!previewState.value) {
-                updateArrestSankey([], null, "2026-04");
-                return;
-            }
+        document.addEventListener("DOMContentLoaded", () => {
+            for (const state of window.arrestSankeyStates) previewState.add(new Option(state, state));
+            previewState.disabled = false;
+            previewState.addEventListener("change", renderPreview);
+            renderPreview();
+        });
+        async function renderPreview() {
             try {
-                previewData ??= d3.csv("../data/vermont-april-2026.csv");
+                previewData ??= d3.csv("../data/brian-data/arrest-episodes-2026-04.csv");
                 const rows = await previewData;
                 updateArrestSankey(rows, previewState.value, "2026-04");
             } catch (error) {
                 previewData = null;
-                if (previewState.value) {
-                    const chart = document.querySelector("#arrest-sankey");
-                    chart.hidden = false;
-                    chart.querySelector(".chart-scroll").hidden = true;
-                    chart.querySelector(".detail").textContent = "Could not load the pilot CSV.";
-                }
+                const chart = document.querySelector("#arrest-sankey");
+                chart.hidden = false;
+                chart.querySelector(".chart-scroll").hidden = true;
+                chart.querySelector(".detail").textContent = "Could not load the April 2026 CSV.";
                 console.error(error);
             }
-        });
+        }
     </script>
 </body>
 </html>

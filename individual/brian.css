@@ -32,7 +32,7 @@
 }
 
 #arrest-sankey .band {
-    opacity: .43;
+    opacity: .24;
     cursor: pointer;
 }
 
@@ -90,7 +90,6 @@
 }
 
 #arrest-sankey .episode-dot {
-    fill: #183e37;
     stroke: white;
     stroke-width: 1.35;
     cursor: pointer;
@@ -98,7 +97,6 @@
 
 #arrest-sankey .episode-dot.selected,
 #arrest-sankey .episode-dot:focus-visible {
-    fill: #ffda79;
-    stroke: #183e37;
+    stroke: #142531;
     stroke-width: 2;
 }
