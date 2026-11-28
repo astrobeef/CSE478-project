@@ -1,0 +1,104 @@
+#arrest-sankey {
+    font-family: "Source Sans 3", "Segoe UI", sans-serif;
+    color: #203731;
+    max-width: 1080px;
+}
+
+#arrest-sankey .chart-scroll {
+    overflow-x: auto;
+}
+
+#arrest-sankey svg {
+    display: block;
+    width: 100%;
+    min-width: 850px;
+}
+
+#arrest-sankey .stage {
+    font-weight: 650;
+    fill: #345449;
+    font-size: 15px;
+}
+
+#arrest-sankey .node-label {
+    font-size: 13px;
+    font-weight: 600;
+    fill: #18392f;
+    paint-order: stroke;
+    stroke: white;
+    stroke-width: 4px;
+    stroke-linejoin: round;
+    pointer-events: none;
+}
+
+#arrest-sankey .band {
+    opacity: .43;
+    cursor: pointer;
+}
+
+#arrest-sankey .band:hover,
+#arrest-sankey .band:focus {
+    opacity: .92;
+    outline: none;
+}
+
+#arrest-sankey .detail {
+    margin: 0;
+    font-size: .94rem;
+}
+
+#arrest-sankey.has-episodes {
+    min-height: 195vh;
+}
+
+#arrest-sankey .chart-frame {
+    position: sticky;
+    top: 0;
+    padding: 12px 0;
+    background: white;
+}
+
+#arrest-sankey .flow-control:not([hidden]) {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 6px 14px;
+    font-size: .9rem;
+}
+
+#arrest-sankey .flow-control input {
+    width: min(230px, 80vw);
+    accent-color: #315e51;
+}
+
+#arrest-sankey .detail {
+    min-height: 2.6em;
+    padding: 4px 14px;
+}
+
+#arrest-sankey .episode-route {
+    fill: none;
+    stroke: #174e47;
+    stroke-width: 2;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#arrest-sankey .episode-route.traced {
+    opacity: 1;
+}
+
+#arrest-sankey .episode-dot {
+    fill: #183e37;
+    stroke: white;
+    stroke-width: 1.35;
+    cursor: pointer;
+}
+
+#arrest-sankey .episode-dot.selected,
+#arrest-sankey .episode-dot:focus-visible {
+    fill: #ffda79;
+    stroke: #183e37;
+    stroke-width: 2;
+}

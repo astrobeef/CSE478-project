@@ -1,0 +1,503 @@
+/* Keep chapter styles scoped so this folder can be integrated into the team site. */
+body {
+    margin: 0;
+}
+
+.detainer-story {
+    --paper: #faf9f6;
+    --ink: #292325;
+    --muted: #756b6c;
+    --maroon: #651338;
+    --line: #ddd5d5;
+    --pinned-map-height: 400px;
+    min-height: 100vh;
+    padding: 38px clamp(20px, 3.5vw, 64px) 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 14px/1.65 Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.detainer-story * {
+    box-sizing: border-box;
+}
+
+.detainer-story [hidden] {
+    display: none !important;
+}
+
+.detainer-story a {
+    color: var(--maroon);
+    text-underline-offset: 4px;
+}
+
+.detainer-story :focus-visible {
+    outline: 2px solid var(--maroon);
+    outline-offset: 5px;
+}
+
+/* Only the document scrolls. The map and overview pin within this full-height grid. */
+.detainer-story .story-layout {
+    display: grid;
+    grid-template-columns: 30px minmax(215px, .75fr) minmax(0, 2.1fr);
+    align-items: start;
+    gap: clamp(18px, 2.8vw, 44px);
+    max-width: 1520px;
+    margin: 0 auto;
+}
+
+.detainer-story .year-overview {
+    position: sticky;
+    top: 38px;
+    text-align: center;
+}
+
+.detainer-story .overview-label {
+    margin: 0;
+    font-size: 9px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.detainer-story .year-overview svg {
+    display: block;
+    width: 24px;
+    height: min(68svh, 520px);
+    margin: 8px auto;
+}
+
+.detainer-story .year-overview line {
+    stroke: var(--line);
+}
+
+.detainer-story .overview-dot {
+    fill: #bcb1b2;
+}
+
+.detainer-story .event-dot {
+    fill: var(--maroon);
+}
+
+.detainer-story .overview-current {
+    fill: var(--paper);
+    stroke: var(--maroon);
+    stroke-width: 1.6px;
+}
+
+/* Empty years are compact. Annotated years retain a stable reading buffer. */
+.detainer-story .timeline {
+    min-width: 0;
+}
+
+.detainer-story .year-step {
+    position: relative;
+    min-height: 140px;
+    padding: 35px 0 30px 25px;
+    border-left: 1px solid var(--line);
+}
+
+.detainer-story .year-step.has-events {
+    min-height: 75svh;
+    padding-top: 9svh;
+    padding-bottom: 80px;
+}
+
+.detainer-story .year-step:not(.has-events) h2 {
+    margin-bottom: 0;
+}
+
+.detainer-story .year-step::before {
+    content: "";
+    position: absolute;
+    left: -3px;
+    top: 58px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #bcb1b2;
+}
+
+.detainer-story .year-step.has-events::before {
+    left: -5px;
+    top: calc(9svh + 21px);
+    width: 9px;
+    height: 9px;
+    background: var(--maroon);
+}
+
+.detainer-story .year-step.is-active::before {
+    box-shadow: 0 0 0 5px #eedce2;
+}
+
+.detainer-story .year-step h2 {
+    margin: 0 0 27px;
+    color: #b4a6aa;
+    font: normal clamp(32px, 3vw, 46px)/1.1 Georgia, "Times New Roman", serif;
+    letter-spacing: -.035em;
+}
+
+.detainer-story .year-step.is-active h2 {
+    color: var(--maroon);
+}
+
+.detainer-story .event-summary {
+    margin: 0 0 12px;
+    color: #61575a;
+    line-height: 1.85;
+}
+
+.detainer-story .event-sources {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+}
+
+.detainer-story .event-source {
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+/* The complete map panel stays in view while the timeline advances beside it. */
+.detainer-story .map-panel {
+    position: sticky;
+    top: 32px;
+    min-width: 0;
+    padding: 0 0 22px;
+    background: var(--paper);
+}
+
+.detainer-story .map-panel h1 {
+    margin: 0;
+    max-width: 900px;
+    font: normal clamp(25px, 2.5vw, 37px)/1.2 Georgia, "Times New Roman", serif;
+    letter-spacing: -.028em;
+}
+
+.detainer-story .title-year {
+    color: var(--maroon);
+    white-space: nowrap;
+}
+
+.detainer-story .map-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    padding: 17px 0 19px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+}
+
+.detainer-story .fiscal-period {
+    margin: 0;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.detainer-story .national-summary {
+    margin: 0;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.detainer-story .national-summary strong {
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--ink);
+    letter-spacing: -.04em;
+    font-variant-numeric: tabular-nums;
+}
+
+.detainer-story .map-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 115px;
+    align-items: center;
+    gap: 15px;
+    padding: 19px 0;
+}
+
+.detainer-story .map-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: calc(100svh - 320px);
+    overflow: visible;
+}
+
+.detainer-story .state {
+    stroke: var(--paper);
+    stroke-width: .7px;
+    vector-effect: non-scaling-stroke;
+}
+
+.detainer-story .state.is-highlighted {
+    stroke: var(--ink);
+    stroke-width: 1.8px;
+}
+
+.detainer-story .geography-label {
+    font-size: 12px;
+    fill: var(--muted);
+}
+
+/* Eight categorical swatches make the fixed thresholds explicit and readable. */
+.detainer-story .map-legend h2 {
+    font-size: 11px;
+    line-height: 1.4;
+    font-weight: 500;
+    margin: 0 0 13px;
+}
+
+.detainer-story .legend-bands {
+    display: grid;
+    gap: 8px;
+}
+
+.detainer-story .legend-band, .detainer-story .legend-missing {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    line-height: 1.4;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.detainer-story .legend-swatch, .detainer-story .missing-swatch {
+    display: inline-block;
+    width: 17px;
+    height: 17px;
+    flex: 0 0 17px;
+}
+
+.detainer-story .legend-missing {
+    margin: 16px 0 0;
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.detainer-story .missing-swatch {
+    background: repeating-linear-gradient(135deg, #e8e5e1 0 3px, #aaa29d 3px 4px, #e8e5e1 4px 6px);
+}
+
+.detainer-story .visual-description {
+    margin: 0 0 12px;
+    font-size: 12px;
+    color: #655b5e;
+}
+
+.detainer-story .data-notes {
+    min-height: 66px;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.detainer-story .data-notes p {
+    margin: 0 0 6px;
+}
+
+.detainer-story .data-links {
+    margin: 9px 0 0;
+    padding-top: 13px;
+    border-top: 1px solid var(--line);
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.detainer-story .state-tooltip {
+    position: fixed;
+    z-index: 10;
+    width: max-content;
+    max-width: 245px;
+    padding: 12px 16px;
+    border-radius: 3px;
+    pointer-events: none;
+    background: #292325;
+    color: #fff;
+    box-shadow: 0 5px 20px #24212118;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.detainer-story .state-tooltip strong, .detainer-story .state-tooltip span {
+    display: block;
+}
+
+.detainer-story .tooltip-state {
+    font-size: 13px;
+}
+
+.detainer-story .tooltip-value {
+    font-size: 21px;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+}
+
+.detainer-story .load-status {
+    margin: 30px 0;
+}
+
+.detainer-story .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+@media (max-width: 1050px) and (min-width: 761px) {
+    .detainer-story {
+        padding-inline: 22px;
+    }
+    .detainer-story .story-layout {
+        grid-template-columns: 24px minmax(190px, .7fr) minmax(0, 1.8fr);
+        gap: 20px;
+    }
+    .detainer-story .year-step {
+        padding-left: 18px;
+    }
+    .detainer-story .map-body {
+        grid-template-columns: minmax(0, 1fr) 100px;
+        gap: 8px;
+    }
+    .detainer-story .map-panel h1 {
+        font-size: 26px;
+    }
+    .detainer-story .event-summary {
+        font-size: 13px;
+    }
+}
+
+/* A compact pinned map leaves the lower portion of the screen for flowing years. */
+@media (max-width: 760px) {
+    .detainer-story {
+        padding: 0 16px;
+    }
+    .detainer-story .story-layout {
+        grid-template-columns: 24px minmax(0, 1fr);
+        gap: 0 16px;
+    }
+    .detainer-story .map-panel {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        top: 0;
+        z-index: 2;
+        padding: 12px 0 10px;
+        border-bottom: 1px solid var(--line);
+    }
+    .detainer-story .map-panel h1 {
+        font-size: 21px;
+        line-height: 1.17;
+    }
+    .detainer-story .map-summary {
+        padding: 7px 0;
+        margin-bottom: 0;
+        gap: 2px 10px;
+    }
+    .detainer-story .fiscal-period {
+        font-size: 9px;
+    }
+    .detainer-story .national-summary {
+        font-size: 9px;
+    }
+    .detainer-story .national-summary strong {
+        font-size: 19px;
+    }
+    .detainer-story .map-body {
+        display: block;
+        padding: 7px 0;
+    }
+    .detainer-story .map-svg {
+        height: clamp(90px, 19svh, 170px);
+        max-height: none;
+    }
+    .detainer-story .map-legend h2 {
+        margin: 3px 0 5px;
+        font-size: 9px;
+    }
+    .detainer-story .legend-bands {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 5px 6px;
+    }
+    .detainer-story .legend-band {
+        gap: 4px;
+        font-size: 9.5px;
+    }
+    .detainer-story .legend-swatch, .detainer-story .missing-swatch {
+        width: 12px;
+        height: 12px;
+        flex-basis: 12px;
+    }
+    .detainer-story .legend-missing {
+        display: inline-flex;
+        margin: 6px 0 0;
+        font-size: 8px;
+    }
+    .detainer-story .visual-description {
+        font-size: 9px;
+        line-height: 1.5;
+        margin-bottom: 6px;
+    }
+    .detainer-story .data-notes {
+        min-height: 51px;
+        font-size: 8px;
+        line-height: 1.5;
+    }
+    .detainer-story .data-notes p {
+        margin-bottom: 4px;
+    }
+    .detainer-story .data-links {
+        font-size: 8px;
+        padding-top: 5px;
+        margin-top: 3px;
+    }
+    .detainer-story .year-overview {
+        grid-column: 1;
+        grid-row: 2;
+        top: calc(var(--pinned-map-height) + 16px);
+        padding-top: 28px;
+    }
+    .detainer-story .year-overview svg {
+        height: max(90px, calc(100svh - var(--pinned-map-height) - 92px));
+        margin-block: 4px;
+    }
+    .detainer-story .overview-label {
+        font-size: 8px;
+    }
+    .detainer-story .timeline {
+        grid-column: 2;
+        grid-row: 2;
+    }
+    .detainer-story .year-step {
+        min-height: 110px;
+        padding: 30px 0 20px 20px;
+    }
+    .detainer-story .year-step.has-events {
+        min-height: 80svh;
+        padding: 30px 0 65px 20px;
+    }
+    .detainer-story .year-step::before {
+        top: 47px;
+    }
+    .detainer-story .year-step.has-events::before {
+        top: 45px;
+    }
+    .detainer-story .year-step h2 {
+        font-size: 36px;
+        margin-bottom: 22px;
+    }
+    .detainer-story .event-summary {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .detainer-story *, .detainer-story *::before {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}

@@ -3,12 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brian | Data Visualization Project</title>
+    <title>Brian | Sankey preview</title>
     <link rel="stylesheet" href="../global.css">
-    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="brian.css">
+    <script defer src="../vendor/d3.min.js"></script>
+    <script defer src="../vendor/d3-sankey.min.js"></script>
+    <script defer src="brian.js"></script>
 </head>
 <body>
+    <main>
+        <!-- Preview control. The shared page will use its map and timeline. -->
+        <label for="preview-state">State</label>
+        <select id="preview-state" disabled>
+            <option value="">Select a state</option>
+            <option value="Vermont">Vermont</option>
+        </select>
 
-    <script src="./brian.js"></script>
+        <section id="arrest-sankey" aria-label="Arrest episodes by detention match, first facility and stay outcome" hidden>
+            <div class="chart-frame">
+                <div class="chart-scroll">
+                    <svg viewBox="0 0 1080 365" role="group"></svg>
+                </div>
+                <div class="flow-control" hidden>
+                    <span>One dot per arrest episode</span>
+                    <button type="button">Play flow</button>
+                    <input type="range" min="0" max="1000" value="0" aria-label="Progress along arrest paths">
+                </div>
+                <p class="detail" role="status"></p>
+            </div>
+        </section>
+    </main>
+    <script>
+        const previewState = document.querySelector("#preview-state");
+        let previewData;
+        document.addEventListener("DOMContentLoaded", () => { previewState.disabled = false; });
+        previewState.addEventListener("change", async () => {
+            if (!previewState.value) {
+                updateArrestSankey([], null, "2026-04");
+                return;
+            }
+            try {
+                previewData ??= d3.csv("../data/vermont-april-2026.csv");
+                const rows = await previewData;
+                updateArrestSankey(rows, previewState.value, "2026-04");
+            } catch (error) {
+                previewData = null;
+                if (previewState.value) {
+                    const chart = document.querySelector("#arrest-sankey");
+                    chart.hidden = false;
+                    chart.querySelector(".chart-scroll").hidden = true;
+                    chart.querySelector(".detail").textContent = "Could not load the pilot CSV.";
+                }
+                console.error(error);
+            }
+        });
+    </script>
 </body>
 </html>

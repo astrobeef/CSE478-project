@@ -2,7 +2,7 @@
 
 */
 
-const DATA_URL = "../data/stays_by_year_state_outcome.csv";
+const DATA_URL = "../data/faith-data/stays_by_year_state_outcome.csv";
 
 //stack order, bottom to top. "other" (181 stays in the whole file) is folded into Released and the legend says "released / other" 
 const OUTCOMES = ["Deported", "Released", "Transferred"];
