@@ -6,8 +6,286 @@
     <title>Faith | Data Visualization Project</title>
     <link rel="stylesheet" href="../global.css">
     <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        /* temporary styles */
+        .viz-root{
+            color-scheme: light;
+            --surface-1: #fdfaf3;
+            --text-primary: #2b2620;
+            --text-secondary: #5c544a;
+            --text-muted: #756d61;
+            --grid: #ede7da;
+            --baseline: #cfc6b4;
+            --border: rgba(43,38,32,0.12);
+            --series-1: #2a78d6; /* deported */
+            --series-2: #eb6834; /* released/other */
+            --series-3: #1baf7a; /* transferred */
+        }
+
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif; 
+            margin: 0;
+            background: #f8f4ea;
+            color: #2b2620;
+        }
+        
+        .lc-filters select {
+            background: #fdfaf3;
+            color: #2b2620;
+            border-color: #cfc6b4;
+            font: inherit;
+            font-size: 14px;
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: 1px solid var(--baseline);
+        }
+        .lc-page {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 24px 16px 48px;
+            color-scheme: light;
+        }
+        .lc-filters {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .lc-filters label {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        #line-chart {
+            margin: 0;
+            background: var(--surface-1);
+            color: var(--text-primary);
+            border-radius: 12px;
+            padding: 20px 20px 16px;
+            border: 1px solid var(--border);
+        }
+        #line-chart h2 {
+            margin: 0 0 4px;
+            font-size: 20px;
+            line-height: 1.25;
+        }
+        #lc-subtitle {
+            margin: 0 0 12px;
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        .lc-legend {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 18px;
+            margin: 0 0 8px;
+            padding: 0;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+        .lc-legend li {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .lc-swatch {
+            width: 12px;
+            height: 12px;
+            border-radius: 3px;
+            display: inline-block;
+        }
+
+        .s1 { --c:var(--series-1); }
+        .s2 {--c: var(--series-2); }
+        .s3 {--c: var(--series-3); }
+        .lc-swatch {background: var(--c); }
+
+        #lc-plot { position: relative; }
+        #lc-plot svg {
+            width: 100%;
+            height: auto;
+            display: block; 
+        }
+
+        .lc-band {
+            fill: var(--c); 
+            fill-opacity: 0.38;
+        }
+        .lc-edge {
+            fill: none;
+            stroke: var(--c);
+            stroke-width: 2;
+            stroke-linejoin: round;
+            stroke-linecap: round; 
+        }
+        .lc-axis text {
+            fill: var(--text-muted);
+            font-size: 12px;
+            font-family: inherit; 
+        }
+        .lc-axis .domain { 
+            display: none; 
+        }
+        .lc-yaxis .tick line { 
+            stroke: var(--grid); 
+            stroke-width: 1; 
+        }
+        .lc-xaxis .tick line { stroke: var(--baseline); }
+        .lc-xaxis .domain { 
+            display: block; 
+            stroke: var(--baseline); 
+        }
+        .lc-axis-title { 
+            fill: var(--text-muted); 
+            font-size: 12px; 
+            font-family: inherit; }
+        .lc-hatch-line { 
+            stroke: var(--text-muted); 
+            stroke-width: 1; 
+            opacity: 0.55; }
+        .lc-partial { pointer-events: none; }
+        .lc-cross { 
+            stroke: var(--text-secondary); 
+            stroke-width: 1; 
+            pointer-events: none; }
+        .lc-overlay { 
+            fill: transparent; 
+            cursor: crosshair; 
+            outline: none; }
+        .lc-overlay:focus-visible { 
+            stroke: var(--text-secondary); 
+            stroke-width: 1; 
+        }
+
+        .lc-tip { 
+            position: absolute; 
+            pointer-events: none; 
+            background: var(--surface-1); 
+            border: 1px solid var(--border); 
+            border-radius: 8px; 
+            padding: 8px 10px; 
+            font-size: 12px; 
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12); 
+            min-width: 170px; 
+        }
+        .lc-tip-head { 
+            font-weight: 600; 
+            margin-bottom: 4px; 
+        }
+        .lc-tip-row, .lc-tip-total { 
+            display: flex; 
+            align-items: center; 
+            gap: 6px; 
+        }
+        .lc-tip-total { 
+            margin-top: 4px; 
+            padding-top: 4px; 
+            border-top: 1px solid var(--border); 
+        }
+        .lc-tip-key { 
+            width: 14px; 
+            height: 3px; 
+            border-radius: 2px; 
+            background: var(--c); 
+            display: inline-block; 
+        }
+        .lc-tip strong { 
+            font-size: 13px; 
+            min-width: 52px; 
+        }
+        .lc-tip-name { color: var(--text-secondary); }
+
+        .lc-note { 
+            font-size: 12px; 
+            color: var(--text-secondary); 
+            margin: 8px 0 0; 
+            line-height: 1.45; 
+        }
+        #lc-warning { 
+            font-size: 13px; 
+            color: var(--text-primary); 
+            background: var(--grid); 
+            border-radius: 6px; 
+            padding: 6px 10px; 
+            margin: 8px 0 0; 
+        }
+        #lc-warning[hidden] { display: none; }
+
+        details.lc-table { 
+            margin-top: 12px; 
+            font-size: 13px; 
+        }
+        details.lc-table summary { 
+            cursor: pointer; 
+            color: var(--text-secondary); 
+        }
+        #lc-table { 
+            max-height: 260px; 
+            overflow: auto; 
+            margin-top: 8px; 
+            border: 1px solid var(--border); 
+            border-radius: 6px; 
+        }
+        #lc-table table { 
+            border-collapse: collapse; 
+            width: 100%; 
+            font-variant-numeric: tabular-nums; 
+        }
+        #lc-table caption { 
+            text-align: left; 
+            padding: 6px 8px; 
+            color: var(--text-secondary); 
+        }
+        #lc-table th, #lc-table td { 
+            padding: 4px 8px; 
+            text-align: right; 
+            border-top: 1px solid var(--grid); 
+        }
+        #lc-table th:first-child, #lc-table td:first-child { text-align: left; }
+        #lc-table thead th { 
+            position: sticky; 
+            top: 0; 
+            background: var(--surface-1); 
+        }
+
+
+
+    </style>
 </head>
 <body>
+    <main class="lc-page">
+        <div class="lc-filters">
+            <label for="lc-state">State</label>
+            <select id="lc-state"></select>
+        </div>
+
+        <figure id="line-chart" class="viz-root">
+            <figcaption>
+                <h2 id="lc-title">How ICE detention stays ended, month by month</h2>
+                <p id="lc-subtitle">Loading data…</p>
+            </figcaption>
+            <ul class="lc-legend" id="lc-legend"></ul>
+            <div id="lc-plot"></div>
+            <p id="lc-warning" hidden></p>
+            <details class="lc-table">
+                <summary>View as table</summary>
+                <div id="lc-table"></div>
+            </details>
+            <p class="lc-note">
+                Each month counts the detention stays that ended that month. A state means the state of the
+                facility where the stay ended, not where the person was arrested or lives. People still in
+                detention are not counted yet. The newest month is incomplete (the data stops in early August),
+                so it is hatched instead of drawn; hover it to see its count. "Released / other" includes a very
+                small number of other outcomes.
+            </p>
+            <p class="lc-note">
+                Source: Deportation Data Project, ICE detention stays (government data provided by ICE in response to a
+                FOIA request, processed by the Deportation Data Project), deportationdata.org/data/processed/ice.
+            </p>
+        </figure>
+    </main>
 
     <script src="./faith.js"></script>
 </body>
