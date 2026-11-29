@@ -1,14 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shelby | Data Visualization Project</title>
-    <link rel="stylesheet" href="../global.css">
-    <script src="https://d3js.org/d3.v7.min.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who is being arrested</title>
+  <link rel="stylesheet" href="../global.css">
+  <link rel="stylesheet" href="shelby.css">
 </head>
 <body>
 
-    <script src="./shelby.js"></script>
+  <section class="nationality-story" id="nc-panel" aria-labelledby="nc-title">
+    <div class="nc-inner">
+      <h2 id="nc-title">Who is being arrested in <span class="title-year" id="nc-title-year">2026</span>?</h2>
+      <div class="nc-summary">
+        <p class="nc-period" id="nc-period">All states</p>
+        <p class="nc-total"><strong id="nc-total">–</strong> arrests</p>
+      </div>
+      <p class="visual-description" id="nc-subtitle">Loading…</p>
+      <div class="nc-controls">
+        <label>State <select id="nc-state"></select></label>
+        <div id="nc-years" role="group" aria-label="Year"></div>
+        <button type="button" id="nc-play">Play years</button>
+        <div id="nc-metric" role="group" aria-label="Measure">
+          <button type="button" class="nc-btn" data-metric="count" aria-pressed="true">Arrests</button>
+          <button type="button" class="nc-btn" data-metric="share" aria-pressed="false">Share of arrests</button>
+        </div>
+      </div>
+      <div id="nc-plot"></div>
+      <p id="nc-warning" hidden></p>
+      <p class="nc-note">Each bar counts ICE arrests by the country of citizenship ICE recorded. One person can be arrested more than once. These are counts, not rates, so countries with larger U.S. populations will rank higher. The chart shows who was arrested, not why. Source: ICE arrest records obtained by the Deportation Data Project.</p>
+      <details class="nc-details"><summary>Data table</summary><div id="nc-table"></div></details>
+    </div>
+  </section>
+
+  <script src="../vendor/d3.min.js"></script>
+  <script src="../data/shelby-data/nationality_data.js"></script>
+  <script src="shelby.js"></script>
 </body>
 </html>
