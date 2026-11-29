@@ -1,4 +1,3 @@
-/* Nationality chapter. Scoped like the detainer chapter so both can live on the team site. */
 .nationality-story {
     --paper: #faf9f6;
     --ink: #292325;
@@ -137,6 +136,65 @@
     color: var(--maroon);
 }
 
+/* Criminal history filter (also the legend) */
+.nationality-story .nc-crimrow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    margin: 6px 0 4px;
+}
+
+.nationality-story .nc-crimlabel {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.nationality-story #nc-crim {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.nationality-story .nc-cat {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font: inherit;
+    font-size: 11px;
+    padding: 5px 11px;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.nationality-story .nc-cat:hover {
+    border-color: var(--maroon);
+}
+
+.nationality-story .nc-cat[aria-pressed="true"] {
+    border-color: var(--maroon);
+    background: var(--maroon-soft);
+    color: var(--ink);
+}
+
+.nationality-story .nc-cat[aria-pressed="false"] .nc-sw {
+    opacity: .3;
+}
+
+.nationality-story .nc-sw {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+}
+
+.nationality-story .nc-cat-n {
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+}
+
 /* Chart */
 .nationality-story #nc-plot {
     position: relative;
@@ -174,12 +232,19 @@
     fill: var(--ink);
 }
 
+/* Criminal history segments: dark to light, ICE's three categories in order */
 .nationality-story .nc-bar {
-    fill: var(--maroon);
+    stroke: var(--paper);
+    stroke-width: 1px;
 }
 
+.nationality-story .nc-c0 { fill: #651338; }
+.nationality-story .nc-c1 { fill: #a85a7e; }
+.nationality-story .nc-c2 { fill: #d3a9bc; }
+.nationality-story .nc-c3 { fill: #bcb1b2; }
+
 .nationality-story .nc-row:hover .nc-bar {
-    fill: #8a2c58;
+    opacity: .82;
 }
 
 .nationality-story .nc-val {

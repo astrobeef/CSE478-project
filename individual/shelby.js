@@ -37,36 +37,44 @@ function ncNormalizeState(input) {
 function ncStateName(s) { return s === "ALL" ? "All states" : s; }
 function ncSum(arr, from, to) { let t = 0; for (let i = from; i <= to; i++) t += arr[i]; return t; }
 
-// rows: [{year, month, state, citizenship, count}] -> monthly arrays per state and country
+const NC_CAT_ORDER = ["Convicted criminal", "Pending criminal charges", "Other immigration violator"];
+
+// rows: [{year, month, state, citizenship, criminality, count}] -> monthly arrays per state, category and country
 function ncBuildIndex(rows, dropLast) {
   let minKey = Infinity, maxKey = -Infinity;
   const ok = r => r && Number.isFinite(r.year) && Number.isFinite(r.month) && Number.isFinite(r.count);
+  const catSet = new Set();
   for (const r of rows) {
     if (!ok(r)) continue;
     const k = r.year * 12 + r.month - 1;
     if (k < minKey) minKey = k;
     if (k > maxKey) maxKey = k;
+    catSet.add(r.criminality || "Not recorded");
   }
   if (!Number.isFinite(minKey)) return null;
   if (dropLast && maxKey > minKey) maxKey -= 1;
+  const cats = NC_CAT_ORDER.filter(c => catSet.has(c))
+    .concat(Array.from(catSet).filter(c => !NC_CAT_ORDER.includes(c)).sort());
   const n = maxKey - minKey + 1;
   const byState = new Map();
-  const ensure = code => {
-    if (!byState.has(code)) byState.set(code, { total: new Float64Array(n), countries: new Map() });
-    return byState.get(code);
+  const slot = (code, cat) => {
+    if (!byState.has(code)) byState.set(code, { cats: new Map() });
+    const st = byState.get(code);
+    if (!st.cats.has(cat)) st.cats.set(cat, { total: new Float64Array(n), countries: new Map() });
+    return st.cats.get(cat);
   };
-  const add = (st, country, i, c) => {
-    st.total[i] += c;
-    if (!st.countries.has(country)) st.countries.set(country, new Float64Array(n));
-    st.countries.get(country)[i] += c;
+  const add = (cs, country, i, c) => {
+    cs.total[i] += c;
+    if (!cs.countries.has(country)) cs.countries.set(country, new Float64Array(n));
+    cs.countries.get(country)[i] += c;
   };
   for (const r of rows) {
     if (!ok(r)) continue;
     const k = r.year * 12 + r.month - 1;
     if (k < minKey || k > maxKey) continue;
-    const i = k - minKey;
-    add(ensure(r.state), r.citizenship, i, r.count);
-    add(ensure("ALL"), r.citizenship, i, r.count);
+    const i = k - minKey, cat = r.criminality || "Not recorded";
+    add(slot(r.state, cat), r.citizenship, i, r.count);
+    add(slot("ALL", cat), r.citizenship, i, r.count);
   }
   const years = [];
   for (let y = Math.floor(minKey / 12); y <= Math.floor(maxKey / 12); y++) {
@@ -74,7 +82,22 @@ function ncBuildIndex(rows, dropLast) {
     years.push({ year: y, from: a - minKey, to: b - minKey,
       firstMonth: a - y * 12 + 1, lastMonth: b - y * 12 + 1, partial: (b - a + 1) < 12 });
   }
-  return { byState, minKey, maxKey, n, years };
+  return { byState, cats, minKey, maxKey, n, years };
+}
+
+// Sums over the selected criminality categories `sel` (an array of category names)
+function ncTotalSum(st, sel, from, to) {
+  let t = 0;
+  for (const c of sel) { const cs = st.cats.get(c); if (cs) t += ncSum(cs.total, from, to); }
+  return t;
+}
+function ncCountrySum(st, name, sel, from, to) {
+  let t = 0;
+  for (const c of sel) {
+    const cs = st.cats.get(c), arr = cs && cs.countries.get(name);
+    if (arr) t += ncSum(arr, from, to);
+  }
+  return t;
 }
 
 function ncYearLabel(yr) {
@@ -84,22 +107,30 @@ function ncYearLabel(yr) {
 }
 
 // Rows for one state and year, with the comparison period (same months of the year before).
-function ncSnapshot(index, state, yi, topN) {
+// `sel` = criminality categories to include (default: all). Each row also carries `parts` for the stacked bar.
+function ncSnapshot(index, state, yi, topN, sel) {
+  sel = index.cats.filter(c => !sel || sel.includes(c));
   const yr = index.years[yi];
   const st = index.byState.get(state);
-  const snap = { state, yr, total: 0, rows: [], other: null, cmp: null };
+  const snap = { state, yr, sel, total: 0, rows: [], other: null, cmp: null,
+    catTotals: index.cats.map(c => ({ cat: c, count: 0 })) };
   if (!st) return snap;
-  snap.total = ncSum(st.total, yr.from, yr.to);
+  snap.catTotals = index.cats.map(c => ({ cat: c, count: ncTotalSum(st, [c], yr.from, yr.to) }));
+  snap.total = ncTotalSum(st, sel, yr.from, yr.to);
   if (yi > 0 && index.years[yi - 1].year === yr.year - 1) {
     const from = (yr.year - 1) * 12 + yr.firstMonth - 1 - index.minKey;
     const to = (yr.year - 1) * 12 + yr.lastMonth - 1 - index.minKey;
-    if (from >= 0) snap.cmp = { year: yr.year - 1, from, to, total: ncSum(st.total, from, to), sameMonths: yr.partial };
+    if (from >= 0) snap.cmp = { year: yr.year - 1, from, to, total: ncTotalSum(st, sel, from, to), sameMonths: yr.partial };
   }
   const cmp = snap.cmp;
+  const names = new Set();
+  for (const c of sel) {
+    const cs = st.cats.get(c);
+    if (cs) for (const k of cs.countries.keys()) if (k !== NC_OTHER) names.add(k);
+  }
   const list = [];
-  for (const [name, arr] of st.countries) {
-    if (name === NC_OTHER) continue;
-    const c = ncSum(arr, yr.from, yr.to);
+  for (const name of names) {
+    const c = ncCountrySum(st, name, sel, yr.from, yr.to);
     if (c > 0) list.push({ name, count: c });
   }
   list.sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
@@ -108,28 +139,29 @@ function ncSnapshot(index, state, yi, topN) {
   for (const r of top) {
     r.share = snap.total ? r.count / snap.total : 0;
     topSum += r.count;
+    r.parts = sel.map(cat => ({ cat, ci: index.cats.indexOf(cat), count: ncCountrySum(st, r.name, [cat], yr.from, yr.to) }));
     if (cmp) {
-      r.prevCount = ncSum(st.countries.get(r.name), cmp.from, cmp.to);
+      r.prevCount = ncCountrySum(st, r.name, sel, cmp.from, cmp.to);
       r.prevShare = cmp.total ? r.prevCount / cmp.total : 0;
       topPrev += r.prevCount;
     }
   }
   snap.rows = top;
   if (snap.total > 0 && snap.total - topSum > 0) {
-    const o = { name: NC_OTHER, count: snap.total - topSum, share: (snap.total - topSum) / snap.total, isOther: true };
+    const o = { name: NC_OTHER, count: snap.total - topSum, share: (snap.total - topSum) / snap.total, isOther: true, parts: [] };
     if (cmp) { o.prevCount = cmp.total - topPrev; o.prevShare = cmp.total ? o.prevCount / cmp.total : 0; }
     snap.other = o;
   }
   return snap;
 }
 
-// One value per year for the sparkline (count or share of that year's arrests)
-function ncSeries(index, state, name, metric) {
+// One value per year for the sparkline (count or share of that year's arrests in the selected categories)
+function ncSeries(index, state, name, metric, sel) {
+  sel = index.cats.filter(c => !sel || sel.includes(c));
   const st = index.byState.get(state);
-  const arr = st && st.countries.get(name);
   return index.years.map((yr, yi) => {
-    const c = arr ? ncSum(arr, yr.from, yr.to) : 0;
-    const t = st ? ncSum(st.total, yr.from, yr.to) : 0;
+    const c = st ? ncCountrySum(st, name, sel, yr.from, yr.to) : 0;
+    const t = st ? ncTotalSum(st, sel, yr.from, yr.to) : 0;
     return { yi, partial: yr.partial, value: metric === "share" ? (t ? c / t : 0) : c };
   });
 }
@@ -148,22 +180,30 @@ function ncDelta(d, metric, cmp) {
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { ncNormalizeState, ncBuildIndex, ncSnapshot, ncSeries, ncDelta, ncYearLabel, NC_OTHER };
+  module.exports = { ncNormalizeState, ncBuildIndex, ncSnapshot, ncSeries, ncDelta, ncYearLabel, ncTotalSum, ncCountrySum, NC_OTHER, NC_CAT_ORDER };
 }
 
 /* ---------- drawing (needs D3 and a browser) ---------- */
-let ncIndex = null, ncState = "ALL", ncYi = 0, ncMetric = "count", ncReady = false, ncTimer = null;
+let ncIndex = null, ncState = "ALL", ncYi = 0, ncMetric = "count", ncReady = false, ncTimer = null, ncSel = [];
 const nc = {};
 const ncFmt = n => Math.round(n).toLocaleString("en-US");
 const ncPct = v => (v * 100 < 10 ? (v * 100).toFixed(1) : Math.round(v * 100)) + "%";
 const ncReduce = () => !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 
+function ncLoadRows() {
+  const parse = d => ({ year: +d.year, month: +d.month, state: d.state, citizenship: d.citizenship, criminality: d.criminality, count: +d.count });
+  // If nationality_data.js is loaded, use it (works without a server). Otherwise fetch the CSV.
+  if (typeof NC_CSV_TEXT !== "undefined") return Promise.resolve(d3.csvParse(NC_CSV_TEXT, parse));
+  return d3.csv(NC_DATA_URL, parse);
+}
+
 function ncStart() {
-  d3.csv(NC_DATA_URL, d => ({ year: +d.year, month: +d.month, state: d.state, citizenship: d.citizenship, count: +d.count }))
+  ncLoadRows()
     .then(rows => {
       ncIndex = ncBuildIndex(rows, NC_DROP_PARTIAL_LAST_MONTH);
       if (!ncIndex) throw new Error("no usable rows in " + NC_DATA_URL);
       ncYi = ncIndex.years.length - 1;
+      ncSel = ncIndex.cats.slice();
       ncBuildControls();
       ncBuildChart();
       ncReady = true;
@@ -184,6 +224,22 @@ function ncBuildControls() {
   d3.select("#nc-years").selectAll("button").data(ncIndex.years).join("button")
     .attr("type", "button").attr("class", "nc-btn").text(ncYearLabel)
     .on("click", (event, yr) => { ncStop(); ncUpdate(null, ncIndex.years.indexOf(yr), true); });
+
+  // Criminal-history legend doubles as a filter: click a category to include or exclude it.
+  d3.select("#nc-crim").selectAll("button").data(ncIndex.cats).join("button")
+    .attr("type", "button").attr("class", "nc-cat")
+    .each(function (cat, i) {
+      const b = d3.select(this);
+      b.append("span").attr("class", "nc-sw nc-c" + i);
+      b.append("span").attr("class", "nc-cat-name").text(cat);
+      b.append("span").attr("class", "nc-cat-n");
+    })
+    .on("click", (event, cat) => {
+      const on = ncSel.includes(cat);
+      if (on && ncSel.length === 1) return;   // keep at least one category showing
+      ncSel = ncIndex.cats.filter(c => (c === cat ? !on : ncSel.includes(c)));
+      ncDraw(true);
+    });
 
   d3.select("#nc-metric").selectAll("button").on("click", function () {
     ncMetric = this.getAttribute("data-metric");
@@ -230,13 +286,14 @@ function ncBuildChart() {
 }
 
 function ncRowText(d, metric, yearLabel) {
-  const a = `${ncFmt(d.count)} arrests (${ncPct(d.share)} of all arrests)`;
-  return `${d.name}: ${a} in ${yearLabel}`;
+  const a = `${ncFmt(d.count)} arrests (${ncPct(d.share)} of arrests shown)`;
+  const parts = d.parts && d.parts.length > 1 ? "; " + d.parts.map(p => `${p.cat} ${ncFmt(p.count)}`).join(", ") : "";
+  return `${d.name}: ${a} in ${yearLabel}${parts}`;
 }
 
 function ncDraw(animate) {
   const metric = ncMetric;
-  const snap = ncSnapshot(ncIndex, ncState, ncYi, NC_TOP_N);
+  const snap = ncSnapshot(ncIndex, ncState, ncYi, NC_TOP_N, ncSel);
   const yr = snap.yr, yLabel = ncYearLabel(yr);
   const dur = animate && !ncReduce() ? 650 : 0;
   const T = sel => (dur ? sel.transition().duration(dur) : sel);
@@ -250,6 +307,8 @@ function ncDraw(animate) {
   d3.select("#nc-metric").selectAll("button").attr("aria-pressed", function () { return this.getAttribute("data-metric") === metric; });
   const sel = document.getElementById("nc-state");
   if (sel) sel.value = ncState;
+  d3.select("#nc-crim").selectAll("button").attr("aria-pressed", cat => ncSel.includes(cat))
+    .select(".nc-cat-n").text(cat => ncFmt(snap.catTotals.find(t => t.cat === cat).count));
 
   // axis
   const axisFmt = metric === "share" ? d3.format(".0%") : (v => (v >= 1000 ? d3.format("~s")(v).replace("k", "K") : d3.format(",")(v)));
@@ -268,7 +327,7 @@ function ncDraw(animate) {
         .attr("transform", (d, i) => `translate(0, ${i * nc.rowH})`);
       g.append("title");
       g.append("text").attr("class", "nc-label").attr("x", nc.m.left - 10).attr("y", nc.rowH / 2).attr("dy", "0.35em").attr("text-anchor", "end");
-      g.append("rect").attr("class", "nc-bar").attr("x", nc.m.left).attr("y", 6).attr("height", nc.rowH - 12).attr("width", 0);
+      g.append("g").attr("class", "nc-bars");
       g.append("text").attr("class", "nc-val").attr("y", nc.rowH / 2).attr("dy", "0.35em");
       g.append("text").attr("class", "nc-delta").attr("x", nc.deltaX).attr("y", nc.rowH / 2).attr("dy", "0.35em");
       g.append("g").attr("class", "nc-spark").attr("transform", `translate(${nc.sparkX}, 0)`);
@@ -282,7 +341,26 @@ function ncDraw(animate) {
   rows.attr("aria-label", d => ncRowText(d, metric, yLabel));
   rows.select("title").text(d => ncRowText(d, metric, yLabel));
   rows.select(".nc-label").text(d => d.name);
-  T(rows.select(".nc-bar")).attr("width", d => (d.isOther ? 0 : nc.x(val(d))));
+  rows.each(function (d) {
+    // one stacked segment per selected criminality category
+    const total = d.isOther ? 0 : nc.x(val(d));
+    let x0 = nc.m.left;
+    const segs = d.isOther ? [] : d.parts.filter(p => p.count > 0).map(p => {
+      const w = d.count ? total * p.count / d.count : 0;
+      const seg = { cat: p.cat, ci: p.ci, x: x0, w, n: p.count };
+      x0 += w;
+      return seg;
+    });
+    const segSel = d3.select(this).select(".nc-bars").selectAll("rect").data(segs, s => s.cat)
+      .join(enter => {
+        const r = enter.append("rect").attr("y", 6).attr("height", nc.rowH - 12).attr("x", s => s.x).attr("width", 0);
+        r.append("title");
+        return r;
+      });
+    segSel.attr("class", s => "nc-bar nc-c" + s.ci);
+    segSel.select("title").text(s => `${s.cat}: ${ncFmt(s.n)} arrests`);
+    T(segSel).attr("x", s => s.x).attr("width", s => s.w);
+  });
   rows.select(".nc-val")
     .attr("x", d => (d.isOther ? nc.m.left + 6 : nc.m.left + nc.x(val(d)) + 6))
     .text(d => (metric === "share" ? `${ncPct(d.share)} (${ncFmt(d.count)})` : `${ncFmt(d.count)} (${ncPct(d.share)})`));
@@ -294,7 +372,7 @@ function ncDraw(animate) {
     const g = d3.select(this).select(".nc-spark");
     g.selectAll("*").remove();
     if (d.isOther) return;
-    const series = ncSeries(ncIndex, ncState, d.name, metric);
+    const series = ncSeries(ncIndex, ncState, d.name, metric, ncSel);
     const x = d3.scaleLinear().domain([0, Math.max(1, ncIndex.years.length - 1)]).range([4, nc.sparkW - 4]);
     const y = d3.scaleLinear().domain([0, d3.max(series, s => s.value) || 1]).range([nc.rowH - 9, 9]);
     g.append("path").attr("class", "nc-spark-line")
@@ -306,17 +384,19 @@ function ncDraw(animate) {
 
   // text
   const name = ncStateName(ncState);
+  const filtered = snap.sel.length < ncIndex.cats.length;
   const setText = (id, t) => { const el = document.getElementById(id); if (el) el.textContent = t; };
   setText("nc-title-year", yr.year);
-  setText("nc-period", `${name} · ${yLabel}`);
+  setText("nc-period", `${name} · ${yLabel}${filtered ? " · filtered" : ""}`);
   setText("nc-total", ncFmt(snap.total));
   d3.select("#nc-subtitle").text(snap.total === 0
     ? `${name}: no arrests recorded in ${yLabel}.`
-    : `${name}: ${ncFmt(snap.total)} arrests in ${yLabel}, shown by country of citizenship.`);
+    : `${name}: ${ncFmt(snap.total)} arrests in ${yLabel}${filtered ? ", " + snap.sel.join(" and ").toLowerCase() + " only" : ""}, shown by country of citizenship.`);
   const warn = document.getElementById("nc-warning");
   const notes = [];
   if (snap.total > 0 && snap.total < 500) notes.push(`Only ${ncFmt(snap.total)} arrests in this period, so small numbers can swing a lot.`);
   if (yr.partial) notes.push(`${yLabel} is a partial year, so its totals aren't comparable with full years${cmp ? "; the change column compares the same months of " + cmp.year : ""}. Hollow dots in the trend mark partial years.`);
+  if (filtered) notes.push(`Showing only: ${snap.sel.join(", ")}. Totals, shares and changes cover just these arrests.`);
   if (!cmp) notes.push("There is no comparable earlier period in the data, so no change is shown.");
   warn.hidden = notes.length === 0;
   warn.textContent = notes.join(" ");
@@ -329,26 +409,25 @@ function ncRenderTable(snap, name, yLabel, cmp) {
   while (box.firstChild) box.removeChild(box.firstChild);
   const table = document.createElement("table");
   const cap = document.createElement("caption");
-  cap.textContent = `Arrests by country of citizenship, ${name}, ${yLabel}`;
+  cap.textContent = `Arrests by country of citizenship and criminal history, ${name}, ${yLabel}`;
   table.appendChild(cap);
   const thead = document.createElement("thead"), hr = document.createElement("tr");
-  ["Country", "Arrests", "Share", cmp ? `Arrests ${cmp.year}${cmp.sameMonths ? " (same months)" : ""}` : "Arrests, prior period"].forEach(t => {
+  ["Country", "Arrests", "Share"].concat(snap.sel, [cmp ? `Arrests ${cmp.year}${cmp.sameMonths ? " (same months)" : ""}` : "Arrests, prior period"]).forEach(t => {
     const th = document.createElement("th"); th.scope = "col"; th.textContent = t; hr.appendChild(th);
   });
   thead.appendChild(hr); table.appendChild(thead);
   const tbody = document.createElement("tbody");
-  snap.rows.concat(snap.other ? [snap.other] : []).forEach(d => {
+  const addRow = cells => {
     const tr = document.createElement("tr");
-    [d.name, ncFmt(d.count), ncPct(d.share), d.prevCount === undefined ? "n/a" : ncFmt(d.prevCount)].forEach(t => {
-      const td = document.createElement("td"); td.textContent = t; tr.appendChild(td);
-    });
+    cells.forEach(t => { const td = document.createElement("td"); td.textContent = t; tr.appendChild(td); });
     tbody.appendChild(tr);
-  });
-  const tr = document.createElement("tr");
-  ["All countries", ncFmt(snap.total), "100%", cmp ? ncFmt(cmp.total) : "n/a"].forEach(t => {
-    const td = document.createElement("td"); td.textContent = t; tr.appendChild(td);
-  });
-  tbody.appendChild(tr);
+  };
+  snap.rows.forEach(d => addRow([d.name, ncFmt(d.count), ncPct(d.share)]
+    .concat(d.parts.map(p => ncFmt(p.count)), [d.prevCount === undefined ? "n/a" : ncFmt(d.prevCount)])));
+  if (snap.other) addRow([snap.other.name, ncFmt(snap.other.count), ncPct(snap.other.share)]
+    .concat(snap.sel.map(() => "–"), [snap.other.prevCount === undefined ? "n/a" : ncFmt(snap.other.prevCount)]));
+  addRow(["All countries", ncFmt(snap.total), "100%"]
+    .concat(snap.sel.map(c => ncFmt(snap.catTotals.find(t => t.cat === c).count)), [cmp ? ncFmt(cmp.total) : "n/a"]));
   table.appendChild(tbody);
   box.appendChild(table);
 }
@@ -372,7 +451,7 @@ function updateNationalityChart(state, year) {
     if (found >= 0) yi = found;
   }
   ncStop();
-  ncUpdate(state, yi, yi === null ? true : true);
+  ncUpdate(state, yi, true);
 }
 
 if (typeof d3 !== "undefined" && typeof document !== "undefined") {
