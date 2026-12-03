@@ -17,7 +17,7 @@
         return row.stay_release_reason_simple || "Outcome not recorded";
     }
 
-    function buildGraph(rows) {
+    function buildGraph(rows, facilityLimit) {
         const nodes = new Map();
         const links = new Map();
         const episodes = [];
@@ -32,7 +32,7 @@
         }
         const ranked = Array.from(facilities.values()).sort((a, b) =>
             b.count - a.count || d3.ascending(a.key, b.key));
-        const grouped = ranked.length > 7 ? ranked.slice(6) : [];
+        const grouped = ranked.length > facilityLimit + 1 ? ranked.slice(facilityLimit) : [];
         const groupedKeys = new Set(grouped.map(f => f.key));
 
         function addNode(stage, key, label) {
@@ -75,9 +75,10 @@
 
     // Call on every state or month change. Pass a full state name and YYYY-MM;
     // use null for the national map view.
-    function updateArrestSankey(allRows, state, month) {
+    function updateArrestSankey(allRows, state, month, poster = false) {
         const panel = d3.select("#arrest-sankey");
-        const svg = panel.select("svg");
+        const svg = panel.classed("poster-layout", poster).select("svg")
+            .attr("viewBox", "0 0 648 245");
         const detail = panel.select(".detail").text("");
         const selectedState = (state || "").trim().toUpperCase();
         playbackTimer?.stop();
@@ -100,37 +101,43 @@
             return;
         }
 
-        const graph = buildGraph(rows);
+        const graph = buildGraph(rows, 2);
         const layout = d3.sankey()
             .nodeId(d => d.id)
             .nodeAlign(d3.sankeyLeft)
             .nodeSort((a, b) => d3.descending(a.value, b.value) || d3.ascending(a.label, b.label))
-            .nodeWidth(12)
-            .nodePadding(23)
-            .extent([[24, 62], [824, 332]]);
+            .nodeWidth(6)
+            .nodePadding(36)
+            .extent([[8, 38], [448, 225]]);
         layout(graph);
 
         // Preserve the four stage positions even when every episode ends at detention match.
-        const stageX = d3.scalePoint().domain(stages).range([24, 812]);
+        const stageX = d3.scaleOrdinal(stages, [8, 104, 260, 442]);
         for (const node of graph.nodes) {
             node.x0 = stageX(stages[node.stage]);
             node.x1 = node.x0 + layout.nodeWidth();
         }
 
+        const stageColors = ["#92868a", "#847379", "#795f69"];
         function nodeColor(node) {
-            if (node.stage === 3 || node.id === "1:unmatched") return destinationColor(node.label);
-            return node.stage === 2 ? "#517889" : "#395b69";
+            if (node.stage === 3 || node.id === "1:unmatched") return destinationPalette(node.label).ink;
+            return stageColors[node.stage];
         }
+
         function bandColor(link) {
-            return link.target.stage === 3 ? nodeColor(link.target) : "#849ca8";
+            if (link.target.stage !== 3 && link.target.id !== "1:unmatched") {
+                return link.target.stage === 1 ? "#ded8d8" : "#d8cdd0";
+            }
+            return destinationPalette(link.target.label).band;
         }
+
         function describe(link) {
             return link.source.label + " → " + link.target.label + " · " +
                 link.value + (link.value === 1 ? " arrest episode" : " arrest episodes");
         }
 
         svg.selectAll(".stage").data(stages).join("text")
-            .attr("class", "stage").attr("x", stageX).attr("y", 34).text(d => d);
+            .attr("class", "stage").attr("x", stageX).attr("y", 23).text(d => d);
 
         svg.selectAll(".band").data(graph.links, d => d.source.id + "|" + d.target.id)
             .join("path").attr("class", "band")
@@ -146,13 +153,29 @@
             .attr("width", d => d.x1 - d.x0).attr("height", d => d.y1 - d.y0)
             .attr("fill", nodeColor);
 
-        svg.selectAll(".node-label").data(graph.nodes, d => d.id).join("text")
+        const labels = svg.selectAll(".node-label").data(graph.nodes, d => d.id).join("text")
             .attr("class", "node-label").attr("x", d => d.x1 + 8)
-            .attr("y", d => (d.y0 + d.y1) / 2).attr("dy", "0.35em")
-            .text(d => (d.stage === 2 && d.label.length > 25 ? d.label.slice(0, 24) + "…" : d.label) + " · " + d.value)
-            .append("title").text(d => d.label + " · " + d.value);
+            .attr("y", d => (d.y0 + d.y1) / 2).attr("dy", 0);
+        labels.each(function (d) {
+            const text = d3.select(this);
+            const count = d.value.toLocaleString("en-US");
+            const words = d.label.replace(/August (\d{4})$/, "August\u00a0$1").split(" ");
+            const width = [78, 139, 165, 185][d.stage];
+            let line = text.append("tspan");
+            for (const word of words) {
+                const previous = line.text();
+                line.text(previous ? previous + " " + word : word);
+                if (previous && line.node().getComputedTextLength() > width) {
+                    line.text(previous);
+                    line = text.append("tspan").text(word);
+                }
+            }
+            text.append("tspan").attr("font-weight", 600).text(count);
+            const lines = text.selectAll("tspan");
+            lines.attr("x", text.attr("x")).attr("dy", (_, i) => i ? 15 : 5 - (lines.size() - 1) * 7.5);
+        });
 
-        drawEpisodeFlow(panel, svg, graph);
+        drawEpisodeFlow(panel, svg, graph, poster);
     }
 
     // Divide the actual laid-out band into one lane per episode. The same
@@ -195,13 +218,21 @@
         return path.toString();
     }
 
-    function destinationColor(label) {
-        if (label.startsWith("Not released as of")) return "#cb8700";
-        return ({"Deported": "#d34c32", "Released": "#008a70", "Transferred": "#6653c9",
-            "No matched stay": "#646d79", "Outcome not recorded": "#806659"})[label] || "#2672b4";
+    const outcomes = {
+        "Deported": { ink: "#BD173B", band: "#F2BDCA" },
+        "Not released": { ink: "#ab3c67", band: "#f2cdd8" },
+        "Released": { ink: "#430b24", band: "#ebb3c2" },
+        "Transferred": { ink: "#d07b96", band: "#f6d8df" },
+        "No matched stay": { ink: "#61575a", band: "#d7d2d1" },
+        "Outcome not recorded": { ink: "#756b6c", band: "#e1dcda" }
+    };
+    const otherOutcome = { ink: "#89244f", band: "#efd0da" };
+
+    function destinationPalette(label) {
+        return outcomes[label.startsWith("Not released as of") ? "Not released" : label] || otherOutcome;
     }
 
-    function drawEpisodeFlow(panel, svg, graph) {
+    function drawEpisodeFlow(panel, svg, graph, poster) {
         layOutLanes(graph);
         const detail = panel.select(".detail");
         const control = panel.select(".flow-control").property("hidden", false);
@@ -241,8 +272,8 @@
         }
         function enterDots(enter) {
             return enter.append("circle").attr("class", "episode-dot")
-                .attr("r", total < 60 ? 5 : 3)
-                .attr("fill", e => destinationColor(outcomeLabel(e.row)))
+                .attr("r", 3.2)
+                .attr("color", e => destinationPalette(outcomeLabel(e.row)).ink)
                 .attr("tabindex", 0).attr("role", "button").attr("aria-label", describeEpisode)
                 .attr("aria-pressed", e => e === pinned)
                 .on("pointerenter", (event, e) => {
@@ -277,7 +308,7 @@
         panel.classed("has-episodes", true);
         const stageMs = 1400;
         const maxLifetime = d3.max(graph.episodes, e => e.links.length) * stageMs;
-        const cycleMs = Math.max(maxLifetime + 100, total * 14);
+        const cycleMs = Math.max(maxLifetime + 100, total * 40);
         const interval = cycleMs / total;
         const random = d3.randomLcg(0.413);
         const schedule = d3.shuffler(random)(graph.episodes.slice());
@@ -349,6 +380,26 @@
             showProgress(value);
         }
 
+        if (poster) {
+            showProgress(0);
+            // Keep real episode positions. Leave breathing room around ink on paper.
+            const labels = svg.selectAll(".node-label").nodes().map(label => label.getBBox());
+            const placed = [];
+            layer.selectAll("circle").each(function () {
+                const x = this.cx.baseVal.value;
+                const y = this.cy.baseVal.value;
+                const nearLabel = labels.some(box =>
+                    x >= box.x - 5 && x <= box.x + box.width + 5 &&
+                    y >= box.y - 5 && y <= box.y + box.height + 5);
+                if (nearLabel || placed.some(point => Math.hypot(x - point.x, y - point.y) < 10)) {
+                    this.remove();
+                } else {
+                    this.setAttribute("opacity", 1);
+                    placed.push({x, y});
+                }
+            });
+            return;
+        }
         slider.on("input", event => {
             pause();
             seek(Number(event.currentTarget.value) / 1000);

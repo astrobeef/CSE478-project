@@ -10,10 +10,10 @@
     <script defer src="../vendor/d3-sankey.min.js"></script>
     <script defer src="brian.js"></script>
 </head>
-<body>
+<body class="sankey-preview">
     <main>
         <!-- Preview control. The shared page will use its map and timeline. -->
-        <h1>Arrest episodes in April 2026</h1>
+        <h1>Arrest episodes in April <span>2026</span></h1>
         <label for="preview-state">Location</label>
         <select id="preview-state" disabled>
             <option value="">United States</option>
@@ -22,7 +22,7 @@
         <section id="arrest-sankey" aria-label="Arrest episodes by detention match, first facility and stay outcome" hidden>
             <div class="chart-frame">
                 <div class="chart-scroll">
-                    <svg viewBox="0 0 1080 365" role="group"></svg>
+                    <svg viewBox="0 0 648 245" role="group"></svg>
                 </div>
                 <div class="flow-control" hidden>
                     <input type="range" min="0" max="1000" value="0" aria-label="Progress along arrest paths">
@@ -35,6 +35,18 @@
         // Preview data only. The shared page can pass its own rows to updateArrestSankey.
         const previewState = document.querySelector("#preview-state");
         let previewData;
+        let loadedRows;
+        const posterPreview = new URLSearchParams(location.search).has("poster");
+        let printing = false;
+        function setPrintLayout(active) {
+            printing = active;
+            if (loadedRows) drawPreview();
+        }
+        function drawPreview() {
+            updateArrestSankey(loadedRows, previewState.value, "2026-04", printing || posterPreview);
+        }
+        window.addEventListener("beforeprint", () => setPrintLayout(true));
+        window.addEventListener("afterprint", () => setPrintLayout(false));
         document.addEventListener("DOMContentLoaded", () => {
             for (const state of window.arrestSankeyStates) previewState.add(new Option(state, state));
             previewState.disabled = false;
@@ -44,8 +56,8 @@
         async function renderPreview() {
             try {
                 previewData ??= d3.csv("../data/brian-data/arrest-episodes-2026-04.csv");
-                const rows = await previewData;
-                updateArrestSankey(rows, previewState.value, "2026-04");
+                loadedRows = await previewData;
+                drawPreview();
             } catch (error) {
                 previewData = null;
                 const chart = document.querySelector("#arrest-sankey");

@@ -1,102 +1,45 @@
+.sankey-preview {
+    margin: 0;
+    background: #faf9f6;
+    color: #292325;
+    font-family: "Source Sans 3", "Segoe UI", sans-serif;
+}
+.sankey-preview main { max-width: 1080px; margin: 0 auto; padding: 32px clamp(16px, 4vw, 64px); }
+.sankey-preview h1 { margin: 0 0 26px; font: 400 clamp(30px, 3vw, 40px)/1.15 Georgia, serif; letter-spacing: -.03em; }
+.sankey-preview h1 span { color: #651338; }
+.sankey-preview label { color: #61575a; font-size: 13px; }
+.sankey-preview select { margin: 0 0 18px 6px; padding: 5px 8px; border: 1px solid #ddd5d5; background: #faf9f6; color: #292325; font: inherit; font-size: 13px; }
 #arrest-sankey {
     font-family: "Source Sans 3", "Segoe UI", sans-serif;
-    color: #203731;
+    color: #292325;
     max-width: 1080px;
 }
+#arrest-sankey .chart-scroll { overflow-x: auto; }
+#arrest-sankey svg { display: block; width: 100%; min-width: 850px; }
+#arrest-sankey .stage { font-weight: 600; fill: #61575a; font-size: 18px; }
+#arrest-sankey .node-label { font-size: 14px; font-weight: 400; fill: #292325; paint-order: stroke; stroke: #faf9f6; stroke-width: 2px; stroke-linejoin: round; pointer-events: none; }
+#arrest-sankey .band { cursor: pointer; }
+#arrest-sankey .band:hover, #arrest-sankey .band:focus { filter: brightness(.9); outline: none; }
+#arrest-sankey .detail { margin: 0; font-size: .94rem; }
 
-#arrest-sankey .chart-scroll {
-    overflow-x: auto;
-}
+#arrest-sankey.has-episodes { min-height: 195vh; }
+#arrest-sankey .chart-frame { position: sticky; top: 0; padding: 12px 0; border-top: 1px solid #ddd5d5; background: #faf9f6; }
+#arrest-sankey .flow-control:not([hidden]) { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; border-top: 1px solid #ddd5d5; padding: 12px 0 6px; font-size: .9rem; }
+#arrest-sankey .flow-control input { width: min(230px, 80vw); accent-color: #651338; }
+#arrest-sankey .detail { min-height: 2.6em; padding: 4px 0; }
+#arrest-sankey .episode-route { fill: none; stroke: #430b24; stroke-width: 2; opacity: 0; pointer-events: none; }
+#arrest-sankey .episode-route.traced { opacity: 1; }
+#arrest-sankey .episode-dot { fill: currentColor; stroke: white; stroke-width: 1; cursor: pointer; }
+#arrest-sankey .episode-dot.selected, #arrest-sankey .episode-dot:focus-visible { stroke-width: 1.8; }
 
-#arrest-sankey svg {
-    display: block;
-    width: 100%;
-    min-width: 850px;
-}
-
-#arrest-sankey .stage {
-    font-weight: 650;
-    fill: #345449;
-    font-size: 15px;
-}
-
-#arrest-sankey .node-label {
-    font-size: 13px;
-    font-weight: 600;
-    fill: #18392f;
-    paint-order: stroke;
-    stroke: white;
-    stroke-width: 4px;
-    stroke-linejoin: round;
-    pointer-events: none;
-}
-
-#arrest-sankey .band {
-    opacity: .24;
-    cursor: pointer;
-}
-
-#arrest-sankey .band:hover,
-#arrest-sankey .band:focus {
-    opacity: .92;
-    outline: none;
-}
-
-#arrest-sankey .detail {
-    margin: 0;
-    font-size: .94rem;
-}
-
-#arrest-sankey.has-episodes {
-    min-height: 195vh;
-}
-
-#arrest-sankey .chart-frame {
-    position: sticky;
-    top: 0;
-    padding: 12px 0;
-    background: white;
-}
-
-#arrest-sankey .flow-control:not([hidden]) {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    flex-wrap: wrap;
-    padding: 6px 14px;
-    font-size: .9rem;
-}
-
-#arrest-sankey .flow-control input {
-    width: min(230px, 80vw);
-    accent-color: #315e51;
-}
-
-#arrest-sankey .detail {
-    min-height: 2.6em;
-    padding: 4px 14px;
-}
-
-#arrest-sankey .episode-route {
-    fill: none;
-    stroke: #174e47;
-    stroke-width: 2;
-    opacity: 0;
-    pointer-events: none;
-}
-
-#arrest-sankey .episode-route.traced {
-    opacity: 1;
-}
-
-#arrest-sankey .episode-dot {
-    stroke: white;
-    stroke-width: 1.35;
-    cursor: pointer;
-}
-
-#arrest-sankey .episode-dot.selected,
-#arrest-sankey .episode-dot:focus-visible {
-    stroke: #142531;
-    stroke-width: 2;
+#arrest-sankey.poster-layout { width: 9in; min-height: 0; }
+#arrest-sankey.poster-layout .chart-frame { position: static; padding: 0; border: 0; }
+#arrest-sankey.poster-layout svg { min-width: 0; }
+#arrest-sankey.poster-layout .episode-dot { pointer-events: none; }
+#arrest-sankey.poster-layout .flow-control,
+#arrest-sankey.poster-layout.has-episodes .detail { display: none; }
+@media print {
+    .sankey-preview main { margin: 0; padding: 0; }
+    .sankey-preview main > :not(#arrest-sankey) { display: none; }
+    #arrest-sankey { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
