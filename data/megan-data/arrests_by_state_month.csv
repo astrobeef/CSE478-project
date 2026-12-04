@@ -1,0 +1,2633 @@
+state,month,arrests,month_complete
+National,2022-10,16733,true
+National,2022-11,16471,true
+National,2022-12,15308,true
+National,2023-01,18067,true
+National,2023-02,16207,true
+National,2023-03,15788,true
+National,2023-04,13365,true
+National,2023-05,13714,true
+National,2023-06,12646,true
+National,2023-07,11707,true
+National,2023-08,11852,true
+National,2023-09,10657,true
+National,2023-10,10169,true
+National,2023-11,8993,true
+National,2023-12,9920,true
+National,2024-01,8582,true
+National,2024-02,9685,true
+National,2024-03,9734,true
+National,2024-04,10295,true
+National,2024-05,10330,true
+National,2024-06,8648,true
+National,2024-07,9553,true
+National,2024-08,9275,true
+National,2024-09,8471,true
+National,2024-10,9606,true
+National,2024-11,8267,true
+National,2024-12,8603,true
+National,2025-01,12330,true
+National,2025-02,17370,true
+National,2025-03,18877,true
+National,2025-04,17871,true
+National,2025-05,22636,true
+National,2025-06,30436,true
+National,2025-07,27296,true
+National,2025-08,28280,true
+National,2025-09,33107,true
+National,2025-10,37543,true
+National,2025-11,35056,true
+National,2025-12,40177,true
+National,2026-01,37933,true
+National,2026-02,29941,true
+National,2026-03,30886,true
+National,2026-04,31462,true
+National,2026-05,32545,true
+National,2026-06,43021,true
+National,2026-07,49571,true
+National,2026-08,7409,false
+Alabama,2022-10,162,true
+Alabama,2022-11,149,true
+Alabama,2022-12,123,true
+Alabama,2023-01,188,true
+Alabama,2023-02,182,true
+Alabama,2023-03,146,true
+Alabama,2023-04,101,true
+Alabama,2023-05,105,true
+Alabama,2023-06,132,true
+Alabama,2023-07,73,true
+Alabama,2023-08,87,true
+Alabama,2023-09,119,true
+Alabama,2023-10,127,true
+Alabama,2023-11,137,true
+Alabama,2023-12,119,true
+Alabama,2024-01,118,true
+Alabama,2024-02,146,true
+Alabama,2024-03,160,true
+Alabama,2024-04,193,true
+Alabama,2024-05,184,true
+Alabama,2024-06,189,true
+Alabama,2024-07,217,true
+Alabama,2024-08,214,true
+Alabama,2024-09,207,true
+Alabama,2024-10,220,true
+Alabama,2024-11,224,true
+Alabama,2024-12,211,true
+Alabama,2025-01,217,true
+Alabama,2025-02,289,true
+Alabama,2025-03,326,true
+Alabama,2025-04,358,true
+Alabama,2025-05,404,true
+Alabama,2025-06,424,true
+Alabama,2025-07,427,true
+Alabama,2025-08,405,true
+Alabama,2025-09,443,true
+Alabama,2025-10,542,true
+Alabama,2025-11,619,true
+Alabama,2025-12,720,true
+Alabama,2026-01,788,true
+Alabama,2026-02,758,true
+Alabama,2026-03,803,true
+Alabama,2026-04,832,true
+Alabama,2026-05,783,true
+Alabama,2026-06,955,true
+Alabama,2026-07,770,true
+Alabama,2026-08,149,false
+Alaska,2022-10,2,true
+Alaska,2022-11,7,true
+Alaska,2022-12,7,true
+Alaska,2023-01,7,true
+Alaska,2023-02,13,true
+Alaska,2023-03,10,true
+Alaska,2023-04,6,true
+Alaska,2023-05,3,true
+Alaska,2023-06,0,true
+Alaska,2023-07,3,true
+Alaska,2023-08,2,true
+Alaska,2023-09,1,true
+Alaska,2023-10,5,true
+Alaska,2023-11,3,true
+Alaska,2023-12,2,true
+Alaska,2024-01,5,true
+Alaska,2024-02,3,true
+Alaska,2024-03,1,true
+Alaska,2024-04,1,true
+Alaska,2024-05,1,true
+Alaska,2024-06,2,true
+Alaska,2024-07,2,true
+Alaska,2024-08,1,true
+Alaska,2024-09,3,true
+Alaska,2024-10,3,true
+Alaska,2024-11,1,true
+Alaska,2024-12,1,true
+Alaska,2025-01,4,true
+Alaska,2025-02,11,true
+Alaska,2025-03,3,true
+Alaska,2025-04,5,true
+Alaska,2025-05,7,true
+Alaska,2025-06,6,true
+Alaska,2025-07,7,true
+Alaska,2025-08,3,true
+Alaska,2025-09,9,true
+Alaska,2025-10,5,true
+Alaska,2025-11,15,true
+Alaska,2025-12,16,true
+Alaska,2026-01,9,true
+Alaska,2026-02,17,true
+Alaska,2026-03,7,true
+Alaska,2026-04,19,true
+Alaska,2026-05,7,true
+Alaska,2026-06,14,true
+Alaska,2026-07,22,true
+Alaska,2026-08,2,false
+Arizona,2022-10,325,true
+Arizona,2022-11,354,true
+Arizona,2022-12,330,true
+Arizona,2023-01,396,true
+Arizona,2023-02,448,true
+Arizona,2023-03,458,true
+Arizona,2023-04,508,true
+Arizona,2023-05,513,true
+Arizona,2023-06,435,true
+Arizona,2023-07,339,true
+Arizona,2023-08,263,true
+Arizona,2023-09,297,true
+Arizona,2023-10,303,true
+Arizona,2023-11,245,true
+Arizona,2023-12,259,true
+Arizona,2024-01,254,true
+Arizona,2024-02,266,true
+Arizona,2024-03,293,true
+Arizona,2024-04,337,true
+Arizona,2024-05,338,true
+Arizona,2024-06,257,true
+Arizona,2024-07,350,true
+Arizona,2024-08,331,true
+Arizona,2024-09,341,true
+Arizona,2024-10,326,true
+Arizona,2024-11,325,true
+Arizona,2024-12,350,true
+Arizona,2025-01,457,true
+Arizona,2025-02,575,true
+Arizona,2025-03,625,true
+Arizona,2025-04,572,true
+Arizona,2025-05,723,true
+Arizona,2025-06,1003,true
+Arizona,2025-07,888,true
+Arizona,2025-08,991,true
+Arizona,2025-09,1052,true
+Arizona,2025-10,1058,true
+Arizona,2025-11,1053,true
+Arizona,2025-12,1377,true
+Arizona,2026-01,1208,true
+Arizona,2026-02,884,true
+Arizona,2026-03,1016,true
+Arizona,2026-04,1192,true
+Arizona,2026-05,1682,true
+Arizona,2026-06,1864,true
+Arizona,2026-07,2190,true
+Arizona,2026-08,288,false
+Arkansas,2022-10,42,true
+Arkansas,2022-11,67,true
+Arkansas,2022-12,101,true
+Arkansas,2023-01,143,true
+Arkansas,2023-02,146,true
+Arkansas,2023-03,159,true
+Arkansas,2023-04,112,true
+Arkansas,2023-05,126,true
+Arkansas,2023-06,147,true
+Arkansas,2023-07,120,true
+Arkansas,2023-08,131,true
+Arkansas,2023-09,104,true
+Arkansas,2023-10,97,true
+Arkansas,2023-11,76,true
+Arkansas,2023-12,69,true
+Arkansas,2024-01,109,true
+Arkansas,2024-02,105,true
+Arkansas,2024-03,92,true
+Arkansas,2024-04,106,true
+Arkansas,2024-05,102,true
+Arkansas,2024-06,102,true
+Arkansas,2024-07,143,true
+Arkansas,2024-08,162,true
+Arkansas,2024-09,138,true
+Arkansas,2024-10,200,true
+Arkansas,2024-11,115,true
+Arkansas,2024-12,107,true
+Arkansas,2025-01,209,true
+Arkansas,2025-02,301,true
+Arkansas,2025-03,278,true
+Arkansas,2025-04,269,true
+Arkansas,2025-05,257,true
+Arkansas,2025-06,298,true
+Arkansas,2025-07,324,true
+Arkansas,2025-08,356,true
+Arkansas,2025-09,334,true
+Arkansas,2025-10,330,true
+Arkansas,2025-11,291,true
+Arkansas,2025-12,315,true
+Arkansas,2026-01,251,true
+Arkansas,2026-02,307,true
+Arkansas,2026-03,344,true
+Arkansas,2026-04,305,true
+Arkansas,2026-05,315,true
+Arkansas,2026-06,426,true
+Arkansas,2026-07,527,true
+Arkansas,2026-08,52,false
+California,2022-10,1157,true
+California,2022-11,1391,true
+California,2022-12,1576,true
+California,2023-01,1648,true
+California,2023-02,1500,true
+California,2023-03,1473,true
+California,2023-04,1116,true
+California,2023-05,1167,true
+California,2023-06,1043,true
+California,2023-07,919,true
+California,2023-08,840,true
+California,2023-09,678,true
+California,2023-10,679,true
+California,2023-11,645,true
+California,2023-12,622,true
+California,2024-01,669,true
+California,2024-02,751,true
+California,2024-03,720,true
+California,2024-04,778,true
+California,2024-05,701,true
+California,2024-06,553,true
+California,2024-07,606,true
+California,2024-08,565,true
+California,2024-09,482,true
+California,2024-10,673,true
+California,2024-11,502,true
+California,2024-12,543,true
+California,2025-01,862,true
+California,2025-02,1041,true
+California,2025-03,990,true
+California,2025-04,906,true
+California,2025-05,1508,true
+California,2025-06,3841,true
+California,2025-07,3253,true
+California,2025-08,2691,true
+California,2025-09,3434,true
+California,2025-10,3537,true
+California,2025-11,3121,true
+California,2025-12,3919,true
+California,2026-01,3252,true
+California,2026-02,2460,true
+California,2026-03,2586,true
+California,2026-04,2804,true
+California,2026-05,2949,true
+California,2026-06,3426,true
+California,2026-07,4274,true
+California,2026-08,676,false
+Colorado,2022-10,325,true
+Colorado,2022-11,366,true
+Colorado,2022-12,415,true
+Colorado,2023-01,533,true
+Colorado,2023-02,393,true
+Colorado,2023-03,298,true
+Colorado,2023-04,220,true
+Colorado,2023-05,285,true
+Colorado,2023-06,228,true
+Colorado,2023-07,163,true
+Colorado,2023-08,268,true
+Colorado,2023-09,287,true
+Colorado,2023-10,206,true
+Colorado,2023-11,102,true
+Colorado,2023-12,68,true
+Colorado,2024-01,66,true
+Colorado,2024-02,60,true
+Colorado,2024-03,67,true
+Colorado,2024-04,101,true
+Colorado,2024-05,81,true
+Colorado,2024-06,71,true
+Colorado,2024-07,82,true
+Colorado,2024-08,90,true
+Colorado,2024-09,89,true
+Colorado,2024-10,88,true
+Colorado,2024-11,89,true
+Colorado,2024-12,117,true
+Colorado,2025-01,216,true
+Colorado,2025-02,239,true
+Colorado,2025-03,234,true
+Colorado,2025-04,339,true
+Colorado,2025-05,245,true
+Colorado,2025-06,440,true
+Colorado,2025-07,549,true
+Colorado,2025-08,393,true
+Colorado,2025-09,404,true
+Colorado,2025-10,381,true
+Colorado,2025-11,356,true
+Colorado,2025-12,458,true
+Colorado,2026-01,388,true
+Colorado,2026-02,343,true
+Colorado,2026-03,259,true
+Colorado,2026-04,290,true
+Colorado,2026-05,326,true
+Colorado,2026-06,407,true
+Colorado,2026-07,499,true
+Colorado,2026-08,68,false
+Connecticut,2022-10,13,true
+Connecticut,2022-11,7,true
+Connecticut,2022-12,18,true
+Connecticut,2023-01,13,true
+Connecticut,2023-02,12,true
+Connecticut,2023-03,16,true
+Connecticut,2023-04,18,true
+Connecticut,2023-05,20,true
+Connecticut,2023-06,14,true
+Connecticut,2023-07,20,true
+Connecticut,2023-08,17,true
+Connecticut,2023-09,11,true
+Connecticut,2023-10,14,true
+Connecticut,2023-11,20,true
+Connecticut,2023-12,27,true
+Connecticut,2024-01,50,true
+Connecticut,2024-02,17,true
+Connecticut,2024-03,13,true
+Connecticut,2024-04,33,true
+Connecticut,2024-05,32,true
+Connecticut,2024-06,20,true
+Connecticut,2024-07,22,true
+Connecticut,2024-08,14,true
+Connecticut,2024-09,14,true
+Connecticut,2024-10,21,true
+Connecticut,2024-11,18,true
+Connecticut,2024-12,15,true
+Connecticut,2025-01,24,true
+Connecticut,2025-02,61,true
+Connecticut,2025-03,70,true
+Connecticut,2025-04,56,true
+Connecticut,2025-05,18,true
+Connecticut,2025-06,104,true
+Connecticut,2025-07,103,true
+Connecticut,2025-08,141,true
+Connecticut,2025-09,49,true
+Connecticut,2025-10,84,true
+Connecticut,2025-11,92,true
+Connecticut,2025-12,81,true
+Connecticut,2026-01,64,true
+Connecticut,2026-02,53,true
+Connecticut,2026-03,103,true
+Connecticut,2026-04,79,true
+Connecticut,2026-05,83,true
+Connecticut,2026-06,120,true
+Connecticut,2026-07,71,true
+Connecticut,2026-08,15,false
+Delaware,2022-10,17,true
+Delaware,2022-11,14,true
+Delaware,2022-12,12,true
+Delaware,2023-01,15,true
+Delaware,2023-02,16,true
+Delaware,2023-03,23,true
+Delaware,2023-04,11,true
+Delaware,2023-05,19,true
+Delaware,2023-06,19,true
+Delaware,2023-07,14,true
+Delaware,2023-08,15,true
+Delaware,2023-09,14,true
+Delaware,2023-10,19,true
+Delaware,2023-11,23,true
+Delaware,2023-12,18,true
+Delaware,2024-01,9,true
+Delaware,2024-02,20,true
+Delaware,2024-03,14,true
+Delaware,2024-04,19,true
+Delaware,2024-05,22,true
+Delaware,2024-06,14,true
+Delaware,2024-07,25,true
+Delaware,2024-08,23,true
+Delaware,2024-09,22,true
+Delaware,2024-10,20,true
+Delaware,2024-11,12,true
+Delaware,2024-12,24,true
+Delaware,2025-01,21,true
+Delaware,2025-02,35,true
+Delaware,2025-03,46,true
+Delaware,2025-04,45,true
+Delaware,2025-05,59,true
+Delaware,2025-06,80,true
+Delaware,2025-07,71,true
+Delaware,2025-08,45,true
+Delaware,2025-09,80,true
+Delaware,2025-10,74,true
+Delaware,2025-11,76,true
+Delaware,2025-12,56,true
+Delaware,2026-01,57,true
+Delaware,2026-02,53,true
+Delaware,2026-03,60,true
+Delaware,2026-04,71,true
+Delaware,2026-05,76,true
+Delaware,2026-06,77,true
+Delaware,2026-07,71,true
+Delaware,2026-08,11,false
+District of Columbia,2022-10,1,true
+District of Columbia,2022-11,0,true
+District of Columbia,2022-12,4,true
+District of Columbia,2023-01,3,true
+District of Columbia,2023-02,1,true
+District of Columbia,2023-03,2,true
+District of Columbia,2023-04,2,true
+District of Columbia,2023-05,0,true
+District of Columbia,2023-06,0,true
+District of Columbia,2023-07,7,true
+District of Columbia,2023-08,8,true
+District of Columbia,2023-09,4,true
+District of Columbia,2023-10,2,true
+District of Columbia,2023-11,4,true
+District of Columbia,2023-12,5,true
+District of Columbia,2024-01,2,true
+District of Columbia,2024-02,2,true
+District of Columbia,2024-03,3,true
+District of Columbia,2024-04,2,true
+District of Columbia,2024-05,0,true
+District of Columbia,2024-06,1,true
+District of Columbia,2024-07,3,true
+District of Columbia,2024-08,1,true
+District of Columbia,2024-09,1,true
+District of Columbia,2024-10,5,true
+District of Columbia,2024-11,1,true
+District of Columbia,2024-12,2,true
+District of Columbia,2025-01,3,true
+District of Columbia,2025-02,6,true
+District of Columbia,2025-03,6,true
+District of Columbia,2025-04,3,true
+District of Columbia,2025-05,26,true
+District of Columbia,2025-06,11,true
+District of Columbia,2025-07,33,true
+District of Columbia,2025-08,520,true
+District of Columbia,2025-09,384,true
+District of Columbia,2025-10,466,true
+District of Columbia,2025-11,166,true
+District of Columbia,2025-12,69,true
+District of Columbia,2026-01,24,true
+District of Columbia,2026-02,10,true
+District of Columbia,2026-03,12,true
+District of Columbia,2026-04,33,true
+District of Columbia,2026-05,46,true
+District of Columbia,2026-06,42,true
+District of Columbia,2026-07,36,true
+District of Columbia,2026-08,7,false
+Florida,2022-10,754,true
+Florida,2022-11,656,true
+Florida,2022-12,783,true
+Florida,2023-01,758,true
+Florida,2023-02,784,true
+Florida,2023-03,881,true
+Florida,2023-04,850,true
+Florida,2023-05,894,true
+Florida,2023-06,828,true
+Florida,2023-07,679,true
+Florida,2023-08,604,true
+Florida,2023-09,526,true
+Florida,2023-10,641,true
+Florida,2023-11,594,true
+Florida,2023-12,566,true
+Florida,2024-01,618,true
+Florida,2024-02,765,true
+Florida,2024-03,833,true
+Florida,2024-04,928,true
+Florida,2024-05,958,true
+Florida,2024-06,773,true
+Florida,2024-07,809,true
+Florida,2024-08,766,true
+Florida,2024-09,612,true
+Florida,2024-10,723,true
+Florida,2024-11,799,true
+Florida,2024-12,781,true
+Florida,2025-01,1341,true
+Florida,2025-02,1973,true
+Florida,2025-03,2164,true
+Florida,2025-04,2143,true
+Florida,2025-05,2421,true
+Florida,2025-06,3135,true
+Florida,2025-07,2206,true
+Florida,2025-08,2513,true
+Florida,2025-09,3299,true
+Florida,2025-10,3456,true
+Florida,2025-11,3388,true
+Florida,2025-12,3650,true
+Florida,2026-01,3405,true
+Florida,2026-02,2997,true
+Florida,2026-03,3293,true
+Florida,2026-04,2865,true
+Florida,2026-05,3362,true
+Florida,2026-06,5232,true
+Florida,2026-07,7405,true
+Florida,2026-08,1117,false
+Georgia,2022-10,276,true
+Georgia,2022-11,204,true
+Georgia,2022-12,153,true
+Georgia,2023-01,208,true
+Georgia,2023-02,205,true
+Georgia,2023-03,241,true
+Georgia,2023-04,154,true
+Georgia,2023-05,199,true
+Georgia,2023-06,196,true
+Georgia,2023-07,191,true
+Georgia,2023-08,198,true
+Georgia,2023-09,188,true
+Georgia,2023-10,264,true
+Georgia,2023-11,227,true
+Georgia,2023-12,187,true
+Georgia,2024-01,149,true
+Georgia,2024-02,202,true
+Georgia,2024-03,215,true
+Georgia,2024-04,200,true
+Georgia,2024-05,249,true
+Georgia,2024-06,199,true
+Georgia,2024-07,216,true
+Georgia,2024-08,237,true
+Georgia,2024-09,237,true
+Georgia,2024-10,257,true
+Georgia,2024-11,238,true
+Georgia,2024-12,224,true
+Georgia,2025-01,401,true
+Georgia,2025-02,644,true
+Georgia,2025-03,741,true
+Georgia,2025-04,684,true
+Georgia,2025-05,838,true
+Georgia,2025-06,1109,true
+Georgia,2025-07,1125,true
+Georgia,2025-08,1063,true
+Georgia,2025-09,1418,true
+Georgia,2025-10,1126,true
+Georgia,2025-11,1131,true
+Georgia,2025-12,1234,true
+Georgia,2026-01,1272,true
+Georgia,2026-02,1210,true
+Georgia,2026-03,1430,true
+Georgia,2026-04,1501,true
+Georgia,2026-05,1535,true
+Georgia,2026-06,1526,true
+Georgia,2026-07,2278,true
+Georgia,2026-08,240,false
+Guam,2022-10,4,true
+Guam,2022-11,1,true
+Guam,2022-12,2,true
+Guam,2023-01,0,true
+Guam,2023-02,4,true
+Guam,2023-03,6,true
+Guam,2023-04,1,true
+Guam,2023-05,1,true
+Guam,2023-06,2,true
+Guam,2023-07,3,true
+Guam,2023-08,1,true
+Guam,2023-09,0,true
+Guam,2023-10,2,true
+Guam,2023-11,3,true
+Guam,2023-12,0,true
+Guam,2024-01,1,true
+Guam,2024-02,2,true
+Guam,2024-03,7,true
+Guam,2024-04,3,true
+Guam,2024-05,1,true
+Guam,2024-06,3,true
+Guam,2024-07,3,true
+Guam,2024-08,3,true
+Guam,2024-09,3,true
+Guam,2024-10,2,true
+Guam,2024-11,2,true
+Guam,2024-12,0,true
+Guam,2025-01,4,true
+Guam,2025-02,8,true
+Guam,2025-03,6,true
+Guam,2025-04,0,true
+Guam,2025-05,4,true
+Guam,2025-06,2,true
+Guam,2025-07,6,true
+Guam,2025-08,2,true
+Guam,2025-09,2,true
+Guam,2025-10,2,true
+Guam,2025-11,5,true
+Guam,2025-12,3,true
+Guam,2026-01,5,true
+Guam,2026-02,6,true
+Guam,2026-03,2,true
+Guam,2026-04,3,true
+Guam,2026-05,1,true
+Guam,2026-06,8,true
+Guam,2026-07,6,true
+Guam,2026-08,0,false
+Hawaii,2022-10,2,true
+Hawaii,2022-11,3,true
+Hawaii,2022-12,3,true
+Hawaii,2023-01,10,true
+Hawaii,2023-02,8,true
+Hawaii,2023-03,15,true
+Hawaii,2023-04,6,true
+Hawaii,2023-05,4,true
+Hawaii,2023-06,4,true
+Hawaii,2023-07,8,true
+Hawaii,2023-08,2,true
+Hawaii,2023-09,4,true
+Hawaii,2023-10,5,true
+Hawaii,2023-11,5,true
+Hawaii,2023-12,7,true
+Hawaii,2024-01,5,true
+Hawaii,2024-02,9,true
+Hawaii,2024-03,7,true
+Hawaii,2024-04,11,true
+Hawaii,2024-05,11,true
+Hawaii,2024-06,3,true
+Hawaii,2024-07,5,true
+Hawaii,2024-08,7,true
+Hawaii,2024-09,4,true
+Hawaii,2024-10,2,true
+Hawaii,2024-11,1,true
+Hawaii,2024-12,5,true
+Hawaii,2025-01,20,true
+Hawaii,2025-02,33,true
+Hawaii,2025-03,17,true
+Hawaii,2025-04,15,true
+Hawaii,2025-05,35,true
+Hawaii,2025-06,15,true
+Hawaii,2025-07,21,true
+Hawaii,2025-08,13,true
+Hawaii,2025-09,15,true
+Hawaii,2025-10,25,true
+Hawaii,2025-11,58,true
+Hawaii,2025-12,21,true
+Hawaii,2026-01,20,true
+Hawaii,2026-02,12,true
+Hawaii,2026-03,11,true
+Hawaii,2026-04,9,true
+Hawaii,2026-05,16,true
+Hawaii,2026-06,24,true
+Hawaii,2026-07,40,true
+Hawaii,2026-08,6,false
+Idaho,2022-10,49,true
+Idaho,2022-11,44,true
+Idaho,2022-12,37,true
+Idaho,2023-01,44,true
+Idaho,2023-02,45,true
+Idaho,2023-03,31,true
+Idaho,2023-04,31,true
+Idaho,2023-05,20,true
+Idaho,2023-06,23,true
+Idaho,2023-07,21,true
+Idaho,2023-08,28,true
+Idaho,2023-09,9,true
+Idaho,2023-10,17,true
+Idaho,2023-11,19,true
+Idaho,2023-12,23,true
+Idaho,2024-01,25,true
+Idaho,2024-02,24,true
+Idaho,2024-03,28,true
+Idaho,2024-04,31,true
+Idaho,2024-05,22,true
+Idaho,2024-06,21,true
+Idaho,2024-07,26,true
+Idaho,2024-08,24,true
+Idaho,2024-09,17,true
+Idaho,2024-10,13,true
+Idaho,2024-11,19,true
+Idaho,2024-12,15,true
+Idaho,2025-01,35,true
+Idaho,2025-02,47,true
+Idaho,2025-03,65,true
+Idaho,2025-04,81,true
+Idaho,2025-05,82,true
+Idaho,2025-06,98,true
+Idaho,2025-07,93,true
+Idaho,2025-08,74,true
+Idaho,2025-09,70,true
+Idaho,2025-10,181,true
+Idaho,2025-11,83,true
+Idaho,2025-12,143,true
+Idaho,2026-01,117,true
+Idaho,2026-02,105,true
+Idaho,2026-03,165,true
+Idaho,2026-04,149,true
+Idaho,2026-05,161,true
+Idaho,2026-06,219,true
+Idaho,2026-07,222,true
+Idaho,2026-08,45,false
+Illinois,2022-10,169,true
+Illinois,2022-11,162,true
+Illinois,2022-12,175,true
+Illinois,2023-01,251,true
+Illinois,2023-02,251,true
+Illinois,2023-03,251,true
+Illinois,2023-04,233,true
+Illinois,2023-05,286,true
+Illinois,2023-06,257,true
+Illinois,2023-07,222,true
+Illinois,2023-08,246,true
+Illinois,2023-09,145,true
+Illinois,2023-10,184,true
+Illinois,2023-11,151,true
+Illinois,2023-12,88,true
+Illinois,2024-01,158,true
+Illinois,2024-02,162,true
+Illinois,2024-03,181,true
+Illinois,2024-04,157,true
+Illinois,2024-05,140,true
+Illinois,2024-06,99,true
+Illinois,2024-07,118,true
+Illinois,2024-08,79,true
+Illinois,2024-09,79,true
+Illinois,2024-10,125,true
+Illinois,2024-11,107,true
+Illinois,2024-12,77,true
+Illinois,2025-01,163,true
+Illinois,2025-02,156,true
+Illinois,2025-03,169,true
+Illinois,2025-04,213,true
+Illinois,2025-05,265,true
+Illinois,2025-06,359,true
+Illinois,2025-07,197,true
+Illinois,2025-08,211,true
+Illinois,2025-09,799,true
+Illinois,2025-10,2108,true
+Illinois,2025-11,812,true
+Illinois,2025-12,360,true
+Illinois,2026-01,234,true
+Illinois,2026-02,300,true
+Illinois,2026-03,231,true
+Illinois,2026-04,245,true
+Illinois,2026-05,280,true
+Illinois,2026-06,370,true
+Illinois,2026-07,442,true
+Illinois,2026-08,54,false
+Indiana,2022-10,161,true
+Indiana,2022-11,158,true
+Indiana,2022-12,135,true
+Indiana,2023-01,146,true
+Indiana,2023-02,122,true
+Indiana,2023-03,158,true
+Indiana,2023-04,113,true
+Indiana,2023-05,146,true
+Indiana,2023-06,126,true
+Indiana,2023-07,126,true
+Indiana,2023-08,163,true
+Indiana,2023-09,152,true
+Indiana,2023-10,148,true
+Indiana,2023-11,148,true
+Indiana,2023-12,144,true
+Indiana,2024-01,129,true
+Indiana,2024-02,156,true
+Indiana,2024-03,167,true
+Indiana,2024-04,190,true
+Indiana,2024-05,190,true
+Indiana,2024-06,163,true
+Indiana,2024-07,156,true
+Indiana,2024-08,205,true
+Indiana,2024-09,196,true
+Indiana,2024-10,185,true
+Indiana,2024-11,166,true
+Indiana,2024-12,153,true
+Indiana,2025-01,166,true
+Indiana,2025-02,281,true
+Indiana,2025-03,311,true
+Indiana,2025-04,287,true
+Indiana,2025-05,329,true
+Indiana,2025-06,390,true
+Indiana,2025-07,399,true
+Indiana,2025-08,417,true
+Indiana,2025-09,401,true
+Indiana,2025-10,390,true
+Indiana,2025-11,393,true
+Indiana,2025-12,439,true
+Indiana,2026-01,466,true
+Indiana,2026-02,498,true
+Indiana,2026-03,621,true
+Indiana,2026-04,646,true
+Indiana,2026-05,573,true
+Indiana,2026-06,683,true
+Indiana,2026-07,762,true
+Indiana,2026-08,100,false
+Iowa,2022-10,109,true
+Iowa,2022-11,90,true
+Iowa,2022-12,74,true
+Iowa,2023-01,74,true
+Iowa,2023-02,93,true
+Iowa,2023-03,77,true
+Iowa,2023-04,70,true
+Iowa,2023-05,51,true
+Iowa,2023-06,48,true
+Iowa,2023-07,48,true
+Iowa,2023-08,52,true
+Iowa,2023-09,28,true
+Iowa,2023-10,54,true
+Iowa,2023-11,45,true
+Iowa,2023-12,54,true
+Iowa,2024-01,33,true
+Iowa,2024-02,36,true
+Iowa,2024-03,42,true
+Iowa,2024-04,29,true
+Iowa,2024-05,43,true
+Iowa,2024-06,19,true
+Iowa,2024-07,32,true
+Iowa,2024-08,38,true
+Iowa,2024-09,31,true
+Iowa,2024-10,43,true
+Iowa,2024-11,34,true
+Iowa,2024-12,35,true
+Iowa,2025-01,58,true
+Iowa,2025-02,92,true
+Iowa,2025-03,78,true
+Iowa,2025-04,99,true
+Iowa,2025-05,126,true
+Iowa,2025-06,157,true
+Iowa,2025-07,168,true
+Iowa,2025-08,177,true
+Iowa,2025-09,180,true
+Iowa,2025-10,135,true
+Iowa,2025-11,173,true
+Iowa,2025-12,157,true
+Iowa,2026-01,165,true
+Iowa,2026-02,153,true
+Iowa,2026-03,159,true
+Iowa,2026-04,149,true
+Iowa,2026-05,199,true
+Iowa,2026-06,184,true
+Iowa,2026-07,188,true
+Iowa,2026-08,25,false
+Kansas,2022-10,46,true
+Kansas,2022-11,59,true
+Kansas,2022-12,35,true
+Kansas,2023-01,56,true
+Kansas,2023-02,70,true
+Kansas,2023-03,67,true
+Kansas,2023-04,51,true
+Kansas,2023-05,65,true
+Kansas,2023-06,59,true
+Kansas,2023-07,56,true
+Kansas,2023-08,58,true
+Kansas,2023-09,45,true
+Kansas,2023-10,63,true
+Kansas,2023-11,55,true
+Kansas,2023-12,55,true
+Kansas,2024-01,45,true
+Kansas,2024-02,62,true
+Kansas,2024-03,49,true
+Kansas,2024-04,75,true
+Kansas,2024-05,57,true
+Kansas,2024-06,50,true
+Kansas,2024-07,50,true
+Kansas,2024-08,67,true
+Kansas,2024-09,44,true
+Kansas,2024-10,67,true
+Kansas,2024-11,53,true
+Kansas,2024-12,67,true
+Kansas,2025-01,67,true
+Kansas,2025-02,174,true
+Kansas,2025-03,156,true
+Kansas,2025-04,158,true
+Kansas,2025-05,162,true
+Kansas,2025-06,154,true
+Kansas,2025-07,211,true
+Kansas,2025-08,202,true
+Kansas,2025-09,178,true
+Kansas,2025-10,194,true
+Kansas,2025-11,221,true
+Kansas,2025-12,192,true
+Kansas,2026-01,161,true
+Kansas,2026-02,235,true
+Kansas,2026-03,208,true
+Kansas,2026-04,262,true
+Kansas,2026-05,241,true
+Kansas,2026-06,288,true
+Kansas,2026-07,294,true
+Kansas,2026-08,39,false
+Kentucky,2022-10,100,true
+Kentucky,2022-11,75,true
+Kentucky,2022-12,60,true
+Kentucky,2023-01,89,true
+Kentucky,2023-02,89,true
+Kentucky,2023-03,113,true
+Kentucky,2023-04,67,true
+Kentucky,2023-05,81,true
+Kentucky,2023-06,93,true
+Kentucky,2023-07,73,true
+Kentucky,2023-08,59,true
+Kentucky,2023-09,68,true
+Kentucky,2023-10,113,true
+Kentucky,2023-11,143,true
+Kentucky,2023-12,157,true
+Kentucky,2024-01,180,true
+Kentucky,2024-02,118,true
+Kentucky,2024-03,94,true
+Kentucky,2024-04,159,true
+Kentucky,2024-05,226,true
+Kentucky,2024-06,164,true
+Kentucky,2024-07,162,true
+Kentucky,2024-08,168,true
+Kentucky,2024-09,260,true
+Kentucky,2024-10,212,true
+Kentucky,2024-11,104,true
+Kentucky,2024-12,120,true
+Kentucky,2025-01,115,true
+Kentucky,2025-02,151,true
+Kentucky,2025-03,242,true
+Kentucky,2025-04,175,true
+Kentucky,2025-05,222,true
+Kentucky,2025-06,236,true
+Kentucky,2025-07,232,true
+Kentucky,2025-08,259,true
+Kentucky,2025-09,244,true
+Kentucky,2025-10,264,true
+Kentucky,2025-11,262,true
+Kentucky,2025-12,254,true
+Kentucky,2026-01,188,true
+Kentucky,2026-02,264,true
+Kentucky,2026-03,330,true
+Kentucky,2026-04,341,true
+Kentucky,2026-05,351,true
+Kentucky,2026-06,368,true
+Kentucky,2026-07,446,true
+Kentucky,2026-08,73,false
+Louisiana,2022-10,172,true
+Louisiana,2022-11,172,true
+Louisiana,2022-12,244,true
+Louisiana,2023-01,319,true
+Louisiana,2023-02,308,true
+Louisiana,2023-03,313,true
+Louisiana,2023-04,191,true
+Louisiana,2023-05,213,true
+Louisiana,2023-06,219,true
+Louisiana,2023-07,186,true
+Louisiana,2023-08,206,true
+Louisiana,2023-09,189,true
+Louisiana,2023-10,184,true
+Louisiana,2023-11,191,true
+Louisiana,2023-12,150,true
+Louisiana,2024-01,155,true
+Louisiana,2024-02,196,true
+Louisiana,2024-03,218,true
+Louisiana,2024-04,198,true
+Louisiana,2024-05,244,true
+Louisiana,2024-06,199,true
+Louisiana,2024-07,199,true
+Louisiana,2024-08,224,true
+Louisiana,2024-09,161,true
+Louisiana,2024-10,261,true
+Louisiana,2024-11,216,true
+Louisiana,2024-12,218,true
+Louisiana,2025-01,213,true
+Louisiana,2025-02,277,true
+Louisiana,2025-03,395,true
+Louisiana,2025-04,430,true
+Louisiana,2025-05,374,true
+Louisiana,2025-06,449,true
+Louisiana,2025-07,455,true
+Louisiana,2025-08,487,true
+Louisiana,2025-09,471,true
+Louisiana,2025-10,550,true
+Louisiana,2025-11,512,true
+Louisiana,2025-12,644,true
+Louisiana,2026-01,472,true
+Louisiana,2026-02,459,true
+Louisiana,2026-03,569,true
+Louisiana,2026-04,580,true
+Louisiana,2026-05,569,true
+Louisiana,2026-06,693,true
+Louisiana,2026-07,802,true
+Louisiana,2026-08,82,false
+Maine,2022-10,260,true
+Maine,2022-11,124,true
+Maine,2022-12,82,true
+Maine,2023-01,133,true
+Maine,2023-02,11,true
+Maine,2023-03,63,true
+Maine,2023-04,76,true
+Maine,2023-05,45,true
+Maine,2023-06,50,true
+Maine,2023-07,25,true
+Maine,2023-08,12,true
+Maine,2023-09,15,true
+Maine,2023-10,10,true
+Maine,2023-11,14,true
+Maine,2023-12,7,true
+Maine,2024-01,16,true
+Maine,2024-02,18,true
+Maine,2024-03,13,true
+Maine,2024-04,21,true
+Maine,2024-05,17,true
+Maine,2024-06,13,true
+Maine,2024-07,12,true
+Maine,2024-08,21,true
+Maine,2024-09,10,true
+Maine,2024-10,2,true
+Maine,2024-11,12,true
+Maine,2024-12,14,true
+Maine,2025-01,15,true
+Maine,2025-02,23,true
+Maine,2025-03,11,true
+Maine,2025-04,20,true
+Maine,2025-05,19,true
+Maine,2025-06,35,true
+Maine,2025-07,29,true
+Maine,2025-08,32,true
+Maine,2025-09,29,true
+Maine,2025-10,37,true
+Maine,2025-11,32,true
+Maine,2025-12,33,true
+Maine,2026-01,205,true
+Maine,2026-02,28,true
+Maine,2026-03,31,true
+Maine,2026-04,36,true
+Maine,2026-05,60,true
+Maine,2026-06,75,true
+Maine,2026-07,53,true
+Maine,2026-08,9,false
+Maryland,2022-10,211,true
+Maryland,2022-11,202,true
+Maryland,2022-12,175,true
+Maryland,2023-01,90,true
+Maryland,2023-02,161,true
+Maryland,2023-03,114,true
+Maryland,2023-04,99,true
+Maryland,2023-05,167,true
+Maryland,2023-06,160,true
+Maryland,2023-07,211,true
+Maryland,2023-08,161,true
+Maryland,2023-09,129,true
+Maryland,2023-10,99,true
+Maryland,2023-11,87,true
+Maryland,2023-12,74,true
+Maryland,2024-01,78,true
+Maryland,2024-02,96,true
+Maryland,2024-03,118,true
+Maryland,2024-04,117,true
+Maryland,2024-05,125,true
+Maryland,2024-06,103,true
+Maryland,2024-07,122,true
+Maryland,2024-08,118,true
+Maryland,2024-09,190,true
+Maryland,2024-10,149,true
+Maryland,2024-11,102,true
+Maryland,2024-12,87,true
+Maryland,2025-01,197,true
+Maryland,2025-02,281,true
+Maryland,2025-03,308,true
+Maryland,2025-04,232,true
+Maryland,2025-05,374,true
+Maryland,2025-06,466,true
+Maryland,2025-07,407,true
+Maryland,2025-08,350,true
+Maryland,2025-09,529,true
+Maryland,2025-10,472,true
+Maryland,2025-11,559,true
+Maryland,2025-12,736,true
+Maryland,2026-01,831,true
+Maryland,2026-02,774,true
+Maryland,2026-03,440,true
+Maryland,2026-04,659,true
+Maryland,2026-05,472,true
+Maryland,2026-06,546,true
+Maryland,2026-07,544,true
+Maryland,2026-08,137,false
+Massachusetts,2022-10,807,true
+Massachusetts,2022-11,730,true
+Massachusetts,2022-12,771,true
+Massachusetts,2023-01,862,true
+Massachusetts,2023-02,587,true
+Massachusetts,2023-03,647,true
+Massachusetts,2023-04,556,true
+Massachusetts,2023-05,336,true
+Massachusetts,2023-06,208,true
+Massachusetts,2023-07,160,true
+Massachusetts,2023-08,122,true
+Massachusetts,2023-09,87,true
+Massachusetts,2023-10,142,true
+Massachusetts,2023-11,91,true
+Massachusetts,2023-12,111,true
+Massachusetts,2024-01,76,true
+Massachusetts,2024-02,125,true
+Massachusetts,2024-03,122,true
+Massachusetts,2024-04,146,true
+Massachusetts,2024-05,150,true
+Massachusetts,2024-06,110,true
+Massachusetts,2024-07,125,true
+Massachusetts,2024-08,105,true
+Massachusetts,2024-09,96,true
+Massachusetts,2024-10,115,true
+Massachusetts,2024-11,105,true
+Massachusetts,2024-12,115,true
+Massachusetts,2025-01,172,true
+Massachusetts,2025-02,231,true
+Massachusetts,2025-03,451,true
+Massachusetts,2025-04,175,true
+Massachusetts,2025-05,1456,true
+Massachusetts,2025-06,412,true
+Massachusetts,2025-07,303,true
+Massachusetts,2025-08,316,true
+Massachusetts,2025-09,1392,true
+Massachusetts,2025-10,408,true
+Massachusetts,2025-11,423,true
+Massachusetts,2025-12,573,true
+Massachusetts,2026-01,519,true
+Massachusetts,2026-02,405,true
+Massachusetts,2026-03,539,true
+Massachusetts,2026-04,419,true
+Massachusetts,2026-05,402,true
+Massachusetts,2026-06,564,true
+Massachusetts,2026-07,572,true
+Massachusetts,2026-08,106,false
+Michigan,2022-10,124,true
+Michigan,2022-11,153,true
+Michigan,2022-12,88,true
+Michigan,2023-01,110,true
+Michigan,2023-02,83,true
+Michigan,2023-03,73,true
+Michigan,2023-04,133,true
+Michigan,2023-05,135,true
+Michigan,2023-06,80,true
+Michigan,2023-07,86,true
+Michigan,2023-08,128,true
+Michigan,2023-09,83,true
+Michigan,2023-10,97,true
+Michigan,2023-11,94,true
+Michigan,2023-12,72,true
+Michigan,2024-01,101,true
+Michigan,2024-02,92,true
+Michigan,2024-03,73,true
+Michigan,2024-04,100,true
+Michigan,2024-05,59,true
+Michigan,2024-06,65,true
+Michigan,2024-07,95,true
+Michigan,2024-08,86,true
+Michigan,2024-09,68,true
+Michigan,2024-10,103,true
+Michigan,2024-11,61,true
+Michigan,2024-12,56,true
+Michigan,2025-01,89,true
+Michigan,2025-02,157,true
+Michigan,2025-03,189,true
+Michigan,2025-04,241,true
+Michigan,2025-05,205,true
+Michigan,2025-06,348,true
+Michigan,2025-07,353,true
+Michigan,2025-08,278,true
+Michigan,2025-09,346,true
+Michigan,2025-10,356,true
+Michigan,2025-11,359,true
+Michigan,2025-12,416,true
+Michigan,2026-01,477,true
+Michigan,2026-02,442,true
+Michigan,2026-03,381,true
+Michigan,2026-04,430,true
+Michigan,2026-05,355,true
+Michigan,2026-06,460,true
+Michigan,2026-07,504,true
+Michigan,2026-08,76,false
+Minnesota,2022-10,98,true
+Minnesota,2022-11,76,true
+Minnesota,2022-12,90,true
+Minnesota,2023-01,92,true
+Minnesota,2023-02,84,true
+Minnesota,2023-03,105,true
+Minnesota,2023-04,109,true
+Minnesota,2023-05,112,true
+Minnesota,2023-06,93,true
+Minnesota,2023-07,102,true
+Minnesota,2023-08,120,true
+Minnesota,2023-09,95,true
+Minnesota,2023-10,81,true
+Minnesota,2023-11,67,true
+Minnesota,2023-12,70,true
+Minnesota,2024-01,71,true
+Minnesota,2024-02,81,true
+Minnesota,2024-03,55,true
+Minnesota,2024-04,114,true
+Minnesota,2024-05,103,true
+Minnesota,2024-06,75,true
+Minnesota,2024-07,89,true
+Minnesota,2024-08,70,true
+Minnesota,2024-09,72,true
+Minnesota,2024-10,95,true
+Minnesota,2024-11,57,true
+Minnesota,2024-12,48,true
+Minnesota,2025-01,134,true
+Minnesota,2025-02,137,true
+Minnesota,2025-03,125,true
+Minnesota,2025-04,119,true
+Minnesota,2025-05,211,true
+Minnesota,2025-06,247,true
+Minnesota,2025-07,212,true
+Minnesota,2025-08,215,true
+Minnesota,2025-09,218,true
+Minnesota,2025-10,244,true
+Minnesota,2025-11,177,true
+Minnesota,2025-12,819,true
+Minnesota,2026-01,2524,true
+Minnesota,2026-02,643,true
+Minnesota,2026-03,141,true
+Minnesota,2026-04,179,true
+Minnesota,2026-05,196,true
+Minnesota,2026-06,185,true
+Minnesota,2026-07,247,true
+Minnesota,2026-08,39,false
+Mississippi,2022-10,111,true
+Mississippi,2022-11,106,true
+Mississippi,2022-12,120,true
+Mississippi,2023-01,160,true
+Mississippi,2023-02,167,true
+Mississippi,2023-03,134,true
+Mississippi,2023-04,130,true
+Mississippi,2023-05,118,true
+Mississippi,2023-06,149,true
+Mississippi,2023-07,125,true
+Mississippi,2023-08,113,true
+Mississippi,2023-09,107,true
+Mississippi,2023-10,99,true
+Mississippi,2023-11,118,true
+Mississippi,2023-12,103,true
+Mississippi,2024-01,107,true
+Mississippi,2024-02,124,true
+Mississippi,2024-03,112,true
+Mississippi,2024-04,122,true
+Mississippi,2024-05,124,true
+Mississippi,2024-06,112,true
+Mississippi,2024-07,137,true
+Mississippi,2024-08,119,true
+Mississippi,2024-09,112,true
+Mississippi,2024-10,137,true
+Mississippi,2024-11,118,true
+Mississippi,2024-12,134,true
+Mississippi,2025-01,200,true
+Mississippi,2025-02,175,true
+Mississippi,2025-03,214,true
+Mississippi,2025-04,191,true
+Mississippi,2025-05,191,true
+Mississippi,2025-06,211,true
+Mississippi,2025-07,184,true
+Mississippi,2025-08,216,true
+Mississippi,2025-09,203,true
+Mississippi,2025-10,202,true
+Mississippi,2025-11,248,true
+Mississippi,2025-12,321,true
+Mississippi,2026-01,300,true
+Mississippi,2026-02,274,true
+Mississippi,2026-03,311,true
+Mississippi,2026-04,314,true
+Mississippi,2026-05,321,true
+Mississippi,2026-06,468,true
+Mississippi,2026-07,408,true
+Mississippi,2026-08,68,false
+Missouri,2022-10,102,true
+Missouri,2022-11,91,true
+Missouri,2022-12,60,true
+Missouri,2023-01,43,true
+Missouri,2023-02,80,true
+Missouri,2023-03,72,true
+Missouri,2023-04,61,true
+Missouri,2023-05,71,true
+Missouri,2023-06,65,true
+Missouri,2023-07,54,true
+Missouri,2023-08,56,true
+Missouri,2023-09,59,true
+Missouri,2023-10,80,true
+Missouri,2023-11,86,true
+Missouri,2023-12,60,true
+Missouri,2024-01,131,true
+Missouri,2024-02,112,true
+Missouri,2024-03,118,true
+Missouri,2024-04,119,true
+Missouri,2024-05,125,true
+Missouri,2024-06,69,true
+Missouri,2024-07,89,true
+Missouri,2024-08,71,true
+Missouri,2024-09,87,true
+Missouri,2024-10,109,true
+Missouri,2024-11,70,true
+Missouri,2024-12,65,true
+Missouri,2025-01,79,true
+Missouri,2025-02,181,true
+Missouri,2025-03,170,true
+Missouri,2025-04,148,true
+Missouri,2025-05,182,true
+Missouri,2025-06,260,true
+Missouri,2025-07,229,true
+Missouri,2025-08,235,true
+Missouri,2025-09,207,true
+Missouri,2025-10,264,true
+Missouri,2025-11,275,true
+Missouri,2025-12,319,true
+Missouri,2026-01,342,true
+Missouri,2026-02,319,true
+Missouri,2026-03,403,true
+Missouri,2026-04,390,true
+Missouri,2026-05,311,true
+Missouri,2026-06,404,true
+Missouri,2026-07,512,true
+Missouri,2026-08,61,false
+Montana,2022-10,20,true
+Montana,2022-11,22,true
+Montana,2022-12,18,true
+Montana,2023-01,17,true
+Montana,2023-02,17,true
+Montana,2023-03,9,true
+Montana,2023-04,4,true
+Montana,2023-05,6,true
+Montana,2023-06,5,true
+Montana,2023-07,4,true
+Montana,2023-08,7,true
+Montana,2023-09,3,true
+Montana,2023-10,1,true
+Montana,2023-11,0,true
+Montana,2023-12,2,true
+Montana,2024-01,3,true
+Montana,2024-02,9,true
+Montana,2024-03,7,true
+Montana,2024-04,7,true
+Montana,2024-05,10,true
+Montana,2024-06,9,true
+Montana,2024-07,11,true
+Montana,2024-08,7,true
+Montana,2024-09,3,true
+Montana,2024-10,4,true
+Montana,2024-11,0,true
+Montana,2024-12,2,true
+Montana,2025-01,12,true
+Montana,2025-02,15,true
+Montana,2025-03,9,true
+Montana,2025-04,8,true
+Montana,2025-05,8,true
+Montana,2025-06,13,true
+Montana,2025-07,9,true
+Montana,2025-08,7,true
+Montana,2025-09,9,true
+Montana,2025-10,19,true
+Montana,2025-11,14,true
+Montana,2025-12,18,true
+Montana,2026-01,16,true
+Montana,2026-02,15,true
+Montana,2026-03,10,true
+Montana,2026-04,24,true
+Montana,2026-05,18,true
+Montana,2026-06,50,true
+Montana,2026-07,66,true
+Montana,2026-08,3,false
+Nebraska,2022-10,148,true
+Nebraska,2022-11,157,true
+Nebraska,2022-12,113,true
+Nebraska,2023-01,189,true
+Nebraska,2023-02,196,true
+Nebraska,2023-03,162,true
+Nebraska,2023-04,106,true
+Nebraska,2023-05,104,true
+Nebraska,2023-06,62,true
+Nebraska,2023-07,40,true
+Nebraska,2023-08,39,true
+Nebraska,2023-09,33,true
+Nebraska,2023-10,31,true
+Nebraska,2023-11,31,true
+Nebraska,2023-12,22,true
+Nebraska,2024-01,35,true
+Nebraska,2024-02,42,true
+Nebraska,2024-03,27,true
+Nebraska,2024-04,35,true
+Nebraska,2024-05,23,true
+Nebraska,2024-06,28,true
+Nebraska,2024-07,24,true
+Nebraska,2024-08,29,true
+Nebraska,2024-09,31,true
+Nebraska,2024-10,41,true
+Nebraska,2024-11,42,true
+Nebraska,2024-12,30,true
+Nebraska,2025-01,68,true
+Nebraska,2025-02,131,true
+Nebraska,2025-03,107,true
+Nebraska,2025-04,106,true
+Nebraska,2025-05,156,true
+Nebraska,2025-06,198,true
+Nebraska,2025-07,121,true
+Nebraska,2025-08,143,true
+Nebraska,2025-09,151,true
+Nebraska,2025-10,159,true
+Nebraska,2025-11,161,true
+Nebraska,2025-12,166,true
+Nebraska,2026-01,180,true
+Nebraska,2026-02,176,true
+Nebraska,2026-03,196,true
+Nebraska,2026-04,200,true
+Nebraska,2026-05,194,true
+Nebraska,2026-06,229,true
+Nebraska,2026-07,230,true
+Nebraska,2026-08,31,false
+Nevada,2022-10,48,true
+Nevada,2022-11,40,true
+Nevada,2022-12,32,true
+Nevada,2023-01,63,true
+Nevada,2023-02,65,true
+Nevada,2023-03,60,true
+Nevada,2023-04,49,true
+Nevada,2023-05,68,true
+Nevada,2023-06,91,true
+Nevada,2023-07,54,true
+Nevada,2023-08,74,true
+Nevada,2023-09,50,true
+Nevada,2023-10,52,true
+Nevada,2023-11,58,true
+Nevada,2023-12,54,true
+Nevada,2024-01,41,true
+Nevada,2024-02,84,true
+Nevada,2024-03,74,true
+Nevada,2024-04,82,true
+Nevada,2024-05,95,true
+Nevada,2024-06,67,true
+Nevada,2024-07,47,true
+Nevada,2024-08,71,true
+Nevada,2024-09,67,true
+Nevada,2024-10,48,true
+Nevada,2024-11,35,true
+Nevada,2024-12,47,true
+Nevada,2025-01,64,true
+Nevada,2025-02,144,true
+Nevada,2025-03,198,true
+Nevada,2025-04,276,true
+Nevada,2025-05,278,true
+Nevada,2025-06,310,true
+Nevada,2025-07,313,true
+Nevada,2025-08,284,true
+Nevada,2025-09,270,true
+Nevada,2025-10,240,true
+Nevada,2025-11,214,true
+Nevada,2025-12,272,true
+Nevada,2026-01,242,true
+Nevada,2026-02,193,true
+Nevada,2026-03,299,true
+Nevada,2026-04,353,true
+Nevada,2026-05,304,true
+Nevada,2026-06,334,true
+Nevada,2026-07,314,true
+Nevada,2026-08,48,false
+New Hampshire,2022-10,35,true
+New Hampshire,2022-11,33,true
+New Hampshire,2022-12,47,true
+New Hampshire,2023-01,84,true
+New Hampshire,2023-02,54,true
+New Hampshire,2023-03,17,true
+New Hampshire,2023-04,25,true
+New Hampshire,2023-05,16,true
+New Hampshire,2023-06,11,true
+New Hampshire,2023-07,14,true
+New Hampshire,2023-08,10,true
+New Hampshire,2023-09,10,true
+New Hampshire,2023-10,7,true
+New Hampshire,2023-11,6,true
+New Hampshire,2023-12,6,true
+New Hampshire,2024-01,3,true
+New Hampshire,2024-02,8,true
+New Hampshire,2024-03,5,true
+New Hampshire,2024-04,5,true
+New Hampshire,2024-05,4,true
+New Hampshire,2024-06,5,true
+New Hampshire,2024-07,4,true
+New Hampshire,2024-08,5,true
+New Hampshire,2024-09,10,true
+New Hampshire,2024-10,6,true
+New Hampshire,2024-11,7,true
+New Hampshire,2024-12,13,true
+New Hampshire,2025-01,23,true
+New Hampshire,2025-02,39,true
+New Hampshire,2025-03,32,true
+New Hampshire,2025-04,23,true
+New Hampshire,2025-05,22,true
+New Hampshire,2025-06,27,true
+New Hampshire,2025-07,30,true
+New Hampshire,2025-08,29,true
+New Hampshire,2025-09,18,true
+New Hampshire,2025-10,51,true
+New Hampshire,2025-11,49,true
+New Hampshire,2025-12,39,true
+New Hampshire,2026-01,32,true
+New Hampshire,2026-02,30,true
+New Hampshire,2026-03,43,true
+New Hampshire,2026-04,36,true
+New Hampshire,2026-05,70,true
+New Hampshire,2026-06,83,true
+New Hampshire,2026-07,49,true
+New Hampshire,2026-08,13,false
+New Jersey,2022-10,1367,true
+New Jersey,2022-11,1277,true
+New Jersey,2022-12,997,true
+New Jersey,2023-01,1310,true
+New Jersey,2023-02,1278,true
+New Jersey,2023-03,1023,true
+New Jersey,2023-04,694,true
+New Jersey,2023-05,805,true
+New Jersey,2023-06,747,true
+New Jersey,2023-07,549,true
+New Jersey,2023-08,506,true
+New Jersey,2023-09,359,true
+New Jersey,2023-10,345,true
+New Jersey,2023-11,277,true
+New Jersey,2023-12,304,true
+New Jersey,2024-01,301,true
+New Jersey,2024-02,336,true
+New Jersey,2024-03,289,true
+New Jersey,2024-04,363,true
+New Jersey,2024-05,344,true
+New Jersey,2024-06,299,true
+New Jersey,2024-07,343,true
+New Jersey,2024-08,352,true
+New Jersey,2024-09,315,true
+New Jersey,2024-10,354,true
+New Jersey,2024-11,315,true
+New Jersey,2024-12,332,true
+New Jersey,2025-01,426,true
+New Jersey,2025-02,541,true
+New Jersey,2025-03,494,true
+New Jersey,2025-04,426,true
+New Jersey,2025-05,563,true
+New Jersey,2025-06,879,true
+New Jersey,2025-07,835,true
+New Jersey,2025-08,848,true
+New Jersey,2025-09,815,true
+New Jersey,2025-10,920,true
+New Jersey,2025-11,958,true
+New Jersey,2025-12,1398,true
+New Jersey,2026-01,1452,true
+New Jersey,2026-02,862,true
+New Jersey,2026-03,927,true
+New Jersey,2026-04,859,true
+New Jersey,2026-05,853,true
+New Jersey,2026-06,1663,true
+New Jersey,2026-07,2112,true
+New Jersey,2026-08,293,false
+New Mexico,2022-10,10,true
+New Mexico,2022-11,32,true
+New Mexico,2022-12,16,true
+New Mexico,2023-01,8,true
+New Mexico,2023-02,12,true
+New Mexico,2023-03,10,true
+New Mexico,2023-04,10,true
+New Mexico,2023-05,9,true
+New Mexico,2023-06,9,true
+New Mexico,2023-07,7,true
+New Mexico,2023-08,10,true
+New Mexico,2023-09,35,true
+New Mexico,2023-10,13,true
+New Mexico,2023-11,4,true
+New Mexico,2023-12,5,true
+New Mexico,2024-01,9,true
+New Mexico,2024-02,16,true
+New Mexico,2024-03,11,true
+New Mexico,2024-04,13,true
+New Mexico,2024-05,12,true
+New Mexico,2024-06,9,true
+New Mexico,2024-07,20,true
+New Mexico,2024-08,13,true
+New Mexico,2024-09,15,true
+New Mexico,2024-10,27,true
+New Mexico,2024-11,32,true
+New Mexico,2024-12,29,true
+New Mexico,2025-01,36,true
+New Mexico,2025-02,55,true
+New Mexico,2025-03,87,true
+New Mexico,2025-04,68,true
+New Mexico,2025-05,73,true
+New Mexico,2025-06,100,true
+New Mexico,2025-07,176,true
+New Mexico,2025-08,374,true
+New Mexico,2025-09,570,true
+New Mexico,2025-10,719,true
+New Mexico,2025-11,442,true
+New Mexico,2025-12,649,true
+New Mexico,2026-01,484,true
+New Mexico,2026-02,627,true
+New Mexico,2026-03,93,true
+New Mexico,2026-04,126,true
+New Mexico,2026-05,112,true
+New Mexico,2026-06,616,true
+New Mexico,2026-07,729,true
+New Mexico,2026-08,85,false
+New York,2022-10,907,true
+New York,2022-11,917,true
+New York,2022-12,850,true
+New York,2023-01,1201,true
+New York,2023-02,1008,true
+New York,2023-03,921,true
+New York,2023-04,834,true
+New York,2023-05,913,true
+New York,2023-06,926,true
+New York,2023-07,945,true
+New York,2023-08,901,true
+New York,2023-09,629,true
+New York,2023-10,721,true
+New York,2023-11,685,true
+New York,2023-12,612,true
+New York,2024-01,528,true
+New York,2024-02,483,true
+New York,2024-03,501,true
+New York,2024-04,404,true
+New York,2024-05,347,true
+New York,2024-06,298,true
+New York,2024-07,333,true
+New York,2024-08,263,true
+New York,2024-09,207,true
+New York,2024-10,282,true
+New York,2024-11,230,true
+New York,2024-12,182,true
+New York,2025-01,303,true
+New York,2025-02,463,true
+New York,2025-03,442,true
+New York,2025-04,531,true
+New York,2025-05,578,true
+New York,2025-06,1376,true
+New York,2025-07,1339,true
+New York,2025-08,1059,true
+New York,2025-09,983,true
+New York,2025-10,1212,true
+New York,2025-11,1412,true
+New York,2025-12,1448,true
+New York,2026-01,1438,true
+New York,2026-02,1094,true
+New York,2026-03,1109,true
+New York,2026-04,869,true
+New York,2026-05,927,true
+New York,2026-06,1193,true
+New York,2026-07,1567,true
+New York,2026-08,311,false
+North Carolina,2022-10,286,true
+North Carolina,2022-11,225,true
+North Carolina,2022-12,171,true
+North Carolina,2023-01,197,true
+North Carolina,2023-02,181,true
+North Carolina,2023-03,156,true
+North Carolina,2023-04,169,true
+North Carolina,2023-05,172,true
+North Carolina,2023-06,164,true
+North Carolina,2023-07,152,true
+North Carolina,2023-08,164,true
+North Carolina,2023-09,144,true
+North Carolina,2023-10,142,true
+North Carolina,2023-11,140,true
+North Carolina,2023-12,96,true
+North Carolina,2024-01,120,true
+North Carolina,2024-02,114,true
+North Carolina,2024-03,138,true
+North Carolina,2024-04,142,true
+North Carolina,2024-05,144,true
+North Carolina,2024-06,136,true
+North Carolina,2024-07,160,true
+North Carolina,2024-08,146,true
+North Carolina,2024-09,124,true
+North Carolina,2024-10,155,true
+North Carolina,2024-11,137,true
+North Carolina,2024-12,114,true
+North Carolina,2025-01,200,true
+North Carolina,2025-02,270,true
+North Carolina,2025-03,347,true
+North Carolina,2025-04,284,true
+North Carolina,2025-05,439,true
+North Carolina,2025-06,436,true
+North Carolina,2025-07,426,true
+North Carolina,2025-08,387,true
+North Carolina,2025-09,404,true
+North Carolina,2025-10,507,true
+North Carolina,2025-11,799,true
+North Carolina,2025-12,611,true
+North Carolina,2026-01,612,true
+North Carolina,2026-02,585,true
+North Carolina,2026-03,834,true
+North Carolina,2026-04,771,true
+North Carolina,2026-05,646,true
+North Carolina,2026-06,703,true
+North Carolina,2026-07,798,true
+North Carolina,2026-08,95,false
+North Dakota,2022-10,6,true
+North Dakota,2022-11,6,true
+North Dakota,2022-12,1,true
+North Dakota,2023-01,6,true
+North Dakota,2023-02,4,true
+North Dakota,2023-03,5,true
+North Dakota,2023-04,4,true
+North Dakota,2023-05,6,true
+North Dakota,2023-06,6,true
+North Dakota,2023-07,5,true
+North Dakota,2023-08,3,true
+North Dakota,2023-09,7,true
+North Dakota,2023-10,5,true
+North Dakota,2023-11,5,true
+North Dakota,2023-12,11,true
+North Dakota,2024-01,7,true
+North Dakota,2024-02,8,true
+North Dakota,2024-03,12,true
+North Dakota,2024-04,8,true
+North Dakota,2024-05,11,true
+North Dakota,2024-06,4,true
+North Dakota,2024-07,13,true
+North Dakota,2024-08,9,true
+North Dakota,2024-09,4,true
+North Dakota,2024-10,4,true
+North Dakota,2024-11,5,true
+North Dakota,2024-12,3,true
+North Dakota,2025-01,6,true
+North Dakota,2025-02,15,true
+North Dakota,2025-03,8,true
+North Dakota,2025-04,20,true
+North Dakota,2025-05,22,true
+North Dakota,2025-06,20,true
+North Dakota,2025-07,18,true
+North Dakota,2025-08,30,true
+North Dakota,2025-09,48,true
+North Dakota,2025-10,29,true
+North Dakota,2025-11,19,true
+North Dakota,2025-12,19,true
+North Dakota,2026-01,23,true
+North Dakota,2026-02,17,true
+North Dakota,2026-03,44,true
+North Dakota,2026-04,33,true
+North Dakota,2026-05,40,true
+North Dakota,2026-06,75,true
+North Dakota,2026-07,53,true
+North Dakota,2026-08,10,false
+Northern Mariana Islands,2022-10,0,true
+Northern Mariana Islands,2022-11,0,true
+Northern Mariana Islands,2022-12,0,true
+Northern Mariana Islands,2023-01,0,true
+Northern Mariana Islands,2023-02,2,true
+Northern Mariana Islands,2023-03,2,true
+Northern Mariana Islands,2023-04,0,true
+Northern Mariana Islands,2023-05,2,true
+Northern Mariana Islands,2023-06,2,true
+Northern Mariana Islands,2023-07,0,true
+Northern Mariana Islands,2023-08,1,true
+Northern Mariana Islands,2023-09,8,true
+Northern Mariana Islands,2023-10,1,true
+Northern Mariana Islands,2023-11,2,true
+Northern Mariana Islands,2023-12,1,true
+Northern Mariana Islands,2024-01,3,true
+Northern Mariana Islands,2024-02,2,true
+Northern Mariana Islands,2024-03,0,true
+Northern Mariana Islands,2024-04,1,true
+Northern Mariana Islands,2024-05,1,true
+Northern Mariana Islands,2024-06,0,true
+Northern Mariana Islands,2024-07,3,true
+Northern Mariana Islands,2024-08,1,true
+Northern Mariana Islands,2024-09,2,true
+Northern Mariana Islands,2024-10,4,true
+Northern Mariana Islands,2024-11,1,true
+Northern Mariana Islands,2024-12,2,true
+Northern Mariana Islands,2025-01,8,true
+Northern Mariana Islands,2025-02,4,true
+Northern Mariana Islands,2025-03,5,true
+Northern Mariana Islands,2025-04,3,true
+Northern Mariana Islands,2025-05,3,true
+Northern Mariana Islands,2025-06,7,true
+Northern Mariana Islands,2025-07,12,true
+Northern Mariana Islands,2025-08,13,true
+Northern Mariana Islands,2025-09,15,true
+Northern Mariana Islands,2025-10,8,true
+Northern Mariana Islands,2025-11,14,true
+Northern Mariana Islands,2025-12,10,true
+Northern Mariana Islands,2026-01,11,true
+Northern Mariana Islands,2026-02,6,true
+Northern Mariana Islands,2026-03,10,true
+Northern Mariana Islands,2026-04,8,true
+Northern Mariana Islands,2026-05,6,true
+Northern Mariana Islands,2026-06,25,true
+Northern Mariana Islands,2026-07,6,true
+Northern Mariana Islands,2026-08,2,false
+Ohio,2022-10,209,true
+Ohio,2022-11,318,true
+Ohio,2022-12,254,true
+Ohio,2023-01,241,true
+Ohio,2023-02,227,true
+Ohio,2023-03,219,true
+Ohio,2023-04,150,true
+Ohio,2023-05,135,true
+Ohio,2023-06,122,true
+Ohio,2023-07,108,true
+Ohio,2023-08,105,true
+Ohio,2023-09,102,true
+Ohio,2023-10,110,true
+Ohio,2023-11,111,true
+Ohio,2023-12,99,true
+Ohio,2024-01,82,true
+Ohio,2024-02,111,true
+Ohio,2024-03,98,true
+Ohio,2024-04,89,true
+Ohio,2024-05,70,true
+Ohio,2024-06,71,true
+Ohio,2024-07,84,true
+Ohio,2024-08,65,true
+Ohio,2024-09,70,true
+Ohio,2024-10,77,true
+Ohio,2024-11,61,true
+Ohio,2024-12,70,true
+Ohio,2025-01,120,true
+Ohio,2025-02,185,true
+Ohio,2025-03,203,true
+Ohio,2025-04,245,true
+Ohio,2025-05,252,true
+Ohio,2025-06,376,true
+Ohio,2025-07,337,true
+Ohio,2025-08,345,true
+Ohio,2025-09,367,true
+Ohio,2025-10,516,true
+Ohio,2025-11,473,true
+Ohio,2025-12,582,true
+Ohio,2026-01,475,true
+Ohio,2026-02,421,true
+Ohio,2026-03,441,true
+Ohio,2026-04,407,true
+Ohio,2026-05,350,true
+Ohio,2026-06,496,true
+Ohio,2026-07,510,true
+Ohio,2026-08,127,false
+Oklahoma,2022-10,281,true
+Oklahoma,2022-11,263,true
+Oklahoma,2022-12,160,true
+Oklahoma,2023-01,205,true
+Oklahoma,2023-02,203,true
+Oklahoma,2023-03,197,true
+Oklahoma,2023-04,190,true
+Oklahoma,2023-05,212,true
+Oklahoma,2023-06,164,true
+Oklahoma,2023-07,161,true
+Oklahoma,2023-08,173,true
+Oklahoma,2023-09,200,true
+Oklahoma,2023-10,147,true
+Oklahoma,2023-11,105,true
+Oklahoma,2023-12,107,true
+Oklahoma,2024-01,119,true
+Oklahoma,2024-02,153,true
+Oklahoma,2024-03,146,true
+Oklahoma,2024-04,160,true
+Oklahoma,2024-05,165,true
+Oklahoma,2024-06,137,true
+Oklahoma,2024-07,170,true
+Oklahoma,2024-08,161,true
+Oklahoma,2024-09,155,true
+Oklahoma,2024-10,174,true
+Oklahoma,2024-11,178,true
+Oklahoma,2024-12,160,true
+Oklahoma,2025-01,234,true
+Oklahoma,2025-02,244,true
+Oklahoma,2025-03,300,true
+Oklahoma,2025-04,315,true
+Oklahoma,2025-05,367,true
+Oklahoma,2025-06,382,true
+Oklahoma,2025-07,406,true
+Oklahoma,2025-08,400,true
+Oklahoma,2025-09,644,true
+Oklahoma,2025-10,706,true
+Oklahoma,2025-11,619,true
+Oklahoma,2025-12,633,true
+Oklahoma,2026-01,550,true
+Oklahoma,2026-02,556,true
+Oklahoma,2026-03,613,true
+Oklahoma,2026-04,637,true
+Oklahoma,2026-05,628,true
+Oklahoma,2026-06,768,true
+Oklahoma,2026-07,632,true
+Oklahoma,2026-08,110,false
+Oregon,2022-10,12,true
+Oregon,2022-11,12,true
+Oregon,2022-12,11,true
+Oregon,2023-01,22,true
+Oregon,2023-02,31,true
+Oregon,2023-03,41,true
+Oregon,2023-04,15,true
+Oregon,2023-05,17,true
+Oregon,2023-06,8,true
+Oregon,2023-07,17,true
+Oregon,2023-08,17,true
+Oregon,2023-09,5,true
+Oregon,2023-10,12,true
+Oregon,2023-11,16,true
+Oregon,2023-12,7,true
+Oregon,2024-01,7,true
+Oregon,2024-02,9,true
+Oregon,2024-03,16,true
+Oregon,2024-04,14,true
+Oregon,2024-05,11,true
+Oregon,2024-06,4,true
+Oregon,2024-07,10,true
+Oregon,2024-08,14,true
+Oregon,2024-09,15,true
+Oregon,2024-10,7,true
+Oregon,2024-11,3,true
+Oregon,2024-12,11,true
+Oregon,2025-01,39,true
+Oregon,2025-02,43,true
+Oregon,2025-03,13,true
+Oregon,2025-04,16,true
+Oregon,2025-05,37,true
+Oregon,2025-06,103,true
+Oregon,2025-07,105,true
+Oregon,2025-08,106,true
+Oregon,2025-09,105,true
+Oregon,2025-10,417,true
+Oregon,2025-11,484,true
+Oregon,2025-12,349,true
+Oregon,2026-01,109,true
+Oregon,2026-02,41,true
+Oregon,2026-03,30,true
+Oregon,2026-04,64,true
+Oregon,2026-05,83,true
+Oregon,2026-06,186,true
+Oregon,2026-07,174,true
+Oregon,2026-08,25,false
+Pennsylvania,2022-10,233,true
+Pennsylvania,2022-11,254,true
+Pennsylvania,2022-12,241,true
+Pennsylvania,2023-01,320,true
+Pennsylvania,2023-02,310,true
+Pennsylvania,2023-03,174,true
+Pennsylvania,2023-04,172,true
+Pennsylvania,2023-05,243,true
+Pennsylvania,2023-06,123,true
+Pennsylvania,2023-07,169,true
+Pennsylvania,2023-08,206,true
+Pennsylvania,2023-09,144,true
+Pennsylvania,2023-10,101,true
+Pennsylvania,2023-11,116,true
+Pennsylvania,2023-12,96,true
+Pennsylvania,2024-01,99,true
+Pennsylvania,2024-02,115,true
+Pennsylvania,2024-03,136,true
+Pennsylvania,2024-04,153,true
+Pennsylvania,2024-05,144,true
+Pennsylvania,2024-06,115,true
+Pennsylvania,2024-07,149,true
+Pennsylvania,2024-08,109,true
+Pennsylvania,2024-09,120,true
+Pennsylvania,2024-10,165,true
+Pennsylvania,2024-11,146,true
+Pennsylvania,2024-12,156,true
+Pennsylvania,2025-01,290,true
+Pennsylvania,2025-02,393,true
+Pennsylvania,2025-03,447,true
+Pennsylvania,2025-04,348,true
+Pennsylvania,2025-05,448,true
+Pennsylvania,2025-06,739,true
+Pennsylvania,2025-07,678,true
+Pennsylvania,2025-08,567,true
+Pennsylvania,2025-09,748,true
+Pennsylvania,2025-10,824,true
+Pennsylvania,2025-11,827,true
+Pennsylvania,2025-12,931,true
+Pennsylvania,2026-01,801,true
+Pennsylvania,2026-02,649,true
+Pennsylvania,2026-03,583,true
+Pennsylvania,2026-04,713,true
+Pennsylvania,2026-05,707,true
+Pennsylvania,2026-06,976,true
+Pennsylvania,2026-07,1174,true
+Pennsylvania,2026-08,138,false
+Puerto Rico,2022-10,24,true
+Puerto Rico,2022-11,54,true
+Puerto Rico,2022-12,26,true
+Puerto Rico,2023-01,29,true
+Puerto Rico,2023-02,54,true
+Puerto Rico,2023-03,44,true
+Puerto Rico,2023-04,18,true
+Puerto Rico,2023-05,33,true
+Puerto Rico,2023-06,44,true
+Puerto Rico,2023-07,15,true
+Puerto Rico,2023-08,25,true
+Puerto Rico,2023-09,14,true
+Puerto Rico,2023-10,28,true
+Puerto Rico,2023-11,16,true
+Puerto Rico,2023-12,19,true
+Puerto Rico,2024-01,27,true
+Puerto Rico,2024-02,39,true
+Puerto Rico,2024-03,23,true
+Puerto Rico,2024-04,36,true
+Puerto Rico,2024-05,38,true
+Puerto Rico,2024-06,12,true
+Puerto Rico,2024-07,32,true
+Puerto Rico,2024-08,22,true
+Puerto Rico,2024-09,25,true
+Puerto Rico,2024-10,27,true
+Puerto Rico,2024-11,21,true
+Puerto Rico,2024-12,24,true
+Puerto Rico,2025-01,41,true
+Puerto Rico,2025-02,51,true
+Puerto Rico,2025-03,73,true
+Puerto Rico,2025-04,43,true
+Puerto Rico,2025-05,59,true
+Puerto Rico,2025-06,113,true
+Puerto Rico,2025-07,95,true
+Puerto Rico,2025-08,60,true
+Puerto Rico,2025-09,54,true
+Puerto Rico,2025-10,57,true
+Puerto Rico,2025-11,32,true
+Puerto Rico,2025-12,41,true
+Puerto Rico,2026-01,40,true
+Puerto Rico,2026-02,62,true
+Puerto Rico,2026-03,64,true
+Puerto Rico,2026-04,99,true
+Puerto Rico,2026-05,76,true
+Puerto Rico,2026-06,106,true
+Puerto Rico,2026-07,186,true
+Puerto Rico,2026-08,22,false
+Rhode Island,2022-10,18,true
+Rhode Island,2022-11,21,true
+Rhode Island,2022-12,23,true
+Rhode Island,2023-01,42,true
+Rhode Island,2023-02,41,true
+Rhode Island,2023-03,46,true
+Rhode Island,2023-04,62,true
+Rhode Island,2023-05,42,true
+Rhode Island,2023-06,28,true
+Rhode Island,2023-07,29,true
+Rhode Island,2023-08,39,true
+Rhode Island,2023-09,48,true
+Rhode Island,2023-10,34,true
+Rhode Island,2023-11,10,true
+Rhode Island,2023-12,14,true
+Rhode Island,2024-01,26,true
+Rhode Island,2024-02,33,true
+Rhode Island,2024-03,21,true
+Rhode Island,2024-04,22,true
+Rhode Island,2024-05,23,true
+Rhode Island,2024-06,17,true
+Rhode Island,2024-07,17,true
+Rhode Island,2024-08,10,true
+Rhode Island,2024-09,12,true
+Rhode Island,2024-10,19,true
+Rhode Island,2024-11,18,true
+Rhode Island,2024-12,16,true
+Rhode Island,2025-01,30,true
+Rhode Island,2025-02,56,true
+Rhode Island,2025-03,68,true
+Rhode Island,2025-04,45,true
+Rhode Island,2025-05,42,true
+Rhode Island,2025-06,69,true
+Rhode Island,2025-07,58,true
+Rhode Island,2025-08,44,true
+Rhode Island,2025-09,48,true
+Rhode Island,2025-10,59,true
+Rhode Island,2025-11,70,true
+Rhode Island,2025-12,57,true
+Rhode Island,2026-01,24,true
+Rhode Island,2026-02,21,true
+Rhode Island,2026-03,32,true
+Rhode Island,2026-04,44,true
+Rhode Island,2026-05,40,true
+Rhode Island,2026-06,50,true
+Rhode Island,2026-07,25,true
+Rhode Island,2026-08,7,false
+South Carolina,2022-10,264,true
+South Carolina,2022-11,363,true
+South Carolina,2022-12,147,true
+South Carolina,2023-01,160,true
+South Carolina,2023-02,166,true
+South Carolina,2023-03,193,true
+South Carolina,2023-04,146,true
+South Carolina,2023-05,118,true
+South Carolina,2023-06,103,true
+South Carolina,2023-07,80,true
+South Carolina,2023-08,83,true
+South Carolina,2023-09,89,true
+South Carolina,2023-10,91,true
+South Carolina,2023-11,94,true
+South Carolina,2023-12,87,true
+South Carolina,2024-01,100,true
+South Carolina,2024-02,105,true
+South Carolina,2024-03,110,true
+South Carolina,2024-04,126,true
+South Carolina,2024-05,123,true
+South Carolina,2024-06,107,true
+South Carolina,2024-07,113,true
+South Carolina,2024-08,114,true
+South Carolina,2024-09,101,true
+South Carolina,2024-10,121,true
+South Carolina,2024-11,105,true
+South Carolina,2024-12,108,true
+South Carolina,2025-01,140,true
+South Carolina,2025-02,253,true
+South Carolina,2025-03,350,true
+South Carolina,2025-04,347,true
+South Carolina,2025-05,345,true
+South Carolina,2025-06,381,true
+South Carolina,2025-07,362,true
+South Carolina,2025-08,396,true
+South Carolina,2025-09,415,true
+South Carolina,2025-10,395,true
+South Carolina,2025-11,466,true
+South Carolina,2025-12,433,true
+South Carolina,2026-01,385,true
+South Carolina,2026-02,434,true
+South Carolina,2026-03,495,true
+South Carolina,2026-04,537,true
+South Carolina,2026-05,574,true
+South Carolina,2026-06,617,true
+South Carolina,2026-07,666,true
+South Carolina,2026-08,94,false
+South Dakota,2022-10,36,true
+South Dakota,2022-11,33,true
+South Dakota,2022-12,17,true
+South Dakota,2023-01,25,true
+South Dakota,2023-02,17,true
+South Dakota,2023-03,21,true
+South Dakota,2023-04,22,true
+South Dakota,2023-05,36,true
+South Dakota,2023-06,17,true
+South Dakota,2023-07,23,true
+South Dakota,2023-08,25,true
+South Dakota,2023-09,16,true
+South Dakota,2023-10,15,true
+South Dakota,2023-11,15,true
+South Dakota,2023-12,8,true
+South Dakota,2024-01,13,true
+South Dakota,2024-02,14,true
+South Dakota,2024-03,14,true
+South Dakota,2024-04,17,true
+South Dakota,2024-05,16,true
+South Dakota,2024-06,12,true
+South Dakota,2024-07,12,true
+South Dakota,2024-08,19,true
+South Dakota,2024-09,23,true
+South Dakota,2024-10,18,true
+South Dakota,2024-11,15,true
+South Dakota,2024-12,22,true
+South Dakota,2025-01,32,true
+South Dakota,2025-02,19,true
+South Dakota,2025-03,38,true
+South Dakota,2025-04,37,true
+South Dakota,2025-05,43,true
+South Dakota,2025-06,40,true
+South Dakota,2025-07,42,true
+South Dakota,2025-08,53,true
+South Dakota,2025-09,68,true
+South Dakota,2025-10,51,true
+South Dakota,2025-11,49,true
+South Dakota,2025-12,74,true
+South Dakota,2026-01,56,true
+South Dakota,2026-02,83,true
+South Dakota,2026-03,64,true
+South Dakota,2026-04,65,true
+South Dakota,2026-05,73,true
+South Dakota,2026-06,78,true
+South Dakota,2026-07,63,true
+South Dakota,2026-08,8,false
+Tennessee,2022-10,360,true
+Tennessee,2022-11,471,true
+Tennessee,2022-12,483,true
+Tennessee,2023-01,564,true
+Tennessee,2023-02,347,true
+Tennessee,2023-03,202,true
+Tennessee,2023-04,156,true
+Tennessee,2023-05,172,true
+Tennessee,2023-06,180,true
+Tennessee,2023-07,160,true
+Tennessee,2023-08,140,true
+Tennessee,2023-09,133,true
+Tennessee,2023-10,150,true
+Tennessee,2023-11,161,true
+Tennessee,2023-12,138,true
+Tennessee,2024-01,168,true
+Tennessee,2024-02,187,true
+Tennessee,2024-03,197,true
+Tennessee,2024-04,241,true
+Tennessee,2024-05,258,true
+Tennessee,2024-06,220,true
+Tennessee,2024-07,243,true
+Tennessee,2024-08,233,true
+Tennessee,2024-09,185,true
+Tennessee,2024-10,230,true
+Tennessee,2024-11,182,true
+Tennessee,2024-12,214,true
+Tennessee,2025-01,240,true
+Tennessee,2025-02,425,true
+Tennessee,2025-03,607,true
+Tennessee,2025-04,590,true
+Tennessee,2025-05,666,true
+Tennessee,2025-06,600,true
+Tennessee,2025-07,611,true
+Tennessee,2025-08,701,true
+Tennessee,2025-09,825,true
+Tennessee,2025-10,1162,true
+Tennessee,2025-11,1111,true
+Tennessee,2025-12,1064,true
+Tennessee,2026-01,839,true
+Tennessee,2026-02,839,true
+Tennessee,2026-03,802,true
+Tennessee,2026-04,805,true
+Tennessee,2026-05,914,true
+Tennessee,2026-06,1058,true
+Tennessee,2026-07,1046,true
+Tennessee,2026-08,106,false
+Texas,2022-10,3948,true
+Texas,2022-11,3750,true
+Texas,2022-12,3215,true
+Texas,2023-01,3304,true
+Texas,2023-02,3287,true
+Texas,2023-03,3786,true
+Texas,2023-04,3199,true
+Texas,2023-05,3205,true
+Texas,2023-06,3006,true
+Texas,2023-07,3336,true
+Texas,2023-08,3157,true
+Texas,2023-09,3152,true
+Texas,2023-10,2448,true
+Texas,2023-11,2353,true
+Texas,2023-12,3736,true
+Texas,2024-01,2204,true
+Texas,2024-02,2533,true
+Texas,2024-03,2701,true
+Texas,2024-04,2474,true
+Texas,2024-05,2633,true
+Texas,2024-06,2344,true
+Texas,2024-07,2441,true
+Texas,2024-08,2597,true
+Texas,2024-09,2272,true
+Texas,2024-10,2630,true
+Texas,2024-11,2246,true
+Texas,2024-12,2470,true
+Texas,2025-01,3026,true
+Texas,2025-02,4032,true
+Texas,2025-03,4234,true
+Texas,2025-04,3931,true
+Texas,2025-05,5045,true
+Texas,2025-06,7264,true
+Texas,2025-07,6902,true
+Texas,2025-08,7935,true
+Texas,2025-09,8135,true
+Texas,2025-10,10026,true
+Texas,2025-11,9631,true
+Texas,2025-12,11179,true
+Texas,2026-01,9054,true
+Texas,2026-02,7154,true
+Texas,2026-03,7583,true
+Texas,2026-04,7524,true
+Texas,2026-05,7616,true
+Texas,2026-06,10877,true
+Texas,2026-07,12086,true
+Texas,2026-08,1803,false
+U.S. Virgin Islands,2022-10,0,true
+U.S. Virgin Islands,2022-11,2,true
+U.S. Virgin Islands,2022-12,1,true
+U.S. Virgin Islands,2023-01,0,true
+U.S. Virgin Islands,2023-02,1,true
+U.S. Virgin Islands,2023-03,0,true
+U.S. Virgin Islands,2023-04,1,true
+U.S. Virgin Islands,2023-05,4,true
+U.S. Virgin Islands,2023-06,1,true
+U.S. Virgin Islands,2023-07,5,true
+U.S. Virgin Islands,2023-08,1,true
+U.S. Virgin Islands,2023-09,3,true
+U.S. Virgin Islands,2023-10,0,true
+U.S. Virgin Islands,2023-11,2,true
+U.S. Virgin Islands,2023-12,1,true
+U.S. Virgin Islands,2024-01,2,true
+U.S. Virgin Islands,2024-02,3,true
+U.S. Virgin Islands,2024-03,5,true
+U.S. Virgin Islands,2024-04,0,true
+U.S. Virgin Islands,2024-05,2,true
+U.S. Virgin Islands,2024-06,4,true
+U.S. Virgin Islands,2024-07,7,true
+U.S. Virgin Islands,2024-08,5,true
+U.S. Virgin Islands,2024-09,42,true
+U.S. Virgin Islands,2024-10,12,true
+U.S. Virgin Islands,2024-11,6,true
+U.S. Virgin Islands,2024-12,5,true
+U.S. Virgin Islands,2025-01,18,true
+U.S. Virgin Islands,2025-02,8,true
+U.S. Virgin Islands,2025-03,10,true
+U.S. Virgin Islands,2025-04,5,true
+U.S. Virgin Islands,2025-05,7,true
+U.S. Virgin Islands,2025-06,32,true
+U.S. Virgin Islands,2025-07,18,true
+U.S. Virgin Islands,2025-08,21,true
+U.S. Virgin Islands,2025-09,17,true
+U.S. Virgin Islands,2025-10,10,true
+U.S. Virgin Islands,2025-11,14,true
+U.S. Virgin Islands,2025-12,7,true
+U.S. Virgin Islands,2026-01,14,true
+U.S. Virgin Islands,2026-02,8,true
+U.S. Virgin Islands,2026-03,13,true
+U.S. Virgin Islands,2026-04,13,true
+U.S. Virgin Islands,2026-05,0,true
+U.S. Virgin Islands,2026-06,11,true
+U.S. Virgin Islands,2026-07,10,true
+U.S. Virgin Islands,2026-08,0,false
+Utah,2022-10,258,true
+Utah,2022-11,158,true
+Utah,2022-12,365,true
+Utah,2023-01,249,true
+Utah,2023-02,80,true
+Utah,2023-03,116,true
+Utah,2023-04,78,true
+Utah,2023-05,91,true
+Utah,2023-06,104,true
+Utah,2023-07,81,true
+Utah,2023-08,82,true
+Utah,2023-09,102,true
+Utah,2023-10,104,true
+Utah,2023-11,110,true
+Utah,2023-12,83,true
+Utah,2024-01,80,true
+Utah,2024-02,101,true
+Utah,2024-03,129,true
+Utah,2024-04,154,true
+Utah,2024-05,150,true
+Utah,2024-06,106,true
+Utah,2024-07,136,true
+Utah,2024-08,140,true
+Utah,2024-09,107,true
+Utah,2024-10,153,true
+Utah,2024-11,120,true
+Utah,2024-12,134,true
+Utah,2025-01,258,true
+Utah,2025-02,316,true
+Utah,2025-03,270,true
+Utah,2025-04,235,true
+Utah,2025-05,319,true
+Utah,2025-06,355,true
+Utah,2025-07,363,true
+Utah,2025-08,393,true
+Utah,2025-09,395,true
+Utah,2025-10,426,true
+Utah,2025-11,385,true
+Utah,2025-12,511,true
+Utah,2026-01,327,true
+Utah,2026-02,440,true
+Utah,2026-03,459,true
+Utah,2026-04,521,true
+Utah,2026-05,559,true
+Utah,2026-06,613,true
+Utah,2026-07,548,true
+Utah,2026-08,71,false
+Vermont,2022-10,1,true
+Vermont,2022-11,7,true
+Vermont,2022-12,13,true
+Vermont,2023-01,13,true
+Vermont,2023-02,11,true
+Vermont,2023-03,5,true
+Vermont,2023-04,0,true
+Vermont,2023-05,3,true
+Vermont,2023-06,0,true
+Vermont,2023-07,1,true
+Vermont,2023-08,0,true
+Vermont,2023-09,3,true
+Vermont,2023-10,0,true
+Vermont,2023-11,3,true
+Vermont,2023-12,1,true
+Vermont,2024-01,6,true
+Vermont,2024-02,0,true
+Vermont,2024-03,1,true
+Vermont,2024-04,4,true
+Vermont,2024-05,1,true
+Vermont,2024-06,3,true
+Vermont,2024-07,0,true
+Vermont,2024-08,0,true
+Vermont,2024-09,0,true
+Vermont,2024-10,0,true
+Vermont,2024-11,0,true
+Vermont,2024-12,1,true
+Vermont,2025-01,4,true
+Vermont,2025-02,5,true
+Vermont,2025-03,2,true
+Vermont,2025-04,2,true
+Vermont,2025-05,3,true
+Vermont,2025-06,2,true
+Vermont,2025-07,3,true
+Vermont,2025-08,5,true
+Vermont,2025-09,5,true
+Vermont,2025-10,1,true
+Vermont,2025-11,4,true
+Vermont,2025-12,4,true
+Vermont,2026-01,2,true
+Vermont,2026-02,3,true
+Vermont,2026-03,11,true
+Vermont,2026-04,15,true
+Vermont,2026-05,24,true
+Vermont,2026-06,37,true
+Vermont,2026-07,32,true
+Vermont,2026-08,2,false
+Virginia,2022-10,189,true
+Virginia,2022-11,200,true
+Virginia,2022-12,186,true
+Virginia,2023-01,178,true
+Virginia,2023-02,156,true
+Virginia,2023-03,212,true
+Virginia,2023-04,174,true
+Virginia,2023-05,207,true
+Virginia,2023-06,213,true
+Virginia,2023-07,173,true
+Virginia,2023-08,165,true
+Virginia,2023-09,139,true
+Virginia,2023-10,134,true
+Virginia,2023-11,113,true
+Virginia,2023-12,132,true
+Virginia,2024-01,129,true
+Virginia,2024-02,142,true
+Virginia,2024-03,138,true
+Virginia,2024-04,164,true
+Virginia,2024-05,130,true
+Virginia,2024-06,133,true
+Virginia,2024-07,168,true
+Virginia,2024-08,174,true
+Virginia,2024-09,164,true
+Virginia,2024-10,176,true
+Virginia,2024-11,174,true
+Virginia,2024-12,169,true
+Virginia,2025-01,270,true
+Virginia,2025-02,726,true
+Virginia,2025-03,650,true
+Virginia,2025-04,591,true
+Virginia,2025-05,588,true
+Virginia,2025-06,888,true
+Virginia,2025-07,880,true
+Virginia,2025-08,789,true
+Virginia,2025-09,979,true
+Virginia,2025-10,1080,true
+Virginia,2025-11,764,true
+Virginia,2025-12,1050,true
+Virginia,2026-01,951,true
+Virginia,2026-02,747,true
+Virginia,2026-03,867,true
+Virginia,2026-04,910,true
+Virginia,2026-05,954,true
+Virginia,2026-06,1082,true
+Virginia,2026-07,805,true
+Virginia,2026-08,237,false
+Washington,2022-10,218,true
+Washington,2022-11,215,true
+Washington,2022-12,185,true
+Washington,2023-01,283,true
+Washington,2023-02,266,true
+Washington,2023-03,282,true
+Washington,2023-04,298,true
+Washington,2023-05,221,true
+Washington,2023-06,209,true
+Washington,2023-07,182,true
+Washington,2023-08,192,true
+Washington,2023-09,212,true
+Washington,2023-10,103,true
+Washington,2023-11,108,true
+Washington,2023-12,136,true
+Washington,2024-01,158,true
+Washington,2024-02,176,true
+Washington,2024-03,151,true
+Washington,2024-04,145,true
+Washington,2024-05,103,true
+Washington,2024-06,81,true
+Washington,2024-07,101,true
+Washington,2024-08,59,true
+Washington,2024-09,68,true
+Washington,2024-10,61,true
+Washington,2024-11,50,true
+Washington,2024-12,51,true
+Washington,2025-01,116,true
+Washington,2025-02,126,true
+Washington,2025-03,114,true
+Washington,2025-04,99,true
+Washington,2025-05,150,true
+Washington,2025-06,305,true
+Washington,2025-07,275,true
+Washington,2025-08,313,true
+Washington,2025-09,359,true
+Washington,2025-10,479,true
+Washington,2025-11,371,true
+Washington,2025-12,526,true
+Washington,2026-01,431,true
+Washington,2026-02,227,true
+Washington,2026-03,256,true
+Washington,2026-04,387,true
+Washington,2026-05,499,true
+Washington,2026-06,705,true
+Washington,2026-07,700,true
+Washington,2026-08,124,false
+West Virginia,2022-10,27,true
+West Virginia,2022-11,17,true
+West Virginia,2022-12,23,true
+West Virginia,2023-01,15,true
+West Virginia,2023-02,49,true
+West Virginia,2023-03,31,true
+West Virginia,2023-04,31,true
+West Virginia,2023-05,32,true
+West Virginia,2023-06,31,true
+West Virginia,2023-07,37,true
+West Virginia,2023-08,18,true
+West Virginia,2023-09,15,true
+West Virginia,2023-10,17,true
+West Virginia,2023-11,19,true
+West Virginia,2023-12,10,true
+West Virginia,2024-01,26,true
+West Virginia,2024-02,28,true
+West Virginia,2024-03,14,true
+West Virginia,2024-04,17,true
+West Virginia,2024-05,14,true
+West Virginia,2024-06,17,true
+West Virginia,2024-07,9,true
+West Virginia,2024-08,11,true
+West Virginia,2024-09,14,true
+West Virginia,2024-10,10,true
+West Virginia,2024-11,12,true
+West Virginia,2024-12,15,true
+West Virginia,2025-01,25,true
+West Virginia,2025-02,38,true
+West Virginia,2025-03,66,true
+West Virginia,2025-04,47,true
+West Virginia,2025-05,53,true
+West Virginia,2025-06,84,true
+West Virginia,2025-07,81,true
+West Virginia,2025-08,72,true
+West Virginia,2025-09,134,true
+West Virginia,2025-10,185,true
+West Virginia,2025-11,263,true
+West Virginia,2025-12,195,true
+West Virginia,2026-01,795,true
+West Virginia,2026-02,183,true
+West Virginia,2026-03,104,true
+West Virginia,2026-04,112,true
+West Virginia,2026-05,124,true
+West Virginia,2026-06,179,true
+West Virginia,2026-07,220,true
+West Virginia,2026-08,26,false
+Wisconsin,2022-10,72,true
+Wisconsin,2022-11,65,true
+Wisconsin,2022-12,70,true
+Wisconsin,2023-01,79,true
+Wisconsin,2023-02,162,true
+Wisconsin,2023-03,159,true
+Wisconsin,2023-04,161,true
+Wisconsin,2023-05,146,true
+Wisconsin,2023-06,170,true
+Wisconsin,2023-07,130,true
+Wisconsin,2023-08,119,true
+Wisconsin,2023-09,92,true
+Wisconsin,2023-10,107,true
+Wisconsin,2023-11,84,true
+Wisconsin,2023-12,71,true
+Wisconsin,2024-01,86,true
+Wisconsin,2024-02,78,true
+Wisconsin,2024-03,67,true
+Wisconsin,2024-04,88,true
+Wisconsin,2024-05,85,true
+Wisconsin,2024-06,55,true
+Wisconsin,2024-07,54,true
+Wisconsin,2024-08,65,true
+Wisconsin,2024-09,69,true
+Wisconsin,2024-10,63,true
+Wisconsin,2024-11,51,true
+Wisconsin,2024-12,42,true
+Wisconsin,2025-01,45,true
+Wisconsin,2025-02,69,true
+Wisconsin,2025-03,80,true
+Wisconsin,2025-04,78,true
+Wisconsin,2025-05,123,true
+Wisconsin,2025-06,128,true
+Wisconsin,2025-07,120,true
+Wisconsin,2025-08,125,true
+Wisconsin,2025-09,145,true
+Wisconsin,2025-10,168,true
+Wisconsin,2025-11,142,true
+Wisconsin,2025-12,161,true
+Wisconsin,2026-01,172,true
+Wisconsin,2026-02,168,true
+Wisconsin,2026-03,136,true
+Wisconsin,2026-04,141,true
+Wisconsin,2026-05,148,true
+Wisconsin,2026-06,263,true
+Wisconsin,2026-07,208,true
+Wisconsin,2026-08,19,false
+Wyoming,2022-10,13,true
+Wyoming,2022-11,26,true
+Wyoming,2022-12,16,true
+Wyoming,2023-01,43,true
+Wyoming,2023-02,11,true
+Wyoming,2023-03,19,true
+Wyoming,2023-04,12,true
+Wyoming,2023-05,14,true
+Wyoming,2023-06,8,true
+Wyoming,2023-07,15,true
+Wyoming,2023-08,9,true
+Wyoming,2023-09,11,true
+Wyoming,2023-10,6,true
+Wyoming,2023-11,5,true
+Wyoming,2023-12,9,true
+Wyoming,2024-01,13,true
+Wyoming,2024-02,10,true
+Wyoming,2024-03,13,true
+Wyoming,2024-04,10,true
+Wyoming,2024-05,11,true
+Wyoming,2024-06,18,true
+Wyoming,2024-07,21,true
+Wyoming,2024-08,15,true
+Wyoming,2024-09,11,true
+Wyoming,2024-10,15,true
+Wyoming,2024-11,15,true
+Wyoming,2024-12,25,true
+Wyoming,2025-01,16,true
+Wyoming,2025-02,27,true
+Wyoming,2025-03,31,true
+Wyoming,2025-04,33,true
+Wyoming,2025-05,32,true
+Wyoming,2025-06,55,true
+Wyoming,2025-07,59,true
+Wyoming,2025-08,75,true
+Wyoming,2025-09,59,true
+Wyoming,2025-10,78,true
+Wyoming,2025-11,155,true
+Wyoming,2025-12,162,true
+Wyoming,2026-01,129,true
+Wyoming,2026-02,113,true
+Wyoming,2026-03,147,true
+Wyoming,2026-04,185,true
+Wyoming,2026-05,122,true
+Wyoming,2026-06,129,true
+Wyoming,2026-07,155,true
+Wyoming,2026-08,16,false
