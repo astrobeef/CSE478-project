@@ -3,12 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Megan | Data Visualization Project</title>
+    <title>Megan | Arrest calendar preview</title>
     <link rel="stylesheet" href="../global.css">
-    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="megan.css">
+    <script defer src="../vendor/d3.min.js"></script>
+    <script defer src="megan.js"></script>
 </head>
 <body>
+    <main>
+        <!-- Preview control. The shared page will use its map and timeline. -->
+        <label for="preview-calendar-state">State</label>
+        <select id="preview-calendar-state" disabled>
+            <option value="">All states</option>
+        </select>
 
-    <script src="./megan.js"></script>
+        <section id="arrest-calendar" aria-labelledby="arrest-calendar-title">
+            <div class="calendar-header">
+                <h2 id="arrest-calendar-title">ICE arrests by month: <span class="calendar-state">All states</span></h2>
+                <label class="metric-control">
+                    Color by
+                    <select class="calendar-metric">
+                        <option value="count">Arrests per month</option>
+                        <option value="change">Change from previous month</option>
+                    </select>
+                </label>
+            </div>
+            <p class="calendar-subtitle"></p>
+            <p class="load-status" role="status">Loading arrest data…</p>
+
+            <!-- D3 fills the grid: one row per calendar year, one cell per month. -->
+            <svg class="calendar-svg" role="group" hidden></svg>
+            <div class="calendar-legend"></div>
+            <p class="detail" role="status"></p>
+            <p class="calendar-notes"></p>
+            <p class="data-links">
+                <a href="https://deportationdata.org/data/processed/ice" target="_blank" rel="noopener">Deportation Data Project arrests</a>
+                <span> · Patterns, not causation</span>
+            </p>
+
+            <div class="calendar-tooltip" role="tooltip" hidden>
+                <strong class="tooltip-month"></strong>
+                <span class="tooltip-value"></span>
+                <span class="tooltip-change"></span>
+            </div>
+        </section>
+    </main>
+    <script>
+        const previewCalendarState = document.querySelector("#preview-calendar-state");
+        document.addEventListener("DOMContentLoaded", async () => {
+            for (const name of await getArrestCalendarStates().catch(() => [])) {
+                previewCalendarState.add(new Option(name, name));
+            }
+            previewCalendarState.disabled = false;
+        });
+        previewCalendarState.addEventListener("change", () => {
+            // Full state name, or null for the national view (same as updateArrestSankey).
+            updateArrestCalendar(previewCalendarState.value || null);
+        });
+        // Clicking a month reports it so the shared page can update the other views.
+        document.querySelector("#arrest-calendar").addEventListener("arrestcalendar:monthselect", event => {
+            console.log("Calendar month selected:", event.detail); // { state, month, arrests, change }
+        });
+    </script>
 </body>
 </html>
