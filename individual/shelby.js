@@ -1,4 +1,4 @@
-const NC_DATA_URL = "../data/shelby-data/nationality_by_year_state.csv"; // from build_nationality_data.py
+const NC_DATA_URL = typeof document === "undefined" ? "../data/shelby-data/nationality_by_year_state.csv" : new URL("../data/shelby-data/nationality_by_year_state.csv", document.currentScript.src).href; // from build_nationality_data.py
 const NC_TOP_N = 10;
 const NC_OTHER = "All other countries"; // must match the build script
 // ICE's newest month is usually a partial month; leave it out of every total.
@@ -216,10 +216,12 @@ function ncStart() {
 }
 
 function ncBuildControls() {
-  const states = Array.from(ncIndex.byState.keys()).filter(s => s !== "ALL").sort((a, b) => a.localeCompare(b));
-  const options = [["ALL", "All states"]].concat(states.map(s => [s, s]));
-  d3.select("#nc-state").selectAll("option").data(options).join("option").attr("value", d => d[0]).text(d => d[1]);
-  d3.select("#nc-state").on("change", function () { ncStop(); ncUpdate(this.value, null, true); });
+  if (!document.querySelector("#nc-state").hasAttribute("data-shared-state")) {
+    const states = Array.from(ncIndex.byState.keys()).filter(s => s !== "ALL").sort((a, b) => a.localeCompare(b));
+    const options = [["ALL", "All states"]].concat(states.map(s => [s, s]));
+    d3.select("#nc-state").selectAll("option").data(options).join("option").attr("value", d => d[0]).text(d => d[1]);
+    d3.select("#nc-state").on("change", function () { ncStop(); ncUpdate(this.value, null, true); });
+  }
 
   d3.select("#nc-years").selectAll("button").data(ncIndex.years).join("button")
     .attr("type", "button").attr("class", "nc-btn").text(ncYearLabel)
@@ -451,7 +453,7 @@ function updateNationalityChart(state, year) {
     if (found >= 0) yi = found;
   }
   ncStop();
-  ncUpdate(state, yi, true);
+  ncUpdate(ncNormalizeState(state), yi, true);
 }
 
 if (typeof d3 !== "undefined" && typeof document !== "undefined") {

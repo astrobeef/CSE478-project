@@ -1,5 +1,6 @@
 /* Local D3 chapter: settings, data, drawing, page scrolling, then tooltips. */
 (() => {
+    const dataDir = new URL("../data/toleen-data/", document.currentScript.src);
     const SETTINGS = {
         firstYear: 2003,
         lastYear: 2025,
@@ -54,6 +55,15 @@
     let currentDot;
     let sectionPositions = [];
     let mapHeight = 0;
+    let selectedState = null;
+    const sharedMap = root.select("[data-shared-state]").size() > 0;
+    document.addEventListener("stateSelected", event => {
+        selectedState = event.detail;
+        if (activeYear !== null) {
+            updateYear(activeYear, true);
+            measureLayout();
+        }
+    });
     let activeYear = null;
     let pendingFrame = null;
 
@@ -61,9 +71,9 @@
     async function initialize() {
         try {
             const files = await Promise.all([
-                d3.csv("../data/toleen-data/detainers.csv"),
-                d3.csv("../data/toleen-data/timeline.csv"),
-                d3.json("../data/toleen-data/states.geojson")
+                d3.csv(new URL("detainers.csv", dataDir)),
+                d3.csv(new URL("timeline.csv", dataDir)),
+                d3.json(new URL("states.geojson", dataDir))
             ]);
             prepareData(...files);
             drawMap();
@@ -189,6 +199,20 @@
         map.append("text").attr("class", "geography-label").attr("x", 245).attr("y", 438).text("Hawaii");
 
         states = map.selectAll(".state");
+        if (sharedMap) {
+            function choose(feature) {
+                const control = root.select("[data-shared-state]");
+                control.property("value", selectedState === feature.properties.name ? "" : feature.properties.name)
+                    .dispatch("change");
+            }
+            states.attr("role", "button").on("click.selection", (_, feature) => choose(feature))
+                .on("keydown.selection", (event, feature) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                        event.preventDefault();
+                        choose(feature);
+                    }
+                });
+        }
         states.append("title");
         states.on("pointerenter focus", showTooltip)
             .on("pointermove", positionTooltip)
@@ -262,13 +286,22 @@
 
     // Apply the selected year to the title, totals, map colors, and timeline highlight.
     function updateYear(year, immediate = false) {
-        if (activeYear === year) return;
+        if (activeYear === year && !immediate) return;
         activeYear = year;
         const totals = annualByYear.get(year);
         const counts = countsByYear.get(year);
         titleYear.text(year);
         fiscalPeriod.text("October 1, " + (year - 1) + " – September 30, " + year);
-        nationalTotal.text(formatCount(totals.national_total));
+        const feature = features.find(f => f.properties.name === selectedState);
+        const count = feature ? counts.get(feature.id)?.count : totals.national_total;
+        root.select(".map-location").text(selectedState || "the United States");
+        nationalTotal.text(count === undefined ? "No published row" : formatCount(count));
+        root.select(".national-summary span").text(count === undefined ? "" :
+            (selectedState ? " recorded requests in " + selectedState : " recorded requests nationally"));
+        if (sharedMap) {
+            states.attr("aria-pressed", f => f.properties.name === selectedState)
+                .classed("selected-state", f => f.properties.name === selectedState);
+        }
         coverage.text("Map: 50 states + DC. National total also includes " +
             formatCount(totals.territory_total) + " requests in territories and " +
             formatCount(totals.unknown_total) + " with unknown locations.");
@@ -291,8 +324,7 @@
         else states.transition().duration(SETTINGS.transitionMs).attr("fill", fill);
 
         const titles = annotationsByYear.get(year)?.titles || [];
-        liveStatus.text("FY " + year + ": " + formatCount(totals.national_total) +
-            " recorded detainer requests. " + titles.join(". "));
+        liveStatus.text("FY " + year + ": " + nationalTotal.text() + " " + (selectedState || "nationwide") + ". " + titles.join(". "));
     }
 
     // Describe the state's exact count for screen readers and the SVG title.

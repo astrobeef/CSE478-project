@@ -1,17 +1,17 @@
 /* monthly ICE arrests as a year by month calendar for one state. */
 (() => {
     const SETTINGS = {
-        dataUrl: "../data/megan-data/arrests_by_state_month.csv",
+        dataUrl: new URL("../data/megan-data/arrests_by_state_month.csv", document.currentScript.src).href,
         nationalKey: "National",          // matches NATIONAL in build_arrests_by_month.py
         nationalLabel: "All states",
         cellSize: 46,
         cellGap: 4,
         margin: { top: 26, right: 8, bottom: 8, left: 52 },
         transitionMs: 350,
-        countColors: ["#fff4ea", "#fde3cf", "#f9b98a", "#ef8a4c", "#d9621f", "#a8430e", "#6e2a07"],
-        // Change colors: blue = fewer arrests, orange = more. Clamped at +/-changeClamp.
+        countColors: ["#f6d8df", "#ebb3c2", "#dc8ca5", "#c85f83", "#ab3c67", "#89244f", "#430b24"],
+        // Change colors: plum = fewer arrests, berry = more. Clamped at +/-changeClamp.
         changeClamp: 0.5,
-        changeColors: ["#2b5d9b", "#7fa6d9", "#f4f3ee", "#f4a261", "#b4440c"]
+        changeColors: ["#57425e", "#bfaac6", "#faf9f6", "#d987a2", "#89244f"]
     };
     const MONTH_LABELS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
         "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

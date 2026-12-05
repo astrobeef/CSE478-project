@@ -1,0 +1,26 @@
+.team-story { margin: 0; background: #faf9f6; color: #292325; font-family: Arial, sans-serif; }
+.team-story .chapter { box-sizing: border-box; max-width: 1200px; margin: 0 auto; padding: 48px clamp(20px, 4vw, 64px); }
+.team-story .calendar-chapter { max-width: 900px; }
+.team-story #arrests-title { font: 400 clamp(28px, 3vw, 40px)/1.2 Georgia, serif; margin: 0 0 20px; }
+.team-story #arrests-title span { color: #651338; }
+.team-story #arrest-sankey.has-episodes { min-height: 0; }
+.team-story #arrest-sankey .chart-frame { position: static; }
+.team-story .year-step:last-child { min-height: 100svh; }
+.skip-years { position: fixed; top: 8px; left: 8px; z-index: 10; transform: translateY(-180%); background: white; padding: 8px; color: #651338; }
+.skip-years:focus { transform: none; }
+
+.team-story { --paper: #faf9f6; --ink: #292325; --wine: #651338; --rule: #ddd5d5; }
+.team-story :is(.chapter, .nationality-story) { color: var(--ink); background: var(--paper); font-family: Arial, Helvetica, sans-serif; }
+.team-story .chapter, .team-story .nationality-story { border-top: 1px solid var(--rule); }
+.team-story :is(#arrest-calendar, #nc-panel, #line-chart) h2,
+.team-story #arrests-title { color: var(--ink); font: 400 clamp(25px, 2.5vw, 37px)/1.2 Georgia, serif; letter-spacing: -.028em; }
+.team-story :is(#detainer-story, #monthly-arrests, #nc-panel, .sankey-preview, .lc-page) :is(select, button) {
+    background: var(--paper); color: var(--ink); border: 1px solid #b6a7ab; border-radius: 4px;
+    padding: 6px 10px; font: 14px/1.35 Arial, Helvetica, sans-serif; cursor: pointer;
+}
+.team-story #nc-panel button[aria-pressed="true"] { color: white; background: var(--wine); border-color: var(--wine); }
+.team-story :is(button, select, summary):focus-visible { outline: 2px solid var(--wine); outline-offset: 3px; }
+.team-story summary, .team-story a { color: var(--wine); }
+.team-story #detainer-story .map-filter { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; margin-top: 8px; }
+.team-story #detainer-story .state { cursor: pointer; }
+.team-story #detainer-story .selected-state { stroke: #292325; stroke-width: 2.6px; }

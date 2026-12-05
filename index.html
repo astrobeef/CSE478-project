@@ -1,26 +1,190 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Visualization Project</title>
-    <link rel="stylesheet" href="global.css">
-</head>
-<body>
-    <header>
-        <h1>Data Visualization Project</h1>
-    </header>
-    <main>
-        <section>
-            <h2>Team Pages</h2>
-            <ul>
-                <li><a href="individual/brian.html">Brian</a></li>
-                <li><a href="individual/toleen.html">Toleen</a></li>
-                <li><a href="individual/faith.html">Faith</a></li>
-                <li><a href="individual/megan.html">Megan</a></li>
-                <li><a href="individual/shelby.html">Shelby</a></li>
-            </ul>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICE detainers, arrests and detention outcomes</title>
+<link rel="stylesheet" href="individual/toleen.css">
+<link rel="stylesheet" href="individual/megan.css">
+<link rel="stylesheet" href="individual/shelby.css">
+<link rel="stylesheet" href="individual/brian.css">
+<link rel="stylesheet" href="individual/faith.css">
+<link rel="stylesheet" href="global.css">
+<script defer src="vendor/d3.min.js"></script>
+<script defer src="vendor/d3-sankey.min.js"></script>
+<script defer src="individual/toleen.js"></script>
+<script defer src="individual/megan.js"></script>
+<script defer src="individual/shelby.js"></script>
+<script defer src="individual/brian.js"></script>
+<script defer src="individual/faith.js"></script>
+<script defer src="story.js"></script>
+</head><body class="team-story"><a class="skip-years" href="#monthly-arrests">Skip fiscal-year timeline</a><main>
+<section class="detainer-story" id="detainer-story" aria-labelledby="map-title">
+<noscript>This visualization requires JavaScript. Its source tables are available in the data folder.</noscript>
+        <p class="load-status" role="status">Loading local detainer data…</p>
+
+        <div class="story-layout" hidden>
+            <aside class="year-overview" aria-label="Fiscal year overview">
+                <p class="overview-label">2003</p>
+                <svg viewBox="0 0 24 440" aria-hidden="true"></svg>
+                <p class="overview-label">2025</p>
+            </aside>
+
+            <!-- D3 fills the timeline with fiscal years, paragraphs, and their source links. -->
+            <div class="timeline" aria-label="History by fiscal year"></div>
+
+            <section class="map-panel" aria-labelledby="map-title">
+                <h1 id="map-title">
+                    <span>Number of detainers sent in <span class="map-location">the United States</span> in </span><span class="title-year"></span>
+                </h1>
+                <label class="map-filter">State <select data-shared-state></select></label>
+                <div class="map-summary">
+                    <p class="fiscal-period"></p>
+                    <p class="national-summary"><strong></strong><span> recorded requests nationally</span></p>
+                </div>
+
+                <div class="map-body">
+                    <svg class="map-svg" viewBox="0 0 820 450" role="group" aria-label="Detainer requests by receiving agency state"></svg>
+                    <div class="map-legend">
+                        <h2>Detainer requests</h2>
+                        <div class="legend-bands"></div>
+                        <p class="legend-missing">
+                            <span class="missing-swatch"></span>
+                            <span>No published row</span>
+                        </p>
+                    </div>
+                </div>
+
+                <p class="visual-description">Selected immigration milestones provide context for annual detainer requests.</p>
+                <div class="data-notes">
+                    <p class="coverage-note"></p>
+                    <p class="early-coverage-note"></p>
+                </div>
+                <p class="data-links">
+                    <a href="https://tracreports.org/phptools/immigration/newdetain/" target="_blank" rel="noopener">TRAC data</a>
+                    <span> · Notification-only notices excluded</span>
+                </p>
+            </section>
+        </div>
+
+        <div class="state-tooltip" id="state-tooltip" role="tooltip" hidden>
+            <strong class="tooltip-state"></strong>
+            <span class="tooltip-year"></span>
+            <strong class="tooltip-value"></strong>
+            <span class="tooltip-description"></span>
+        </div>
+        <p class="sr-only live-status" role="status" aria-live="polite" aria-atomic="true"></p>
+</section>
+<section id="monthly-arrests" class="chapter calendar-chapter" tabindex="-1">
+        <label for="preview-calendar-state">State</label>
+        <select data-shared-state id="preview-calendar-state" disabled>
+            <option value="">All states</option>
+        </select>
+
+        <section id="arrest-calendar" aria-labelledby="arrest-calendar-title">
+            <div class="calendar-header">
+                <h2 id="arrest-calendar-title">ICE arrests by month: <span class="calendar-state">All states</span></h2>
+                <label class="metric-control">
+                    Color by
+                    <select class="calendar-metric">
+                        <option value="count">Arrests per month</option>
+                        <option value="change">Change from previous month</option>
+                    </select>
+                </label>
+            </div>
+            <p class="calendar-subtitle"></p>
+            <p class="load-status" role="status">Loading arrest data…</p>
+
+            <!-- D3 fills the grid: one row per calendar year, one cell per month. -->
+            <svg class="calendar-svg" role="group" hidden></svg>
+            <div class="calendar-legend"></div>
+            <p class="detail" role="status"></p>
+            <p class="calendar-notes"></p>
+            <p class="data-links">
+                <a href="https://deportationdata.org/data/processed/ice" target="_blank" rel="noopener">Deportation Data Project arrests</a>
+                <span> · Patterns, not causation</span>
+            </p>
+
+            <div class="calendar-tooltip" role="tooltip" hidden>
+                <strong class="tooltip-month"></strong>
+                <span class="tooltip-value"></span>
+                <span class="tooltip-change"></span>
+            </div>
         </section>
-    </main>
-</body>
-</html>
+</section>
+<section class="nationality-story" id="nc-panel" aria-labelledby="nc-title">
+  <div class="nc-inner">
+    <h2 id="nc-title">Who is being arrested in <span class="title-year" id="nc-title-year">2026</span>?</h2>
+    <div class="nc-summary">
+      <p class="nc-period" id="nc-period">All states</p>
+      <p class="nc-total"><strong id="nc-total">–</strong> arrests</p>
+    </div>
+    <p class="visual-description" id="nc-subtitle">Loading…</p>
+    <div class="nc-controls">
+      <label>State <select data-shared-state id="nc-state"></select></label>
+      <div id="nc-years" role="group" aria-label="Year"></div>
+      <button type="button" id="nc-play">Play years</button>
+      <div id="nc-metric" role="group" aria-label="Measure">
+        <button type="button" class="nc-btn" data-metric="count" aria-pressed="true">Arrests</button>
+        <button type="button" class="nc-btn" data-metric="share" aria-pressed="false">Share of arrests</button>
+      </div>
+    </div>
+    <div class="nc-crimrow">
+      <span class="nc-crimlabel">Criminal history at arrest (click to include or exclude):</span>
+      <div id="nc-crim" role="group" aria-label="Criminal history at arrest"></div>
+    </div>
+    <div id="nc-plot"></div>
+    <p id="nc-warning" hidden></p>
+    <p class="nc-note">Each bar counts ICE arrests by the country of citizenship ICE recorded, split by the criminal-history category ICE assigned at arrest. “Other immigration violator” means no criminal conviction or pending charge was recorded at the time of arrest; it does not show whether someone has a record abroad. One person can be arrested more than once. These are counts, not rates, so countries with larger U.S. populations will rank higher. The chart shows who was arrested, not why. Source: ICE arrest records obtained by the Deportation Data Project.</p>
+    <details class="nc-details"><summary>Data table</summary><div id="nc-table"></div></details>
+  </div>
+</section>
+<section class="chapter sankey-preview" aria-labelledby="arrests-title">
+        <h2 id="arrests-title">Arrest episodes in April <span>2026</span></h2>
+        <label for="preview-state">Location</label>
+        <select data-shared-state id="preview-state" disabled>
+            <option value="">United States</option>
+        </select>
+
+        <section id="arrest-sankey" aria-label="Arrest episodes by detention match, first facility and stay outcome" hidden>
+            <div class="chart-frame">
+                <div class="chart-scroll">
+                    <svg viewBox="0 0 648 245" role="group"></svg>
+                </div>
+                <div class="flow-control" hidden>
+                    <input type="range" min="0" max="1000" value="0" aria-label="Progress along arrest paths">
+                </div>
+                <p class="detail" role="status"></p>
+            </div>
+        </section>
+</section>
+<section class="chapter lc-page" aria-labelledby="lc-title">
+<div class="lc-filters">
+            <label for="lc-state">State</label>
+            <select data-shared-state id="lc-state"></select>
+        </div>
+
+        <figure id="line-chart" class="viz-root">
+            <figcaption>
+                <h2 id="lc-title">How ICE detention stays ended, month by month</h2>
+                <p id="lc-subtitle">Loading data…</p>
+            </figcaption>
+            <ul class="lc-legend" id="lc-legend"></ul>
+            <div id="lc-plot"></div>
+            <p id="lc-warning" hidden></p>
+            <details class="lc-table">
+                <summary>View as table</summary>
+                <div id="lc-table"></div>
+            </details>
+            <p class="lc-note">
+                Each month counts the detention stays that ended that month. A state means the state of the
+                facility where the stay ended, not where the person was arrested or lives. People still in
+                detention are not counted yet. The newest month is incomplete (the data stops in early August),
+                so it is hatched instead of drawn; hover it to see its count. "Released / other" includes a very
+                small number of other outcomes.
+            </p>
+            <p class="lc-note">
+                Source: Deportation Data Project, ICE detention stays (government data provided by ICE in response to a
+                FOIA request, processed by the Deportation Data Project), deportationdata.org/data/processed/ice.
+            </p>
+        </figure>
+</section></main></body></html>

@@ -1,0 +1,267 @@
+
+        /* temporary styles */
+        .viz-root{
+            color-scheme: light;
+            --surface-1: #faf9f6;
+            --text-primary: #292325;
+            --text-secondary: #5c544a;
+            --text-muted: #756d61;
+            --grid: #eee8e9;
+            --baseline: #ddd5d5;
+            --border: rgba(43,38,32,0.12);
+            --series-1: #A8324C; /* deported */
+            --series-2: #69425B; /* released/other */
+            --series-3: #AA5C76; /* transferred */
+        }
+
+        .faith-preview, .lc-page {
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif; 
+            margin: 0;
+            background: #faf9f6;
+            color: #292325;
+        }
+        
+        .lc-filters select {
+            background: #faf9f6;
+            color: #292325;
+            border-color: #ddd5d5;
+            font: inherit;
+            font-size: 14px;
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: 1px solid var(--baseline);
+        }
+        .lc-page {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 24px 16px 48px;
+            color-scheme: light;
+        }
+        .lc-filters {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .lc-filters label {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        #line-chart {
+            margin: 0;
+            background: var(--surface-1);
+            color: var(--text-primary);
+            border-radius: 12px;
+            padding: 20px 20px 16px;
+            border: 1px solid var(--border);
+        }
+        #line-chart h2 {
+            margin: 0 0 4px;
+            font-size: 20px;
+            line-height: 1.25;
+        }
+        #lc-subtitle {
+            margin: 0 0 12px;
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        .lc-legend {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 18px;
+            margin: 0 0 8px;
+            padding: 0;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+        .lc-legend li {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .lc-swatch {
+            width: 12px;
+            height: 12px;
+            border-radius: 3px;
+            display: inline-block;
+        }
+.s1 {
+    --c: var(--series-1);
+    --fill: #DE8996;
+}
+
+.s2 {
+    --c: var(--series-2);
+    --fill: #84556F;
+}
+
+.s3 {
+    --c: var(--series-3);
+    --fill: #F1CFDA;
+}
+
+.lc-swatch {
+    background: var(--c);
+}
+
+        #lc-plot { position: relative; }
+        #lc-plot svg {
+            width: 100%;
+            height: auto;
+            display: block; 
+        }
+
+        .lc-band {
+            fill: var(--fill); 
+            fill-opacity: 1.0;
+        }
+        .lc-edge {
+            fill: none;
+            stroke: var(--c);
+            stroke-width: 2;
+            stroke-linejoin: round;
+            stroke-linecap: round; 
+        }
+        .lc-axis text {
+            fill: var(--text-muted);
+            font-size: 12px;
+            font-family: inherit; 
+        }
+        .lc-axis .domain { 
+            display: none; 
+        }
+        .lc-yaxis .tick line { 
+            stroke: var(--grid); 
+            stroke-width: 1; 
+        }
+        .lc-xaxis .tick line { stroke: var(--baseline); }
+        .lc-xaxis .domain { 
+            display: block; 
+            stroke: var(--baseline); 
+        }
+        .lc-axis-title { 
+            fill: var(--text-muted); 
+            font-size: 12px; 
+            font-family: inherit; }
+        .lc-hatch-line { 
+            stroke: var(--text-muted); 
+            stroke-width: 1; 
+            opacity: 0.55; }
+        .lc-partial { pointer-events: none; }
+        .lc-cross { 
+            stroke: var(--text-secondary); 
+            stroke-width: 1; 
+            pointer-events: none; }
+        .lc-overlay { 
+            fill: transparent; 
+            cursor: crosshair; 
+            outline: none; }
+        .lc-overlay:focus-visible { 
+            stroke: var(--text-secondary); 
+            stroke-width: 1; 
+        }
+
+        .lc-tip { 
+            position: absolute; 
+            pointer-events: none; 
+            background: var(--surface-1); 
+            border: 1px solid var(--border); 
+            border-radius: 8px; 
+            padding: 8px 10px; 
+            font-size: 12px; 
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12); 
+            min-width: 170px; 
+        }
+        .lc-tip-head { 
+            font-weight: 600; 
+            margin-bottom: 4px; 
+        }
+        .lc-tip-row, .lc-tip-total { 
+            display: flex; 
+            align-items: center; 
+            gap: 6px; 
+        }
+        .lc-tip-total { 
+            margin-top: 4px; 
+            padding-top: 4px; 
+            border-top: 1px solid var(--border); 
+        }
+        .lc-tip-key { 
+            width: 14px; 
+            height: 3px; 
+            border-radius: 2px; 
+            background: var(--c); 
+            display: inline-block; 
+        }
+        .lc-tip strong { 
+            font-size: 13px; 
+            min-width: 52px; 
+        }
+        .lc-tip-name { color: var(--text-secondary); }
+
+        .lc-note { 
+            font-size: 12px; 
+            color: var(--text-secondary); 
+            margin: 8px 0 0; 
+            line-height: 1.45; 
+        }
+        #lc-warning { 
+            font-size: 13px; 
+            color: var(--text-primary); 
+            background: var(--grid); 
+            border-radius: 6px; 
+            padding: 6px 10px; 
+            margin: 8px 0 0; 
+        }
+        #lc-warning[hidden] { display: none; }
+
+        details.lc-table { 
+            margin-top: 12px; 
+            font-size: 13px; 
+        }
+        details.lc-table summary { 
+            cursor: pointer; 
+            color: var(--text-secondary); 
+        }
+        #lc-table { 
+            max-height: 260px; 
+            overflow: auto; 
+            margin-top: 8px; 
+            border: 1px solid var(--border); 
+            border-radius: 6px; 
+        }
+        #lc-table table { 
+            border-collapse: collapse; 
+            width: 100%; 
+            font-variant-numeric: tabular-nums; 
+        }
+        #lc-table caption { 
+            text-align: left; 
+            padding: 6px 8px; 
+            color: var(--text-secondary); 
+        }
+        #lc-table th, #lc-table td { 
+            padding: 4px 8px; 
+            text-align: right; 
+            border-top: 1px solid var(--grid); 
+        }
+        #lc-table th:first-child, #lc-table td:first-child { text-align: left; }
+        #lc-table thead th { 
+            position: sticky; 
+            top: 0; 
+            background: var(--surface-1); 
+        }
+
+        .faith-preview, .lc-page { 
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #line-chart h2 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-weight: normal;
+            font-size: 26px;
+        }
+
+    

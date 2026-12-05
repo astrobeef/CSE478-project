@@ -406,7 +406,7 @@
         }).on("change", () => {
             if (!reducedMotion.matches && !playbackTimer) play();
         });
-        d3.select(window).on("scroll.arrestSankey", () => {
+        if (!panel.node().closest(".team-story")) d3.select(window).on("scroll.arrestSankey", () => {
             const delta = window.scrollY - lastScrollY;
             lastScrollY = window.scrollY;
             const bounds = panel.node().getBoundingClientRect();

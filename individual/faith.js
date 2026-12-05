@@ -2,7 +2,7 @@
 
 */
 
-const DATA_URL = "../data/faith-data/stays_by_year_state_outcome.csv";
+const DATA_URL = typeof document === "undefined" ? "../data/faith-data/stays_by_year_state_outcome.csv" : new URL("../data/faith-data/stays_by_year_state_outcome.csv", document.currentScript.src).href;
 
 //stack order, bottom to top. "other" (181 stays in the whole file) is folded into Released and the legend says "released / other" 
 const OUTCOMES = ["Deported", "Released", "Transferred"];
@@ -123,13 +123,15 @@ function lcStart() {
 }
 
 function lcBuildControls() {
-    const codes = Array.from(lcIndex.byState.keys()).filter(c => c !== "ALL" && c !== "Unknown")
-        .sort((a,b) => stateName(a).localeCompare(stateName(b))); 
-    const options = [["ALL", "All states"]].concat(codes.map(c => [c, stateName(c)]));
-    if (lcIndex.byState.has("Unknown")) options.push(["Unknown", "Unknown state"]);
-    d3.select("#lc-state").selectAll("option").data(options).join("option")
-        .attr("value", d => d[0]).text(d => d[1]);
-    d3.select("#lc-state").on("change", function () { lcUpdate(this.value, true); });
+  if (!document.querySelector("#lc-state").hasAttribute("data-shared-state")) {
+      const codes = Array.from(lcIndex.byState.keys()).filter(c => c !== "ALL" && c !== "Unknown")
+          .sort((a,b) => stateName(a).localeCompare(stateName(b))); 
+      const options = [["ALL", "All states"]].concat(codes.map(c => [c, stateName(c)]));
+      if (lcIndex.byState.has("Unknown")) options.push(["Unknown", "Unknown state"]);
+      d3.select("#lc-state").selectAll("option").data(options).join("option")
+          .attr("value", d => d[0]).text(d => d[1]);
+      d3.select("#lc-state").on("change", function () { lcUpdate(this.value, true); });
+  }
 
     const legend = d3.select("#lc-legend");
     OUTCOMES.forEach(k =>  {
