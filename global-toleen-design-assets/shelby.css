@@ -1,0 +1,369 @@
+.nationality-story {
+    --paper: #faf9f6;
+    --ink: #292325;
+    --muted: #756b6c;
+    --maroon: #651338;
+    --maroon-soft: #eedce2;
+    --line: #ddd5d5;
+    --down: #4f6d7a;
+    padding: 38px clamp(20px, 3.5vw, 64px);
+    background: var(--paper);
+    color: var(--ink);
+    font: 14px/1.65 Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.nationality-story * {
+    box-sizing: border-box;
+}
+
+.nationality-story [hidden] {
+    display: none !important;
+}
+
+.nationality-story :focus-visible {
+    outline: 2px solid var(--maroon);
+    outline-offset: 5px;
+}
+
+.nationality-story .nc-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.nationality-story h2 {
+    margin: 0;
+    max-width: 900px;
+    font: normal clamp(25px, 2.5vw, 37px)/1.2 Georgia, "Times New Roman", serif;
+    letter-spacing: -.028em;
+}
+
+.nationality-story .title-year {
+    color: var(--maroon);
+    white-space: nowrap;
+}
+
+.nationality-story .nc-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    padding: 17px 0 19px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+}
+
+.nationality-story .nc-period {
+    margin: 0;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.nationality-story .nc-total {
+    margin: 0;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.nationality-story .nc-total strong {
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--ink);
+    letter-spacing: -.04em;
+    font-variant-numeric: tabular-nums;
+}
+
+.nationality-story .visual-description {
+    margin: 0 0 12px;
+    font-size: 12px;
+    color: #655b5e;
+}
+
+/* Controls */
+.nationality-story .nc-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 22px;
+    margin: 14px 0 6px;
+}
+
+.nationality-story .nc-controls label {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.nationality-story .nc-controls select {
+    margin-left: 6px;
+    padding: 4px 8px;
+    font: inherit;
+    font-size: 12px;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 2px;
+}
+
+.nationality-story #nc-years,
+.nationality-story #nc-metric {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.nationality-story .nc-btn,
+.nationality-story #nc-play {
+    font: inherit;
+    font-size: 11px;
+    padding: 5px 11px;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.nationality-story .nc-btn:hover,
+.nationality-story #nc-play:hover {
+    border-color: var(--maroon);
+    color: var(--maroon);
+}
+
+.nationality-story .nc-btn[aria-pressed="true"] {
+    border-color: var(--maroon);
+    background: var(--maroon-soft);
+    color: var(--maroon);
+}
+
+/* Criminal history filter (also the legend) */
+.nationality-story .nc-crimrow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    margin: 6px 0 4px;
+}
+
+.nationality-story .nc-crimlabel {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.nationality-story #nc-crim {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.nationality-story .nc-cat {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font: inherit;
+    font-size: 11px;
+    padding: 5px 11px;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.nationality-story .nc-cat:hover {
+    border-color: var(--maroon);
+}
+
+.nationality-story .nc-cat[aria-pressed="true"] {
+    border-color: var(--maroon);
+    background: var(--maroon-soft);
+    color: var(--ink);
+}
+
+.nationality-story .nc-cat[aria-pressed="false"] .nc-sw {
+    opacity: .3;
+}
+
+.nationality-story .nc-sw {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+}
+
+.nationality-story .nc-cat-n {
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+}
+
+/* Chart */
+.nationality-story #nc-plot {
+    position: relative;
+    max-width: 900px;
+    padding-top: 8px;
+    overflow-x: auto;
+}
+
+.nationality-story #nc-plot svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.nationality-story .nc-colhead {
+    font-size: 11px;
+    fill: var(--muted);
+}
+
+.nationality-story .nc-axis text {
+    font-size: 10px;
+    fill: var(--muted);
+}
+
+.nationality-story .nc-axis .tick line {
+    stroke: var(--line);
+}
+
+.nationality-story .nc-axis .domain {
+    display: none;
+}
+
+.nationality-story .nc-label {
+    font-size: 13px;
+    fill: var(--ink);
+}
+
+/* Criminal history segments: dark to light, ICE's three categories in order */
+.nationality-story .nc-bar {
+    stroke: var(--paper);
+    stroke-width: 1px;
+}
+
+.nationality-story .nc-c0 { fill: #651338; }
+.nationality-story .nc-c1 { fill: #a85a7e; }
+.nationality-story .nc-c2 { fill: #d3a9bc; }
+.nationality-story .nc-c3 { fill: #bcb1b2; }
+
+.nationality-story .nc-row:hover .nc-bar {
+    opacity: .82;
+}
+
+.nationality-story .nc-val {
+    font-size: 12px;
+    fill: var(--ink);
+    font-variant-numeric: tabular-nums;
+}
+
+.nationality-story .nc-other .nc-label,
+.nationality-story .nc-other .nc-val {
+    fill: var(--muted);
+    font-style: italic;
+}
+
+.nationality-story .nc-delta {
+    font-size: 12px;
+    fill: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.nationality-story .nc-delta.up {
+    fill: var(--maroon);
+    font-weight: 700;
+}
+
+.nationality-story .nc-delta.down {
+    fill: var(--down);
+    font-weight: 700;
+}
+
+.nationality-story .nc-spark-line {
+    fill: none;
+    stroke: #bcb1b2;
+    stroke-width: 1.5px;
+}
+
+.nationality-story .nc-spark-dot {
+    fill: #bcb1b2;
+    stroke: #bcb1b2;
+}
+
+.nationality-story .nc-spark-dot.partial {
+    fill: var(--paper);
+}
+
+.nationality-story .nc-spark-dot.current {
+    fill: var(--maroon);
+    stroke: var(--maroon);
+}
+
+/* Notes and table */
+.nationality-story #nc-warning {
+    margin: 10px 0;
+    padding: 9px 12px;
+    border-left: 3px solid var(--maroon);
+    background: #f4eeee;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #61575a;
+}
+
+.nationality-story .nc-note {
+    max-width: 760px;
+    margin: 12px 0 0;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.nationality-story .nc-details {
+    margin-top: 12px;
+    padding-top: 13px;
+    border-top: 1px solid var(--line);
+    font-size: 10px;
+    color: var(--muted);
+}
+
+.nationality-story #nc-table table {
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+}
+
+.nationality-story #nc-table caption {
+    padding-bottom: 4px;
+    text-align: left;
+    font-weight: 700;
+}
+
+.nationality-story #nc-table th,
+.nationality-story #nc-table td {
+    padding: 3px 14px 3px 0;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+}
+
+@media (max-width: 760px) {
+    .nationality-story {
+        padding: 22px 16px;
+    }
+    .nationality-story h2 {
+        font-size: 21px;
+        line-height: 1.17;
+    }
+    .nationality-story .nc-summary {
+        padding: 10px 0;
+    }
+    .nationality-story .nc-total strong {
+        font-size: 19px;
+    }
+    /* The chart keeps a readable width and scrolls sideways on phones. */
+    .nationality-story #nc-plot svg {
+        min-width: 680px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nationality-story *, .nationality-story *::before {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}

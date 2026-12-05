@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team newspaper showcase · Design preview</title>
+<link rel="stylesheet" href="global-toleen-design-assets/megan.css?v=6ddab6343e">
+<link rel="stylesheet" href="global-toleen-design-assets/shelby.css?v=16f014b8f8">
+<link rel="stylesheet" href="global-toleen-design-assets/charts.css?v=96f97397aa">
+<link rel="stylesheet" href="global-toleen-design-assets/newspaper.css?v=324283efe3">
+<script defer src="vendor/d3.min.js"></script>
+<script defer src="vendor/d3-sankey.min.js"></script>
+<script defer src="global-toleen-design-assets/intro.js"></script>
+<script defer src="global-toleen-design-assets/toleen.js?v=a5d1b3c510"></script>
+<script defer src="global-toleen-design-assets/brian.js?v=c2257250dc"></script>
+<script defer src="global-toleen-design-assets/faith.js?v=f285550dc0"></script>
+<script defer src="global-toleen-design-assets/megan.js?v=a09446b520"></script>
+<script defer src="global-toleen-design-assets/shelby.js?v=ddc8bec431"></script>
+<script defer src="global-toleen-design-assets/showcase.js"></script>
+<script defer src="global-toleen-design-assets/newspaper-layout.js?v=11531c3cbe"></script>
+<script defer src="global-toleen-design-assets/newspaper-journey.js?v=ca8ef0e30f"></script>
+</head>
+<body>
+<a class="skip-link" href="#chapters">Skip to visualizations</a>
+<div id="report-introduction" class="report-introduction" aria-label="News report introduction">
+<section class="photo-montage intro-scene" aria-label="Documentary photo montage">
+<div class="intro-stage montage-stage">
+<a class="intro-skip" href="#top">Skip introduction ↓</a>
+<div class="montage-frames">
+<figure class="montage-frame" data-credit="User-supplied reference · Photographer credit pending"><img data-report-photo src="global-toleen-design-assets/opening-protest-01.jpg" width="678" height="452" alt="Protesters gathered with signs opposing ICE, including a person raising a sign in the center." decoding="async"><p class="photo-failure" hidden>Photograph unavailable. Its source is linked in the photo credits.</p><figcaption><!-- #PLACEHOLDER_TEXT --><span>User-supplied reference · Photographer credit pending</span> · <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh5AJ8quWYCCdDlkZ6Xpv-JeRH5qN-nGTicPqPFg-ajA&amp;s=10" target="_blank" rel="noopener">Supplied photograph</a></figcaption></figure>
+<figure class="montage-frame" data-credit="User-supplied reference · Photographer credit pending"><img data-report-photo src="global-toleen-design-assets/opening-protest-02.jpg" width="679" height="452" alt="A winter protest crowd holding signs and flags, including a No More MN ICE sign." decoding="async"><p class="photo-failure" hidden>Photograph unavailable. Its source is linked in the photo credits.</p><figcaption><!-- #PLACEHOLDER_TEXT --><span>User-supplied reference · Photographer credit pending</span> · <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG-1RakaLjbFJIzzPPLtEXamJm-6uLJaexVuWQL9nwdzy_JeDwm4yMSto&amp;s=10" target="_blank" rel="noopener">Supplied photograph</a></figcaption></figure>
+<figure class="montage-frame" data-credit="Via Scripps · Photographer credit pending"><img data-report-photo src="global-toleen-design-assets/opening-scripps-protest.jpg" width="1280" height="694" alt="A protester holding an Abolish ICE sign above a winter crowd." decoding="async"><p class="photo-failure" hidden>Photograph unavailable. Its source is linked in the photo credits.</p><figcaption><!-- #PLACEHOLDER_TEXT --><span>Via Scripps · Photographer credit pending</span> · <a href="https://ewscripps.brightspotcdn.com/dims4/default/33ae0d9/2147483647/strip/true/crop/1320x716+0+0/resize/1280x694!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Fc8%2F88%2F63aefe3c480385512677a1742288%2F861b59d0-4882-40ec-9bef-5641fb2fb480.jpg" target="_blank" rel="noopener">Scripps image source</a></figcaption></figure>
+<figure class="montage-frame" data-credit="Via The Boston Globe · Photographer credit pending"><img data-report-photo src="global-toleen-design-assets/opening-boston-march.jpg" width="1440" height="960" alt="A large crowd marching along a street with signs opposing ICE." decoding="async"><p class="photo-failure" hidden>Photograph unavailable. Its source is linked in the photo credits.</p><figcaption><!-- #PLACEHOLDER_TEXT --><span>Via The Boston Globe · Photographer credit pending</span> · <a href="https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/ARLVWIHTMFF54RGBUXU2ILA6B4.jpg?auth=52b5ba9dd561c345b8b1836583f7e743eface3f4e15e90b673734555986dfcb8&amp;width=1440" target="_blank" rel="noopener">Boston Globe image source</a></figcaption></figure>
+<figure class="montage-frame" data-credit="Via World Politics Review · Photographer credit pending"><img data-report-photo src="global-toleen-design-assets/opening-wpr-crowd.jpg" width="850" height="478" alt="A dense protest crowd holding signs opposing ICE and immigration enforcement." decoding="async"><p class="photo-failure" hidden>Photograph unavailable. Its source is linked in the photo credits.</p><figcaption><!-- #PLACEHOLDER_TEXT --><span>Via World Politics Review · Photographer credit pending</span> · <a href="https://www.worldpoliticsreview.com/wp-content/uploads/2026/02/trump-ice-immigration-deportations-minneapolis-02102026-1-850x478.jpg" target="_blank" rel="noopener">World Politics Review image source</a></figcaption></figure>
+</div>
+<div class="montage-overlay"><p class="intro-kicker">A visual data story</p>
+<h2>The arrests make headlines. What happens next?</h2>
+<p class="intro-instruction">Scroll through the photographs, then assemble the report ↓</p>
+<p class="montage-credit" aria-hidden="true">User-supplied reference · Photographer credit pending</p></div>
+</div></section>
+<section class="newspaper-scene intro-scene" aria-label="Three newspaper previews followed by the main report">
+<div class="intro-stage newspaper-stage">
+<a class="intro-skip" href="#top">Read the report ↓</a>
+<div class="assembly-invitation"><p class="intro-kicker">From events to evidence</p>
+<h2>Three questions. Follow the evidence.</h2>
+<p>Three questions. Then, the report that follows the evidence.</p></div>
+<div class="newspaper-sheets">
+<article class="paper-sheet" aria-label="Editorial newspaper preview 1: Enforcement">
+<header class="paper-masthead">
+<h2>Enforcement Watch</h2><p>Visual data story · Editorial preview <span>01</span></p></header>
+<div class="paper-lead"><p class="paper-section-label">Enforcement</p>
+<h3>ICE arrests: Where is enforcement growing?</h3></div>
+<figure class="paper-photo" data-credit="Via Latino USA · Photographer credit pending"><img data-report-photo src="global-toleen-design-assets/newspaper-ice-badge.jpg" width="748" height="390" alt="An ICE badge and identification wallet displayed in front of a United States flag." decoding="async"><p class="photo-failure" hidden>Photograph unavailable. Its source is linked in the photo credits.</p><figcaption><!-- #PLACEHOLDER_TEXT --><span>Via Latino USA · Photographer credit pending</span> · <a href="https://www.latinousa.org/wp-content/uploads/2017/03/ICE.jpg" target="_blank" rel="noopener">Latino USA image source</a></figcaption></figure>
+<div class="paper-columns">
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Introduce the context behind this part of the story. Explain why the reader should look more closely and connect the photograph to the question being explored.]</p>
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Develop the central question using verified evidence. Add the reporting and context that will guide readers into the visualizations.]</p>
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Connect this perspective to the next part of the story. Explain what the data can help reveal and what still needs careful interpretation.]</p>
+</div><footer class="paper-footer">Interactive special edition <span>01 / 03</span></footer>
+</article>
+<article class="paper-sheet" aria-label="Editorial newspaper preview 2: Arrest pathways">
+<header class="paper-masthead">
+<h2>The Arrest File</h2><p>Visual data story · Editorial preview <span>02</span></p></header>
+<div class="paper-lead"><p class="paper-section-label">Arrest pathways</p>
+<h3>After an ICE arrest, where do people go?</h3></div>
+<figure class="paper-photo" data-credit="User-supplied reference · Photographer credit pending"><img data-report-photo src="global-toleen-design-assets/newspaper-arrest.jpg" width="678" height="452" alt="Officers wearing Police ICE vests escorting a handcuffed person seen from behind." decoding="async"><p class="photo-failure" hidden>Photograph unavailable. Its source is linked in the photo credits.</p><figcaption><!-- #PLACEHOLDER_TEXT --><span>User-supplied reference · Photographer credit pending</span> · <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYBzhmR0hdljS_dRzZjuMkaS3TrkZodN5l3ZhY5oqVnnpDpD48Qn9s48Kq&amp;s=10" target="_blank" rel="noopener">Supplied photograph</a></figcaption></figure>
+<div class="paper-columns">
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Introduce the context behind this part of the story. Explain why the reader should look more closely and connect the photograph to the question being explored.]</p>
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Develop the central question using verified evidence. Add the reporting and context that will guide readers into the visualizations.]</p>
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Connect this perspective to the next part of the story. Explain what the data can help reveal and what still needs careful interpretation.]</p>
+</div><footer class="paper-footer">Interactive special edition <span>02 / 03</span></footer>
+</article>
+<article class="paper-sheet" aria-label="Editorial newspaper preview 3: Detention outcomes">
+<header class="paper-masthead">
+<h2>Detention Review</h2><p>Visual data story · Editorial preview <span>03</span></p></header>
+<div class="paper-lead"><p class="paper-section-label">Detention outcomes</p>
+<h3>How long does detention last—and how does it end?</h3></div>
+<figure class="paper-photo" data-credit="Genaro Molina / Los Angeles Times"><img data-report-photo src="global-toleen-design-assets/newspaper-la-times.jpg" width="1200" height="800" alt="Residents and federal immigration agents facing one another outside businesses in Bell, California." decoding="async"><p class="photo-failure" hidden>Photograph unavailable. Its source is linked in the photo credits.</p><figcaption><span>Genaro Molina / Los Angeles Times</span> · <a href="https://www.latimes.com/california/story/2025-08-10/california-was-center-stage-in-ice-raids-but-texas-and-florida-each-saw-more-immigration-arrests" target="_blank" rel="noopener">Los Angeles Times</a></figcaption></figure>
+<div class="paper-columns">
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Introduce the context behind this part of the story. Explain why the reader should look more closely and connect the photograph to the question being explored.]</p>
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Develop the central question using verified evidence. Add the reporting and context that will guide readers into the visualizations.]</p>
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Connect this perspective to the next part of the story. Explain what the data can help reveal and what still needs careful interpretation.]</p>
+</div><footer class="paper-footer">Interactive special edition <span>03 / 03</span></footer>
+</article>
+</div>
+<p class="assembly-status">Scroll stage <span class="assembly-count">3</span> / 3 <span aria-hidden="true">↓</span></p>
+</div></section>
+</div>
+
+<div class="front-page-reveal">
+<header id="top" class="front-page page-width">
+<div class="edition"><span>CSE 478 / Visual data story</span><span>Team design preview · 2026</span></div>
+
+<p class="masthead">The Enforcement Record</p><div class="issue-line"><span>A visual data story</span><span>Interactive special edition</span></div>
+<div class="lead-photo" role="group" aria-label="ICE agents photographed for TIME">
+<img src="global-toleen-design-assets/time-ice-agents.jpg" width="1200" height="800" alt="ICE agents seen from behind wearing vests marked Police ICE." fetchpriority="high">
+</div>
+<div class="front-grid"><div><p class="eyebrow">The lead story</p>
+<h1>Beyond the headlines: Following ICE enforcement through the data.</h1>
+<!-- #PLACEHOLDER_TEXT -->
+<p class="standfirst">[Add a brief introduction: the subject, why it matters, and the question this visual story explores.]</p><div class="lead-caption">
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Add a caption connecting the ICE agents photograph to the lead story.]</p>
+<p class="photo-credit">Photo: Michael M. Santiago/Getty Images · <a href="https://time.com/article/2026/10/27/ice-does-not-belong-at-the-polls/" target="_blank" rel="noopener">TIME</a>.</p>
+</div><a class="read-link" href="#newspaper-overview">Explore the visual story <span aria-hidden="true">↓</span></a></div><div class="lead-sidebar">
+<figure class="protest-photo">
+<img src="global-toleen-design-assets/guardian-ice-protest.jpg" width="465" height="310" alt="Protesters holding signs calling for ICE to leave." loading="eager">
+<figcaption>
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Add a caption connecting the protest photograph to the story.]</p>
+<p class="photo-credit">Photo: Star Tribune/Getty Images · <a href="https://www.theguardian.com/us-news/2026/jan/23/minnesota-economic-blackout-ice-protests" target="_blank" rel="noopener">The Guardian</a>.</p>
+</figcaption>
+</figure>
+
+
+</div></div>
+<details class="intro-credits"><summary>Introduction photographs &amp; credits</summary><ol>
+<li><!-- #PLACEHOLDER_TEXT --><span>User-supplied reference · Photographer credit pending</span> · <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh5AJ8quWYCCdDlkZ6Xpv-JeRH5qN-nGTicPqPFg-ajA&amp;s=10" target="_blank" rel="noopener">Supplied photograph</a>.</li>
+<li><!-- #PLACEHOLDER_TEXT --><span>User-supplied reference · Photographer credit pending</span> · <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG-1RakaLjbFJIzzPPLtEXamJm-6uLJaexVuWQL9nwdzy_JeDwm4yMSto&amp;s=10" target="_blank" rel="noopener">Supplied photograph</a>.</li>
+<li><!-- #PLACEHOLDER_TEXT --><span>Via Scripps · Photographer credit pending</span> · <a href="https://ewscripps.brightspotcdn.com/dims4/default/33ae0d9/2147483647/strip/true/crop/1320x716+0+0/resize/1280x694!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Fc8%2F88%2F63aefe3c480385512677a1742288%2F861b59d0-4882-40ec-9bef-5641fb2fb480.jpg" target="_blank" rel="noopener">Scripps image source</a>.</li>
+<li><!-- #PLACEHOLDER_TEXT --><span>Via The Boston Globe · Photographer credit pending</span> · <a href="https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/ARLVWIHTMFF54RGBUXU2ILA6B4.jpg?auth=52b5ba9dd561c345b8b1836583f7e743eface3f4e15e90b673734555986dfcb8&amp;width=1440" target="_blank" rel="noopener">Boston Globe image source</a>.</li>
+<li><!-- #PLACEHOLDER_TEXT --><span>Via World Politics Review · Photographer credit pending</span> · <a href="https://www.worldpoliticsreview.com/wp-content/uploads/2026/02/trump-ice-immigration-deportations-minneapolis-02102026-1-850x478.jpg" target="_blank" rel="noopener">World Politics Review image source</a>.</li>
+<li><!-- #PLACEHOLDER_TEXT --><span>Via Latino USA · Photographer credit pending</span> · <a href="https://www.latinousa.org/wp-content/uploads/2017/03/ICE.jpg" target="_blank" rel="noopener">Latino USA image source</a>.</li>
+<li><!-- #PLACEHOLDER_TEXT --><span>User-supplied reference · Photographer credit pending</span> · <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYBzhmR0hdljS_dRzZjuMkaS3TrkZodN5l3ZhY5oqVnnpDpD48Qn9s48Kq&amp;s=10" target="_blank" rel="noopener">Supplied photograph</a>.</li>
+<li><span>Genaro Molina / Los Angeles Times</span> · <a href="https://www.latimes.com/california/story/2025-08-10/california-was-center-stage-in-ice-raids-but-texas-and-florida-each-saw-more-immigration-arrests" target="_blank" rel="noopener">Los Angeles Times</a>.</li>
+</ol><p>Photographs are displayed in grayscale with responsive cropping. The three introductory newspapers are editorial design previews; their headlines are original questions for this project, not headlines attributed to the photo publishers.</p></details>
+</header>
+</div>
+<main id="chapters" class="page-width">
+<section id="newspaper-overview" class="newspaper-overview" aria-labelledby="overview-title"><header class="overview-masthead"><p>The Enforcement Record</p><h2 id="overview-title" tabindex="-1">Inside the report</h2><span>Five perspectives · One visual report</span></header><div class="overview-controls"><button id="overview-stay" type="button">Keep reading the newspaper</button><button id="overview-continue" type="button">Continue to the first question</button></div><div class="edition-spread overview-spread"><div class="overview-grid"><article class="overview-article overview-toleen" data-overview-story="toleen"><p class="article-desk">Choropleth and fiscal-year history</p><h3>Detainer history</h3><div class="overview-copy" data-story-copy="toleen" id="map-explanation-copy"><!-- #PLACEHOLDER_TEXT --><p>[Explain what the map shows: what each color represents, how requests vary between states and fiscal years, and which patterns readers should notice. Connect the geographic differences to the historical context without assuming that request counts represent unique people.]</p><!-- #PLACEHOLDER_TEXT --><p>[Add your key takeaway from the walkthrough. Describe the most meaningful changes, explain how they connect to the wider story, and acknowledge the data coverage and limitations that matter when interpreting these patterns.]</p></div><div class="preview-window"><img data-chart-preview="toleen" alt="" hidden><span class="preview-fallback">Choropleth and fiscal-year history</span></div><a href="#open-toleen" class="overview-explore">Explore this story</a></article><article class="overview-article overview-megan" data-overview-story="megan"><p class="article-desk">Monthly arrest patterns</p><h3>Arrest calendar</h3><div class="overview-copy" data-story-copy="megan"><!-- #PLACEHOLDER_TEXT --><p>[Explain what the arrest calendar shows, the patterns to look for, and how they relate to the story.]</p><!-- #PLACEHOLDER_TEXT --><p>[Add the key takeaway, supporting evidence, and any important limitations.]</p></div><div class="preview-window"><img data-chart-preview="megan" alt="" hidden><span class="preview-fallback">Monthly arrest patterns</span></div><a href="#open-megan" class="overview-explore">Explore this story</a></article><article class="overview-article overview-shelby" data-overview-story="shelby"><p class="article-desk">Ranked bars and citizenship trends</p><h3>Citizenship patterns</h3><div class="overview-copy" data-story-copy="shelby"><!-- #PLACEHOLDER_TEXT --><p>[Explain what the citizenship chart shows, the patterns to look for, and how they relate to the story.]</p><!-- #PLACEHOLDER_TEXT --><p>[Add the key takeaway, supporting evidence, and any important limitations.]</p></div><div class="preview-window"><img data-chart-preview="shelby" alt="" hidden><span class="preview-fallback">Ranked bars and citizenship trends</span></div><a href="#open-shelby" class="overview-explore">Explore this story</a></article><article class="overview-article overview-brian" data-overview-story="brian"><p class="article-desk">Arrest flows and episode paths</p><h3>Arrest pathways</h3><div class="overview-copy" data-story-copy="brian"><!-- #PLACEHOLDER_TEXT --><p>[Explain what this visualization shows, the patterns to look for, and how they relate to the story.]</p><!-- #PLACEHOLDER_TEXT --><p>[Add the key takeaway, supporting evidence, and any important limitations.]</p></div><div class="preview-window"><img data-chart-preview="brian" alt="" hidden><span class="preview-fallback">Arrest flows and episode paths</span></div><a href="#open-brian" class="overview-explore">Explore this story</a></article><article class="overview-article overview-faith" data-overview-story="faith"><p class="article-desk">Monthly detention outcomes</p><h3>Detention outcomes</h3><div class="overview-copy" data-story-copy="faith"><!-- #PLACEHOLDER_TEXT --><p>[Explain what this visualization shows, the patterns to look for, and how they relate to the story.]</p><!-- #PLACEHOLDER_TEXT --><p>[Add the key takeaway, supporting evidence, and any important limitations.]</p></div><div class="preview-window"><img data-chart-preview="faith" alt="" hidden><span class="preview-fallback">Monthly detention outcomes</span></div><a href="#open-faith" class="overview-explore">Explore this story</a></article></div><aside class="related-stories" data-current-story="" aria-label="Elsewhere in this edition"><h3>Elsewhere in this edition</h3><div class="related-grid"></div><noscript><p><a href="#newspaper-overview">Browse all stories in the edition</a>.</p></noscript></aside></div><details class="review-notes"><summary>Team review notes</summary><p>This showcase implements choropleth, Sankey, stacked area, calendar heatmap, and ranked stacked-bar views with sparklines. The team should assess these against the course’s five-technique requirement; this is not a claim of professor approval.</p><p>The episode paths layered over the Sankey are a candidate innovative view. The team still needs to justify that design and complete all narrative placeholders and source verification.</p></details><article class="overview-conclusion" data-conclusion-preview><p class="article-desk">Conclusion</p><h3 data-conclusion-headline></h3><div data-conclusion-copy></div><a href="#open-conclusion" class="overview-explore">Read the conclusion</a></article><p class="overview-instruction">Scroll through the story previews to begin. The first question appears before the overview conclusion; scroll to explore.</p></section>
+<noscript><p class="notice">Enable JavaScript to explore these D3 visualizations. Local data links are provided below each chart.</p></noscript>
+
+<section id="open-toleen" class="story-entry paper-scene" data-story="toleen" aria-label="Open Detainer history"><div class="scene-copy"><p class="article-desk">Detainer history</p><!-- #PLACEHOLDER_TEXT --><h2 class="scene-question">[Add your question: How did detainer requests change across the United States?]</h2></div><div class="scene-actions"><a href="#toleen">Explore this story</a><a href="#newspaper-overview">Newspaper overview</a></div></section>
+<section id="toleen" class="chapter newspaper-story"><header class="chapter-heading">
+<!-- #PLACEHOLDER_TEXT -->
+<h2>[Add the detainer history chapter headline]</h2></header><nav class="story-tools" aria-label="Detainer history navigation"><a href="#newspaper-overview" data-return-story="toleen">Return to newspaper</a><a href="#open-megan">Next story</a></nav><div class="edition-spread article-spread"><div class="edition-article"><div class="chapter-layout map-chapter"><div class="visual-column"><p class="interaction-note">Scroll through fiscal years. Hover or focus a state to read its count.</p>
+    <div id="detainer-story" class="detainer-story">
+        <noscript>This visualization requires JavaScript. Its source tables are available in the data folder.</noscript>
+        <p class="load-status" role="status">Loading local detainer data…</p>
+
+        <div class="story-layout" hidden>
+            <aside class="year-overview" aria-label="Fiscal year overview">
+                <p class="overview-label">2003</p>
+                <svg viewBox="0 0 64 440" preserveAspectRatio="none" aria-hidden="true"></svg>
+                <span class="overview-current-year" aria-hidden="true"></span>
+                <p class="overview-label">2025</p>
+            </aside>
+
+            <!-- D3 fills the timeline with fiscal years, paragraphs, and their source links. -->
+            <div class="timeline" aria-label="History by fiscal year"></div>
+
+            <div class="map-column">
+            <section class="map-panel" aria-labelledby="map-title">
+                <div class="map-intro" aria-label="Visualization explanation">
+<!-- #PLACEHOLDER_TEXT -->
+<h3>[Add the main question]</h3>
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Introduce the detainer map and the pattern to explore.]</p>
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Add one sentence on the data’s scope.]</p></div>
+                <h3 id="map-title">
+                    <span>Number of detainers sent in the United States in FY </span><span class="title-year"></span>
+                </h3>
+                <div class="map-summary">
+                    <p class="fiscal-period"></p>
+                    <p class="national-summary"><strong></strong><span> recorded requests nationally</span></p>
+                </div>
+
+                <div class="map-body">
+                    <svg class="map-svg" viewBox="0 0 820 450" role="group" aria-label="Detainer requests by receiving agency state"></svg>
+                    <div class="map-legend">
+                        <h2>Detainer requests</h2>
+                        <div class="legend-bands"></div>
+                        <p class="legend-missing">
+                            <span class="missing-swatch"></span>
+                            <span>No published row</span>
+                        </p>
+                    </div>
+                </div>
+
+                
+
+                <div class="data-notes">
+                    <p class="coverage-note"></p>
+                    <p class="early-coverage-note"></p>
+                </div>
+                <p class="data-links">
+                    <a href="https://tracreports.org/phptools/immigration/newdetain/" target="_blank" rel="noopener">TRAC data</a>
+                    <span> · Notification-only notices excluded</span>
+                </p>
+            </section>
+            <figure class="editorial-photo map-context-photo"><img src="global-toleen-design-assets/azmirror-editorial.jpg" width="1024" height="683" alt="Masked federal agents standing in a courthouse hallway." loading="lazy" decoding="async"><p class="photo-unavailable" hidden>Photograph unavailable. Open its source below.</p><figcaption><!-- #PLACEHOLDER_TEXT --><p>[Add a brief contextual caption.]</p><p>Context photograph from a July 16, 2025 report; not an illustration of a particular fiscal-year count.</p><p class="photo-credit">Spencer Platt / Getty Images · <a href="https://azmirror.com/2025/07/16/arizona-officials-want-ice-officers-to-quit-hiding-their-identities-making-arrests-in-courthouses/" target="_blank" rel="noopener">Arizona Mirror</a>.</p></figcaption></figure>
+            </div>
+
+        </div>
+
+        <div class="state-tooltip" id="state-tooltip" role="tooltip" hidden>
+            <strong class="tooltip-state"></strong>
+            <span class="tooltip-year"></span>
+            <strong class="tooltip-value"></strong>
+            <span class="tooltip-description"></span>
+        </div>
+        <p class="sr-only live-status" role="status" aria-live="polite" aria-atomic="true"></p>
+    </div>
+    <p class="source-line">Local data: <a href="data/toleen-data/detainers.csv">Detainer counts</a> · <a href="data/toleen-data/timeline.csv">Timeline sources</a> · <a href="data/toleen-data/states.geojson">State boundaries</a></p></div></div>
+<div class="article-afterword"><div class="article-copy"><p class="eyebrow">Beyond the map</p><!-- #PLACEHOLDER_TEXT --><h3>[Add a supporting newspaper headline]</h3><!-- #PLACEHOLDER_TEXT --><p>[Connect the historical patterns to the wider enforcement story. Explain the geographic coverage and distinguish this photograph’s context from the chart’s recorded requests.]</p><!-- #PLACEHOLDER_TEXT --><p>[Add the evidence, qualifications, and questions that lead into the arrest calendar article.]</p></div></div><div class="article-afterword community-feature"><div class="article-copy"><p class="eyebrow">Additional perspectives</p><!-- #PLACEHOLDER_TEXT --><h3>[Add a newspaper headline connecting the remaining perspectives]</h3><!-- #PLACEHOLDER_TEXT --><p>[Introduce the monthly arrest and citizenship questions explored next, connecting their different time periods and definitions to the wider report.]</p></div></div></div><aside class="related-stories" data-current-story="toleen" aria-label="Elsewhere in this edition"><h3>Elsewhere in this edition</h3><div class="related-grid"></div><noscript><p><a href="#newspaper-overview">Browse all stories in the edition</a>.</p></noscript></aside></div></section>
+<section id="return-toleen" class="story-return paper-scene" data-story="toleen" aria-label="Return from Detainer history"><div class="scene-copy"><p class="article-desk">The Enforcement Record</p><h2>Back to the newspaper</h2></div><div class="scene-actions"><a href="#newspaper-overview">Newspaper overview</a><a href="#open-megan">Next story</a></div></section>
+
+<section id="open-megan" class="story-entry paper-scene" data-story="megan" aria-label="Open Arrest calendar"><div class="scene-copy"><p class="article-desk">Arrest calendar</p><!-- #PLACEHOLDER_TEXT --><h2 class="scene-question">[Add your question: How have monthly arrest patterns changed?]</h2></div><div class="scene-actions"><a href="#megan">Explore this story</a><a href="#newspaper-overview">Newspaper overview</a></div></section>
+<section id="megan" class="chapter newspaper-story buffered-story"><div class="article-reading"><header class="chapter-heading">
+<!-- #PLACEHOLDER_TEXT -->
+<h2>[Add the arrest calendar chapter headline]</h2><!-- #PLACEHOLDER_TEXT --><p class="article-standfirst">[Add a concise newspaper introduction that frames this article’s question and evidence.]</p></header><nav class="story-tools" aria-label="Arrest calendar navigation"><a href="#newspaper-overview" data-return-story="megan">Return to newspaper</a><a href="#open-shelby">Next story</a></nav><div class="edition-spread article-spread"><div class="edition-article"><div class="chapter-layout"><div class="visual-column"><p class="interaction-note">Choose a state and color measure. Hover or focus a month for details; select it with a click, Enter, or Space. Escape dismisses the tooltip.</p><section id="arrest-calendar" aria-labelledby="arrest-calendar-title">
+            <div class="calendar-workspace">
+            <fieldset class="chart-explore-controls calendar-controls">
+                <legend>Explore the heat map</legend>
+                <label for="preview-calendar-state">State
+                    <select id="preview-calendar-state" aria-label="Calendar state" disabled><option value="">All states</option></select>
+                </label>
+                <label class="metric-control">
+                    Color by
+                    <select class="calendar-metric" aria-label="Color by">
+                        <option value="count">Arrests per month</option>
+                        <option value="change">Change from previous month</option>
+                    </select>
+                </label>
+            </fieldset>
+                <div class="calendar-chart-column">
+            <div class="calendar-header">
+                <h2 id="arrest-calendar-title">ICE arrests by month: <span class="calendar-state">All states</span></h2>
+
+            </div>
+            <p class="calendar-subtitle"></p>
+            <p class="load-status" role="status">Loading arrest data…</p>
+
+
+
+            <!-- D3 fills the grid: one row per calendar year, one cell per month. -->
+            <div class="calendar-chart-scroll"><svg class="calendar-svg" role="group" hidden></svg></div>
+            <div class="calendar-legend"></div>
+            <p class="detail" role="status"></p>
+                </div>
+            </div>
+            <p class="calendar-notes"></p>
+            <p class="data-links">
+                <a href="https://deportationdata.org/data/processed/ice" target="_blank" rel="noopener">Deportation Data Project arrests</a>
+                <span> · Patterns, not causation</span>
+            </p>
+
+            <div class="calendar-tooltip" role="tooltip" hidden>
+                <strong class="tooltip-month"></strong>
+                <span class="tooltip-value"></span>
+                <span class="tooltip-change"></span>
+            </div>
+        </section><p class="source-line"><a href="data/megan-data/arrests_by_state_month.csv">Local arrest calendar dataset</a> · <a href="https://deportationdata.org/data/processed/ice" target="_blank" rel="noopener">Deportation Data Project · ICE arrest data</a></p></div></div>
+</div><aside class="related-stories" data-current-story="megan" aria-label="Elsewhere in this edition"><h3>Elsewhere in this edition</h3><div class="related-grid"></div><noscript><p><a href="#newspaper-overview">Browse all stories in the edition</a>.</p></noscript></aside></div></div></section>
+<section id="return-megan" class="story-return paper-scene" data-story="megan" aria-label="Return from Arrest calendar"><div class="scene-copy"><p class="article-desk">The Enforcement Record</p><h2>Back to the newspaper</h2></div><div class="scene-actions"><a href="#newspaper-overview">Newspaper overview</a><a href="#open-shelby">Next story</a></div></section>
+
+<section id="open-shelby" class="story-entry paper-scene" data-story="shelby" aria-label="Open Citizenship patterns"><div class="scene-copy"><p class="article-desk">Citizenship patterns</p><!-- #PLACEHOLDER_TEXT --><h2 class="scene-question">[Add your question: Who appears in the arrest records, and how has that changed?]</h2></div><div class="scene-actions"><a href="#shelby">Explore this story</a><a href="#newspaper-overview">Newspaper overview</a></div></section>
+<section id="shelby" class="chapter newspaper-story buffered-story"><div class="article-reading"><header class="chapter-heading">
+<!-- #PLACEHOLDER_TEXT -->
+<h2>[Add the citizenship patterns chapter headline]</h2><!-- #PLACEHOLDER_TEXT --><p class="article-standfirst">[Add a concise newspaper introduction that frames this article’s question and evidence.]</p></header><nav class="story-tools" aria-label="Citizenship patterns navigation"><a href="#newspaper-overview" data-return-story="shelby">Return to newspaper</a><a href="#open-brian">Next story</a></nav><div class="edition-spread article-spread"><div class="edition-article"><div class="chapter-layout"><div class="visual-column"><p class="interaction-note">Choose a state or year, play through the years, switch between counts and shares, and include or exclude criminal-history categories. Open the data table for exact values.</p><section class="nationality-story" id="nc-panel" aria-labelledby="nc-title">
+  <div class="nc-inner">
+    <div class="nc-workspace">
+      <aside class="chart-explore-controls nc-filter-panel" aria-label="Explore citizenship patterns">
+        <h3>Explore the bar chart</h3>
+<div class="nc-controls">
+      <label>State <select id="nc-state" aria-label="Citizenship state" disabled></select></label>
+      <div class="nc-control-group"><span class="explore-label">Year</span><div id="nc-years" role="group" aria-label="Year"></div></div>
+      <button type="button" id="nc-play" disabled>Play years</button>
+      <div class="nc-control-group"><span class="explore-label">Measure</span><div id="nc-metric" role="group" aria-label="Measure">
+        <button type="button" class="nc-btn" disabled data-metric="count" aria-pressed="true">Arrests</button>
+        <button type="button" class="nc-btn" disabled data-metric="share" aria-pressed="false">Share of arrests</button>
+      </div>
+    </div></div>
+    <div class="nc-crimrow">
+      <span class="nc-crimlabel">Criminal history at arrest (click to include or exclude):</span>
+      <div id="nc-crim" role="group" aria-label="Criminal history at arrest"></div>
+    </div>
+      </aside>
+      <div class="nc-chart-column">
+    <h2 id="nc-title">Who is being arrested in <span class="title-year" id="nc-title-year">2026</span>?</h2>
+    <div class="nc-summary">
+      <p class="nc-period" id="nc-period">All states</p>
+      <p class="nc-total"><strong id="nc-total">–</strong> arrests</p>
+    </div>
+    <p class="visual-description" id="nc-subtitle">Loading…</p>
+    <p id="nc-load" role="status">Loading citizenship data…</p>    <div id="nc-plot"></div>
+    <p id="nc-warning" hidden></p>
+      </div>
+    </div>
+    <p class="nc-note">Each bar counts ICE arrests by the country of citizenship ICE recorded, split by the criminal-history category ICE assigned at arrest. “Other immigration violator” means no criminal conviction or pending charge was recorded at the time of arrest; it does not show whether someone has a record abroad. One person can be arrested more than once. These are counts, not rates, so countries with larger U.S. populations will rank higher. The chart shows who was arrested, not why. Source: ICE arrest records obtained by the Deportation Data Project.</p>
+    <details class="nc-details"><summary>Data table</summary><div id="nc-table"></div></details>
+  </div>
+</section><p class="source-line"><a href="data/shelby-data/nationality_by_year_state.csv">Local citizenship patterns dataset</a> · <a href="https://deportationdata.org/data/processed/ice" target="_blank" rel="noopener">Deportation Data Project · ICE arrest data</a></p></div></div>
+</div><aside class="related-stories" data-current-story="shelby" aria-label="Elsewhere in this edition"><h3>Elsewhere in this edition</h3><div class="related-grid"></div><noscript><p><a href="#newspaper-overview">Browse all stories in the edition</a>.</p></noscript></aside></div></div></section>
+<section id="return-shelby" class="story-return paper-scene" data-story="shelby" aria-label="Return from Citizenship patterns"><div class="scene-copy"><p class="article-desk">The Enforcement Record</p><h2>Back to the newspaper</h2></div><div class="scene-actions"><a href="#newspaper-overview">Newspaper overview</a><a href="#open-brian">Next story</a></div></section>
+
+<section id="open-brian" class="story-entry paper-scene" data-story="brian" aria-label="Open Arrest pathways"><div class="scene-copy"><p class="article-desk">Arrest pathways</p><!-- #PLACEHOLDER_TEXT --><h2 class="scene-question">[Add your question: Where do people go after an ICE arrest?]</h2></div><div class="scene-actions"><a href="#brian">Explore this story</a><a href="#newspaper-overview">Newspaper overview</a></div></section>
+<section id="brian" class="chapter newspaper-story buffered-story"><div class="article-reading"><header class="chapter-heading">
+<!-- #PLACEHOLDER_TEXT -->
+<h2>[Add the arrest pathways chapter headline]</h2><!-- #PLACEHOLDER_TEXT --><p class="article-standfirst">[Add a concise newspaper introduction that frames this article’s question and evidence.]</p></header><nav class="story-tools" aria-label="Arrest pathways navigation"><a href="#newspaper-overview" data-return-story="brian">Return to newspaper</a><a href="#open-faith">Next story</a></nav><div class="edition-spread article-spread"><div class="edition-article"><div class="chapter-layout"><div class="visual-column brian-chart"><h3 class="chart-title">Arrest episodes in April 2026</h3><div class="chart-controls"><label for="preview-state">Arrest location</label><select id="preview-state" disabled><option value="">United States</option></select></div><p class="interaction-note">Hover or focus a flow for counts. Select a moving dot to trace an episode; use the slider to explore progress. Pause animation to inspect episodes at your own pace.</p><p id="brian-load" role="status">Loading arrest episodes…</p>
+<section id="arrest-sankey" aria-label="Arrest episodes by detention match, first facility and stay outcome" hidden>
+            <div class="chart-frame">
+                <div class="chart-scroll">
+                    <svg viewBox="0 0 1080 365" role="group"></svg>
+                </div>
+                <div class="flow-control" hidden>
+                    <input type="range" min="0" max="1000" value="0" aria-label="Progress along arrest paths">
+                </div>
+                <p class="detail" role="status"></p>
+            </div>
+        </section><div class="article-context-photo"><figure class="editorial-photo arrest-photo"><img src="global-toleen-design-assets/slate-editorial.jpg" width="1560" height="1040" alt="Masked federal officers wearing marked police vests standing beside a vehicle." loading="lazy" decoding="async"><p class="photo-unavailable" hidden>Photograph unavailable. Open its source below.</p><figcaption><!-- #PLACEHOLDER_TEXT --><p>[Add a caption connecting this photograph to the surrounding article.]</p><p>Context photograph from a July 2025 report; separate from the arrest-episode dataset.</p><p class="photo-credit">Photo illustration: Slate. Photograph: Madison Swart / Hans Lucas / AFP via Getty Images · <a href="https://slate.com/news-and-politics/2025/07/ice-officers-immigration-arrests-deportations-masks-dangerous-violence.html" target="_blank" rel="noopener">Slate</a>.</p></figcaption></figure></div>
+<p class="source-line"><a href="data/brian-data/arrest-episodes-2026-04.csv">Local arrest episode dataset</a></p>
+<!-- #PLACEHOLDER_TEXT -->
+<p class="source-line">[Confirm and link the arrest dataset’s original public source and describe preprocessing.]</p>
+<!-- #PLACEHOLDER_TEXT -->
+<p class="innovation-note">[Explain why combining aggregate flows with individual episode paths is an innovative view.]</p></div></div>
+</div><aside class="related-stories" data-current-story="brian" aria-label="Elsewhere in this edition"><h3>Elsewhere in this edition</h3><div class="related-grid"></div><noscript><p><a href="#newspaper-overview">Browse all stories in the edition</a>.</p></noscript></aside></div></div></section>
+<section id="return-brian" class="story-return paper-scene" data-story="brian" aria-label="Return from Arrest pathways"><div class="scene-copy"><p class="article-desk">The Enforcement Record</p><h2>Back to the newspaper</h2></div><div class="scene-actions"><a href="#newspaper-overview">Newspaper overview</a><a href="#open-faith">Next story</a></div></section>
+
+<section id="open-faith" class="story-entry paper-scene" data-story="faith" aria-label="Open Detention outcomes"><div class="scene-copy"><p class="article-desk">Detention outcomes</p><!-- #PLACEHOLDER_TEXT --><h2 class="scene-question">[Add your question: How do detention stays end?]</h2></div><div class="scene-actions"><a href="#faith">Explore this story</a><a href="#newspaper-overview">Newspaper overview</a></div></section>
+<section id="faith" class="chapter newspaper-story buffered-story"><div class="article-reading"><header class="chapter-heading">
+<!-- #PLACEHOLDER_TEXT -->
+<h2>[Add the detention outcomes chapter headline]</h2><!-- #PLACEHOLDER_TEXT --><p class="article-standfirst">[Add a concise newspaper introduction that frames this article’s question and evidence.]</p></header><nav class="story-tools" aria-label="Detention outcomes navigation"><a href="#newspaper-overview" data-return-story="faith">Return to newspaper</a><a href="#open-conclusion">Read the conclusion</a></nav><div class="edition-spread article-spread"><div class="edition-article"><div class="chapter-layout"><div class="visual-column faith-chart">
+        <div class="lc-filters">
+            <label for="lc-state">State</label>
+            <select id="lc-state"></select>
+        </div>
+
+        <figure id="line-chart" class="viz-root">
+            <figcaption>
+                <h2 id="lc-title">How ICE detention stays ended, month by month</h2>
+                <p id="lc-subtitle">Loading data…</p>
+            </figcaption>
+            <ul class="lc-legend" id="lc-legend"></ul>
+            <div id="lc-plot"></div>
+            <p id="lc-warning" hidden></p>
+            <details class="lc-table">
+                <summary>View as table</summary>
+                <div id="lc-table"></div>
+            </details>
+            <p class="lc-note">
+                Each month counts the detention stays that ended that month. A state means the state of the
+                facility where the stay ended, not where the person was arrested or lives. People still in
+                detention are not counted yet. The newest month is incomplete (the data stops in early August),
+                so it is hatched instead of drawn; hover it to see its count. "Released / other" includes a very
+                small number of other outcomes.
+            </p>
+            <p class="lc-note">
+                Source: Deportation Data Project, ICE detention stays (government data provided by ICE in response to a
+                FOIA request, processed by the Deportation Data Project), deportationdata.org/data/processed/ice.
+            </p>
+        </figure>
+<div class="article-afterword"><figure class="editorial-photo "><img src="global-toleen-design-assets/mic-editorial.jpg" width="5000" height="3265" alt="People seated behind chain-link fencing in a detention holding area." loading="lazy" decoding="async"><p class="photo-unavailable" hidden>Photograph unavailable. Open its source below.</p><figcaption><!-- #PLACEHOLDER_TEXT --><p>[Add a caption connecting this photograph to the surrounding article.]</p><p>Archival context from a June 20, 2018 article; the outcomes chart does not measure medical care or explain deaths.</p><p class="photo-credit"><!-- #PLACEHOLDER_TEXT --><span>Photographer credit pending verification</span> · <a href="https://www.mic.com/articles/189904/more-than-half-of-deaths-in-ice-custody-linked-to-inadequate-medical-care-report-shows" target="_blank" rel="noopener">Mic</a>.</p></figcaption></figure><div class="article-copy"><p class="eyebrow">Reading the evidence</p><!-- #PLACEHOLDER_TEXT --><h3>[Add a supporting newspaper headline]</h3><!-- #PLACEHOLDER_TEXT --><p>[Explain what the detention outcomes reveal and what they cannot establish. Keep this archival photograph separate from any claim about the chart’s reporting period or causes.]</p><!-- #PLACEHOLDER_TEXT --><p>[Add the broader implications and methodological limitations.]</p></div></div>
+    <p class="source-line"><a href="https://deportationdata.org/data/processed/ice" target="_blank" rel="noopener">Deportation Data Project · ICE data</a> · <a href="data/faith-data/stays_by_year_state_outcome.csv">Local detention outcomes dataset</a></p></div></div>
+</div><aside class="related-stories" data-current-story="faith" aria-label="Elsewhere in this edition"><h3>Elsewhere in this edition</h3><div class="related-grid"></div><noscript><p><a href="#newspaper-overview">Browse all stories in the edition</a>.</p></noscript></aside></div></div></section>
+<section id="return-faith" class="story-return paper-scene" data-story="faith" aria-label="Return from Detention outcomes"><div class="scene-copy"><p class="article-desk">The Enforcement Record</p><h2>Back to the newspaper</h2></div><div class="scene-actions"><a href="#newspaper-overview">Newspaper overview</a><a href="#open-conclusion">Read the conclusion</a></div></section>
+
+<section id="open-conclusion" class="story-entry paper-scene" data-story="conclusion" aria-label="Open the conclusion"><div class="scene-copy"><!-- #PLACEHOLDER_TEXT --><h2 class="scene-question">[Add your question: What can we take away from the evidence?]</h2></div><div class="scene-actions"><a href="#conclusion">Read the conclusion</a><a href="#newspaper-overview">Newspaper overview</a></div></section>
+<section id="conclusion" class="conclusion"><div class="conclusion-reading"><p class="conclusion-masthead">The Enforcement Record</p>
+<!-- #PLACEHOLDER_TEXT -->
+<h2>[Add the concluding headline]</h2><div class="closing-columns">
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Summarize the central finding and connect the evidence across the visualizations.]</p>
+<!-- #PLACEHOLDER_TEXT -->
+<p>[Add the broader implications, limitations, and final perspective for the reader.]</p></div></div></section>
+
+</main><section id="closing-credits" class="closing-credits" aria-labelledby="credits-title"><div class="credits-stage"><div class="credits-copy"><h2 id="credits-title">Presented and visualized by</h2><ul aria-label="Project team"><li>Toleen Abujolban</li><li>Brian Graf</li><li>Shebly Alonso E</li><li>Faith Lopez</li><li>Megan Brown</li></ul></div><a class="credits-return" href="#top">Return to front page ↑</a></div></section>
+<template id="edition-related-stories"><article class="related-story" data-related-story="toleen"><a class="related-story-link" href="#open-toleen"><img class="related-photo" src="global-toleen-design-assets/azmirror-editorial.jpg" width="1024" height="683" alt="Masked federal agents in a courthouse hallway; context photograph." loading="lazy" decoding="async"><h4>Detainer history</h4></a><p class="related-status">Context photograph</p><p class="related-credit"><a href="https://azmirror.com/2025/07/16/arizona-officials-want-ice-officers-to-quit-hiding-their-identities-making-arrests-in-courthouses/" target="_blank" rel="noopener">Spencer Platt / Getty Images</a></p></article><article class="related-story" data-related-story="megan"><a class="related-story-link" href="#open-megan"><img class="related-photo" src="global-toleen-design-assets/alabama-editorial.jpg" width="2048" height="1367" alt="A protester holding a Keep Families Together sign; context photograph for this article." loading="lazy" decoding="async"><h4>Arrest calendar</h4></a><p class="related-status">Context photograph</p><p class="related-credit"><a href="https://alabamareflector.com/2025/05/27/alabama-law-enforcement-partner-with-ice-sparking-concerns/" target="_blank" rel="noopener">Andi Rice / Alabama Reflector</a></p></article><article class="related-story" data-related-story="shelby"><a class="related-story-link" href="#open-shelby"><img class="related-photo" src="global-toleen-design-assets/guardian-ice-protest.jpg" width="465" height="310" alt="Protesters holding signs; context photograph for this article." loading="lazy" decoding="async"><h4>Citizenship patterns</h4></a><p class="related-status">Context photograph</p><p class="related-credit"><a href="https://www.theguardian.com/us-news/2026/jan/23/minnesota-economic-blackout-ice-protests" target="_blank" rel="noopener">Star Tribune / Getty Images · The Guardian</a></p></article><article class="related-story" data-related-story="brian"><a class="related-story-link" href="#open-brian"><img class="related-photo" src="global-toleen-design-assets/slate-editorial.jpg" width="1560" height="1040" alt="Masked federal officers beside a vehicle; context photograph." loading="lazy" decoding="async"><h4>Arrest pathways</h4></a><p class="related-status">Context photograph</p><p class="related-credit"><a href="https://slate.com/news-and-politics/2025/07/ice-officers-immigration-arrests-deportations-masks-dangerous-violence.html" target="_blank" rel="noopener">Slate illustration; Madison Swart / Hans Lucas / AFP / Getty Images</a></p></article><article class="related-story" data-related-story="faith"><a class="related-story-link" href="#open-faith"><img class="related-photo" src="global-toleen-design-assets/mic-editorial.jpg" width="5000" height="3265" alt="People behind chain-link fencing in a detention holding area; archival context." loading="lazy" decoding="async"><h4>Detention outcomes</h4></a><p class="related-status">Context photograph</p><p class="related-credit"><!-- #PLACEHOLDER_TEXT --><a href="https://www.mic.com/articles/189904/more-than-half-of-deaths-in-ice-custody-linked-to-inadequate-medical-care-report-shows" target="_blank" rel="noopener">Mic · Photographer credit pending verification</a></p></article></template>
+</body></html>
