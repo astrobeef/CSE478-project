@@ -9,9 +9,9 @@
             --grid: #eee8e9;
             --baseline: #ddd5d5;
             --border: rgba(43,38,32,0.12);
-            --series-1: #A8324C; /* deported */
-            --series-2: #69425B; /* released/other */
-            --series-3: #AA5C76; /* transferred */
+            --series-1: #bd173b; /* deported */
+            --series-2: #430b24; /* released/other */
+            --series-3: #d07b96; /* transferred */
         }
 
         .faith-preview, .lc-page {
@@ -88,24 +88,11 @@
             border-radius: 3px;
             display: inline-block;
         }
-.s1 {
-    --c: var(--series-1);
-    --fill: #DE8996;
-}
 
-.s2 {
-    --c: var(--series-2);
-    --fill: #84556F;
-}
-
-.s3 {
-    --c: var(--series-3);
-    --fill: #F1CFDA;
-}
-
-.lc-swatch {
-    background: var(--c);
-}
+        .s1 { --c:var(--series-1); }
+        .s2 {--c: var(--series-2); }
+        .s3 {--c: var(--series-3); }
+        .lc-swatch {background: var(--c); }
 
         #lc-plot { position: relative; }
         #lc-plot svg {
@@ -115,8 +102,8 @@
         }
 
         .lc-band {
-            fill: var(--fill); 
-            fill-opacity: 1.0;
+            fill: var(--c); 
+            fill-opacity: 0.38;
         }
         .lc-edge {
             fill: none;

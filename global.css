@@ -24,3 +24,85 @@
 .team-story #detainer-story .map-filter { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; margin-top: 8px; }
 .team-story #detainer-story .state { cursor: pointer; }
 .team-story #detainer-story .selected-state { stroke: #292325; stroke-width: 2.6px; }
+
+/* Print edition typography and surfaces for the combined story. */
+.team-story {
+    --newsprint: #ecebe3;
+    --print-ink: #181714;
+    --paper: var(--newsprint);
+    --ink: var(--print-ink);
+    --rule: #b2afa4;
+    --headline-font: "Times New Roman", Times, serif;
+    background: var(--paper);
+    color: var(--ink);
+}
+.team-story :is(.detainer-story, .nationality-story, #arrest-calendar, .viz-root) {
+    --paper: var(--newsprint);
+    --ink: var(--print-ink);
+    --surface-1: var(--newsprint);
+    --line: var(--rule);
+}
+.front-page, .story-lede, .story-ending {
+    box-sizing: border-box;
+    width: min(calc(100% - 40px), 1100px);
+    margin-inline: auto;
+}
+.front-page { margin-top: clamp(16px, 3.4vw, 46px); text-align: center; }
+.edition {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 2%;
+    border-block: 2px solid currentColor;
+    font: 600 clamp(11px, 1.3vw, 17px)/1.2 Arial, sans-serif;
+    text-transform: uppercase;
+}
+.edition strong { font: bold clamp(16px, 2.2vw, 30px)/1 var(--headline-font); }
+.front-page h1 { margin: 0; padding: clamp(10px, 1.8vw, 25px) 0; }
+.front-page img { display: block; width: min(91%, 850px); height: auto; margin: auto; }
+.headline {
+    margin: 0;
+    padding: 10px 0 8px;
+    border-top: 7px double;
+    border-bottom: 2px solid;
+    font: 700 clamp(20px, 2.5vw, 36px)/1.06 var(--headline-font);
+    text-transform: uppercase;
+    text-wrap: balance;
+}
+.byline { margin: 0; padding: 9px 0; border-bottom: 1px solid; font-size: clamp(12px, 1.2vw, 16px); line-height: 1.5; }
+.story-lede { padding-block: clamp(32px, 5vw, 62px) 18px; }
+.team-story :is(.story-lede, .chapter-opening) h2, .story-ending {
+    margin-block: 0;
+    font: 700 clamp(25px, 3vw, 44px)/1.03 var(--headline-font);
+    letter-spacing: -.025em;
+    text-transform: uppercase;
+    text-wrap: balance;
+    color: var(--print-ink);
+}
+.story-lede p, .chapter-opening p {
+    max-width: 67ch;
+    margin: 10px 0 0;
+    font: normal clamp(16px, 1.3vw, 19px)/1.52 Arial, Helvetica, sans-serif;
+}
+.chapter-opening { margin: 0 0 26px; padding-top: 13px; border-top: 3px solid var(--print-ink); }
+.team-story #detainer-story > .chapter-opening { max-width: 1100px; margin-inline: auto; }
+.team-story #nc-panel .chapter-opening h2 { font: 700 clamp(25px, 3vw, 44px)/1.03 var(--headline-font); letter-spacing: -.025em; }
+.team-story .chapter, .team-story .nationality-story { border-top: 0; }
+.team-story :is(#map-title, #arrest-calendar-title, #nc-title, #arrests-title, #lc-title) {
+    margin: 0 0 8px;
+    font: 600 clamp(21px, 2vw, 30px)/1.15 var(--headline-font);
+    letter-spacing: -.018em;
+}
+.team-story :is(#detainer-story, #monthly-arrests, #nc-panel, .sankey-preview, .lc-page) :is(select, button) {
+    border-color: #77746b; border-radius: 0; background: var(--paper);
+}
+.team-story #nc-panel button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); }
+.team-story #line-chart { border: 1px solid var(--ink); border-radius: 0; }
+.team-story #arrest-sankey .chart-frame { background: var(--paper); border-color: var(--rule); }
+.team-story #arrest-sankey .node-label { stroke: var(--paper); }
+.story-ending { margin-block: 0 40px; border-top: 4px double; padding-top: 13px; text-align: center; font-size: clamp(20px, 2.3vw, 32px); }
+@media (max-width: 760px) {
+    .team-story #map-title { font-size: 20px; margin-bottom: 0; }
+    .story-lede { padding-bottom: 28px; }
+}

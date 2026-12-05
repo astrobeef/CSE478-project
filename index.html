@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ICE detainers, arrests and detention outcomes</title>
+<title>Inside the Pipeline | The ASU News</title>
 <link rel="stylesheet" href="individual/toleen.css">
 <link rel="stylesheet" href="individual/megan.css">
 <link rel="stylesheet" href="individual/shelby.css">
@@ -17,8 +17,22 @@
 <script defer src="individual/brian.js"></script>
 <script defer src="individual/faith.js"></script>
 <script defer src="story.js"></script>
-</head><body class="team-story"><a class="skip-years" href="#monthly-arrests">Skip fiscal-year timeline</a><main>
+</head><body class="team-story"><a class="skip-years" href="#monthly-arrests">Skip fiscal-year timeline</a><header class="front-page">
+    <div class="edition"><span>CSE 478</span><strong>The ASU News</strong><time datetime="2026-11-30">30 Nov 2026</time></div>
+    <h1><img src="assets/inside-the-pipeline.png" alt="Inside the Pipeline" width="1489" height="198"></h1>
+    <p class="headline">How ICE expanded, who it detains, and what happens next</p>
+    <p class="byline">By Toleen Abujolban · Shelby Alonso E · Megan Brown · Brian Graf · Faith Lopez</p>
+</header>
+<main>
+<div class="story-lede">
+    <h2>This is one person.</h2>
+    <p>Every number in immigration enforcement started as one person’s moment. An arrest can lead to a booking, a bed in a facility, and an outcome. This story starts with where enforcement happens, when, and who is caught in it. Then it follows an arrest, one dot at a time.</p>
+</div>
 <section class="detainer-story" id="detainer-story" aria-labelledby="map-title">
+<header class="chapter-opening">
+    <h2>Where is this happening?</h2>
+    <p>Follow the fiscal years to see where ICE sent detainer requests and how those patterns changed alongside the events on the timeline.</p>
+</header>
 <noscript>This visualization requires JavaScript. Its source tables are available in the data folder.</noscript>
         <p class="load-status" role="status">Loading local detainer data…</p>
 
@@ -33,9 +47,9 @@
             <div class="timeline" aria-label="History by fiscal year"></div>
 
             <section class="map-panel" aria-labelledby="map-title">
-                <h1 id="map-title">
+                <h3 id="map-title">
                     <span>Number of detainers sent in <span class="map-location">the United States</span> in </span><span class="title-year"></span>
-                </h1>
+                </h3>
                 <label class="map-filter">State <select data-shared-state></select></label>
                 <div class="map-summary">
                     <p class="fiscal-period"></p>
@@ -75,6 +89,10 @@
         <p class="sr-only live-status" role="status" aria-live="polite" aria-atomic="true"></p>
 </section>
 <section id="monthly-arrests" class="chapter calendar-chapter" tabindex="-1">
+<header class="chapter-opening">
+    <h2>When did it happen?</h2>
+    <p>Each square counts one month of ICE arrests. Choose a state to see when its busiest months fell.</p>
+</header>
         <label for="preview-calendar-state">State</label>
         <select data-shared-state id="preview-calendar-state" disabled>
             <option value="">All states</option>
@@ -82,7 +100,7 @@
 
         <section id="arrest-calendar" aria-labelledby="arrest-calendar-title">
             <div class="calendar-header">
-                <h2 id="arrest-calendar-title">ICE arrests by month: <span class="calendar-state">All states</span></h2>
+                <h3 id="arrest-calendar-title">ICE arrests by month: <span class="calendar-state">All states</span></h3>
                 <label class="metric-control">
                     Color by
                     <select class="calendar-metric">
@@ -113,7 +131,11 @@
 </section>
 <section class="nationality-story" id="nc-panel" aria-labelledby="nc-title">
   <div class="nc-inner">
-    <h2 id="nc-title">Who is being arrested in <span class="title-year" id="nc-title-year">2026</span>?</h2>
+<header class="chapter-opening">
+    <h2>Who is caught in it?</h2>
+    <p>Compare the countries of citizenship ICE recorded at arrest. Within each bar, the colors show the criminal-history categories ICE assigned at that moment.</p>
+</header>
+    <h3 id="nc-title">Who is being arrested in <span class="title-year" id="nc-title-year">2026</span>?</h3>
     <div class="nc-summary">
       <p class="nc-period" id="nc-period">All states</p>
       <p class="nc-total"><strong id="nc-total">–</strong> arrests</p>
@@ -139,7 +161,11 @@
   </div>
 </section>
 <section class="chapter sankey-preview" aria-labelledby="arrests-title">
-        <h2 id="arrests-title">Arrest episodes in April <span>2026</span></h2>
+<header class="chapter-opening">
+    <h2>What does one arrest turn into?</h2>
+    <p>Follow one dot through the April 2026 records. Each represents an arrest episode. When a detention stay can be matched, the path shows its first facility and the recorded outcome of the stay.</p>
+</header>
+        <h3 id="arrests-title">Arrest episodes in April <span>2026</span></h3>
         <label for="preview-state">Location</label>
         <select data-shared-state id="preview-state" disabled>
             <option value="">United States</option>
@@ -158,6 +184,10 @@
         </section>
 </section>
 <section class="chapter lc-page" aria-labelledby="lc-title">
+<header class="chapter-opening">
+    <h2>What happens over time?</h2>
+    <p>Nationally, deportation accounted for most detention stays that ended during the period shown. The monthly total rose sharply from 2025 into 2026. Select a state to see its pattern.</p>
+</header>
 <div class="lc-filters">
             <label for="lc-state">State</label>
             <select data-shared-state id="lc-state"></select>
@@ -165,7 +195,7 @@
 
         <figure id="line-chart" class="viz-root">
             <figcaption>
-                <h2 id="lc-title">How ICE detention stays ended, month by month</h2>
+                <h3 id="lc-title">How ICE detention stays ended, month by month</h3>
                 <p id="lc-subtitle">Loading data…</p>
             </figcaption>
             <ul class="lc-legend" id="lc-legend"></ul>
@@ -187,4 +217,7 @@
                 FOIA request, processed by the Deportation Data Project), deportationdata.org/data/processed/ice.
             </p>
         </figure>
-</section></main></body></html>
+</section>
+</main>
+<footer class="story-ending">The totals never lose sight of the people inside them.</footer>
+</body></html>
