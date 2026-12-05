@@ -1,6 +1,6 @@
 # Newspaper showcase
 
-Open `global-toleen-design.html` at the project root with VS Code Live Server. No package installation or external font/CDN connection is required.
+Open `global-toleen-design.html` at the project root with VS Code Live Server. Its single main stylesheet is root-level `website-design.css`; supporting scripts and chart styles live in `website-design/`, and all photographs and SVG textures live in `website-design/images/`. No package installation or external font/CDN connection is required.
 
 ## Current newspaper layout
 
@@ -42,7 +42,7 @@ The showcase’s chapter labels use topics rather than contributor names. The ch
 
 ## Layout and behavior
 
-The page fills the window with 16px desktop and 12px mobile gutters, without a maximum page width. A continuous soft off-white surface (`#f7f7f3`) uses the faint local `paper-grain.svg` tile. The front page retains its grayscale TIME banner (now `clamp(240px, 38svh, 420px)` high) and small Guardian protest photo.
+The page fills the window with 16px desktop and 12px mobile gutters, without a maximum page width. A continuous soft off-white surface (`#f7f7f3`) uses the faint local `images/paper-grain.svg` tile. The front page retains its grayscale TIME banner (now `clamp(240px, 38svh, 420px)` high) and small Guardian protest photo.
 
 The map chapter uses the continuous side-by-side layout: a 64px year rail at the far left, followed by the historical timeline and a larger pinned map. On mobile, the map pins above the timeline and 48px rail. Historical paragraphs are 20px with 1.7 line spacing; source links are 14px. All 23 years remain visible, with 17 historical summaries and 21 source links read directly from `timeline.csv`. Years without events remain compact. Chart labels retain their original appearance; map bins and thresholds are unchanged.
 
@@ -54,26 +54,26 @@ Black questions use centered bold condensed typography. The first overview hands
 
 ## Image credits
 
-- `time-ice-agents.jpg` (1200×800): Michael M. Santiago/Getty Images via [TIME](https://time.com/article/2026/10/27/ice-does-not-belong-at-the-polls/). Shallow lead banner with a fade to paper.
-- `guardian-ice-protest.jpg` (465×310): Star Tribune/Getty Images via [The Guardian](https://www.theguardian.com/us-news/2026/jan/23/minnesota-economic-blackout-ice-protests). Bordered sidebar image, no more than 320px wide.
+- `images/time-ice-agents.jpg` (1200×800): Michael M. Santiago/Getty Images via [TIME](https://time.com/article/2026/10/27/ice-does-not-belong-at-the-polls/). Shallow lead banner with a fade to paper.
+- `images/guardian-ice-protest.jpg` (465×310): Star Tribune/Getty Images via [The Guardian](https://www.theguardian.com/us-news/2026/jan/23/minnesota-economic-blackout-ice-protests). Bordered sidebar image, no more than 320px wide.
 
-Both are downloaded local originals displayed in grayscale through CSS and are not labeled public domain. The archival `ice-agents.jpg` appears in the arrest chapter: U.S. DHS / ICE, date unspecified, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ICE_Agents.jpg), public domain.
+Both are downloaded local originals displayed in grayscale through CSS and are not labeled public domain. The archival `images/ice-agents.jpg` appears in the arrest chapter: U.S. DHS / ICE, date unspecified, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ICE_Agents.jpg), public domain.
 
-- `minneapolis-protest.jpg` (1280×854): an ICE OUT NOW sign on snow, January 23, 2026, by [Fibonacci Blue](https://commons.wikimedia.org/wiki/File:Protest_against_ICE_in_downtown_Minneapolis_23_January_2026_-_ICE_OUT_NOW.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Displayed in grayscale with responsive cropping.
-- `karnes-facility.jpg` (800×499): ICE's March 13, 2012 archival photograph of the Karnes County Civil Detention Center, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:120313.KarnesCountyDetentionCenterICE.jpg), public domain. Displayed below the detention chart with its date clearly identified; it does not depict that chart's reporting period.
+- `images/minneapolis-protest.jpg` (1280×854): an ICE OUT NOW sign on snow, January 23, 2026, by [Fibonacci Blue](https://commons.wikimedia.org/wiki/File:Protest_against_ICE_in_downtown_Minneapolis_23_January_2026_-_ICE_OUT_NOW.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Displayed in grayscale with responsive cropping.
+- `images/karnes-facility.jpg` (800×499): ICE's March 13, 2012 archival photograph of the Karnes County Civil Detention Center, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:120313.KarnesCountyDetentionCenterICE.jpg), public domain. Displayed below the detention chart with its date clearly identified; it does not depict that chart's reporting period.
 
 ## Selected opening photographs and main-paper reveal
 
 The opening now uses five supplied photographs in their supplied order. Each scroll interval holds its photograph for 70%, then dissolves during the final 30%. All eight selected files are stored locally at their supplied native dimensions and displayed in grayscale. Photographer credits not identified from the supplied image references remain explicitly marked for completion.
 
-- `opening-protest-01.jpg` (678×452): User-supplied reference · Photographer credit pending. [Source](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh5AJ8quWYCCdDlkZ6Xpv-JeRH5qN-nGTicPqPFg-ajA&s=10).
-- `opening-protest-02.jpg` (679×452): User-supplied reference · Photographer credit pending. [Source](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG-1RakaLjbFJIzzPPLtEXamJm-6uLJaexVuWQL9nwdzy_JeDwm4yMSto&s=10).
-- `opening-scripps-protest.jpg` (1280×694): Via Scripps · Photographer credit pending. [Source](https://ewscripps.brightspotcdn.com/dims4/default/33ae0d9/2147483647/strip/true/crop/1320x716+0+0/resize/1280x694!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Fc8%2F88%2F63aefe3c480385512677a1742288%2F861b59d0-4882-40ec-9bef-5641fb2fb480.jpg).
-- `opening-boston-march.jpg` (1440×960): Via The Boston Globe · Photographer credit pending. [Source](https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/ARLVWIHTMFF54RGBUXU2ILA6B4.jpg?auth=52b5ba9dd561c345b8b1836583f7e743eface3f4e15e90b673734555986dfcb8&width=1440).
-- `opening-wpr-crowd.jpg` (850×478): Via World Politics Review · Photographer credit pending. [Source](https://www.worldpoliticsreview.com/wp-content/uploads/2026/02/trump-ice-immigration-deportations-minneapolis-02102026-1-850x478.jpg).
-- `newspaper-ice-badge.jpg` (748×390): Via Latino USA · Photographer credit pending. [Source](https://www.latinousa.org/wp-content/uploads/2017/03/ICE.jpg).
-- `newspaper-arrest.jpg` (678×452): User-supplied reference · Photographer credit pending. [Source](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYBzhmR0hdljS_dRzZjuMkaS3TrkZodN5l3ZhY5oqVnnpDpD48Qn9s48Kq&s=10).
-- `newspaper-la-times.jpg` (1200×800): Genaro Molina / Los Angeles Times. [Source](https://www.latimes.com/california/story/2025-08-10/california-was-center-stage-in-ice-raids-but-texas-and-florida-each-saw-more-immigration-arrests).
+- `images/opening-protest-01.jpg` (678×452): User-supplied reference · Photographer credit pending. [Source](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh5AJ8quWYCCdDlkZ6Xpv-JeRH5qN-nGTicPqPFg-ajA&s=10).
+- `images/opening-protest-02.jpg` (679×452): User-supplied reference · Photographer credit pending. [Source](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG-1RakaLjbFJIzzPPLtEXamJm-6uLJaexVuWQL9nwdzy_JeDwm4yMSto&s=10).
+- `images/opening-scripps-protest.jpg` (1280×694): Via Scripps · Photographer credit pending. [Source](https://ewscripps.brightspotcdn.com/dims4/default/33ae0d9/2147483647/strip/true/crop/1320x716+0+0/resize/1280x694!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Fc8%2F88%2F63aefe3c480385512677a1742288%2F861b59d0-4882-40ec-9bef-5641fb2fb480.jpg).
+- `images/opening-boston-march.jpg` (1440×960): Via The Boston Globe · Photographer credit pending. [Source](https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/ARLVWIHTMFF54RGBUXU2ILA6B4.jpg?auth=52b5ba9dd561c345b8b1836583f7e743eface3f4e15e90b673734555986dfcb8&width=1440).
+- `images/opening-wpr-crowd.jpg` (850×478): Via World Politics Review · Photographer credit pending. [Source](https://www.worldpoliticsreview.com/wp-content/uploads/2026/02/trump-ice-immigration-deportations-minneapolis-02102026-1-850x478.jpg).
+- `images/newspaper-ice-badge.jpg` (748×390): Via Latino USA · Photographer credit pending. [Source](https://www.latinousa.org/wp-content/uploads/2017/03/ICE.jpg).
+- `images/newspaper-arrest.jpg` (678×452): User-supplied reference · Photographer credit pending. [Source](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYBzhmR0hdljS_dRzZjuMkaS3TrkZodN5l3ZhY5oqVnnpDpD48Qn9s48Kq&s=10).
+- `images/newspaper-la-times.jpg` (1200×800): Genaro Molina / Los Angeles Times. [Source](https://www.latimes.com/california/story/2025-08-10/california-was-center-stage-in-ice-raids-but-texas-and-florida-each-saw-more-immigration-arrests).
 
 The three paper mastheads and question headlines are original editorial previews. The main masthead is **The Enforcement Record**. Body copy and chart explanations remain marked placeholders. The introductory credits are now in the front-page footer.
 
@@ -115,3 +115,10 @@ Citizenship playback starts its 2.2-second cadence before rendering the initial 
 ## Resume after exploring the overview
 
 Opening a story from the newspaper saves that reading position for the current visit. Return restores that position and keyboard focus to the source link, keeps all chart selections, and queues the following story in the current chapter order. Continue opens that next question. Scrolling to the overview handoff fades into the same next question and skips the earlier live articles under fully black coverage, instead of restarting at the map. Returning does not restart the automatic first fade. Direct chapter/year navigation and explicit Explore links still open their requested stories. Reduced motion skips earlier articles at the end of the returned overview without animated overlays.
+
+
+## File organization
+
+The project root has one HTML entry point (`global-toleen-design.html`) and one main stylesheet (`website-design.css`). The stylesheet imports the three component styles from this folder before applying the newspaper rules. All images, including paper textures, are in `images/`. Dataset and vendor paths remain relative to the root HTML page.
+
+The obsolete root `index.html` and its `story.js` controller were removed. Original individual pages retain the former global styles in `individual/shared.css`; only their stylesheet references changed. Datasets, vendor libraries, and existing backups are retained.

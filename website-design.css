@@ -1,3 +1,8 @@
+/* Supporting chart styles load before the shared newspaper layout. */
+@import url("website-design/megan.css?v=6ddab6343e");
+@import url("website-design/shelby.css?v=16f014b8f8");
+@import url("website-design/charts.css?v=96f97397aa");
+
 /* Shared editorial layout and one rose-and-burgundy palette for every showcase chart. */
 :root { --paper: #f7f7f3; --ink: #000; --rule: #a5a5a0; font-size: 16px; color-scheme: light; }
 :root {
@@ -139,7 +144,7 @@ summary { cursor: pointer; }
 body, .detainer-story, .detainer-story .map-panel,
 #arrest-sankey .chart-frame, .faith-chart, .faith-chart .viz-root {
  background-color: var(--paper);
- background-image: url("paper-grain.svg");
+ background-image: url("website-design/images/paper-grain.svg");
 }
 #brian .editorial { position: static; }
 /* The edition index remains alongside the introduction below the lead photograph. */
@@ -257,7 +262,7 @@ body, .detainer-story, .detainer-story .map-panel,
 .newspaper-stage::before { content: ''; position: absolute; inset: 0; background: var(--paper); opacity: var(--assembly-paper-opacity,1); }
 .newspaper-stage > .intro-skip { position: absolute; top: 20px; right: 24px; z-index: 10; }
 .newspaper-sheets { position: absolute; inset: 0; }
-.paper-sheet { --sheet-x: 0vw; --sheet-y: 0svh; --sheet-angle: -1deg; position: absolute; left: 50%; top: 50%; width: 92vw; height: 96svh; margin: 0; padding: clamp(18px,2vw,32px); color: #000; background: var(--paper) url('paper-grain.svg'); border: 1px solid #666; box-shadow: 0 8px 36px #0005; display: grid; grid-template-rows: auto auto minmax(100px,1fr) auto auto; gap: 14px; transform: translate(-50%,-50%) translate(var(--sheet-x),var(--sheet-y)) rotate(var(--sheet-angle)); transform-origin: center center; }
+.paper-sheet { --sheet-x: 0vw; --sheet-y: 0svh; --sheet-angle: -1deg; position: absolute; left: 50%; top: 50%; width: 92vw; height: 96svh; margin: 0; padding: clamp(18px,2vw,32px); color: #000; background: var(--paper) url('website-design/images/paper-grain.svg'); border: 1px solid #666; box-shadow: 0 8px 36px #0005; display: grid; grid-template-rows: auto auto minmax(100px,1fr) auto auto; gap: 14px; transform: translate(-50%,-50%) translate(var(--sheet-x),var(--sheet-y)) rotate(var(--sheet-angle)); transform-origin: center center; }
 .paper-sheet:nth-child(1) { --sheet-x: -2vw; --sheet-angle: -3deg; z-index: 1; }
 .paper-sheet:nth-child(2) { --sheet-x: 2vw; --sheet-angle: 3deg; z-index: 2; }
 .paper-sheet:nth-child(3) { z-index: 3; }
@@ -294,7 +299,7 @@ body, .detainer-story, .detainer-story .map-panel,
 /* The real main paper overlaps the final pinned viewport and then continues in normal flow. */
 .front-page-reveal { position: relative; z-index: 2; display: flow-root; overflow: clip; }
 .report-introduction.intro-enhanced + .front-page-reveal { margin-top: -100svh; }
-.front-page-reveal .front-page { position: relative; z-index: 0; background: var(--paper) url('paper-grain.svg'); transform-origin: center top; }
+.front-page-reveal .front-page { position: relative; z-index: 0; background: var(--paper) url('website-design/images/paper-grain.svg'); transform-origin: center top; }
 .front-page-reveal .front-page::before { content: ''; position: absolute; inset: 0 -8px; z-index: -1; background: inherit; border: 1px solid #000; border-bottom: 0; pointer-events: none; }
 .report-introduction.intro-enhanced + .front-page-reveal .front-page { transform: var(--front-transform,none); }
 /* Documentary chapter photographs add context without narrowing the charts. */
@@ -334,7 +339,7 @@ body, .detainer-story, .detainer-story .map-panel,
 body { background-color: #e8e8e4; background-image: none; }
 #chapters, .site-footer {
  position: relative;
- background: var(--paper) url('paper-grain.svg');
+ background: var(--paper) url('website-design/images/paper-grain.svg');
  box-shadow: 0 0 0 7px var(--paper);
 }
 #chapters::before, .site-footer::before {
@@ -349,7 +354,7 @@ body { background-color: #e8e8e4; background-image: none; }
 .site-footer::before { top: -4px; bottom: -8px; border-bottom: 1px solid #000; }
 
 /* One editorial spread introduces all five articles; photographs and copy share the same rules. */
-.newspaper-overview { min-height: 100svh; padding: 24px 12px; background: var(--paper) url('paper-grain.svg'); }
+.newspaper-overview { min-height: 100svh; padding: 24px 12px; background: var(--paper) url('website-design/images/paper-grain.svg'); }
 .overview-masthead { border-block: 3px double #000; padding: 12px 0; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .overview-masthead p { margin: 0; font: bold clamp(22px, 2.8vw, 40px)/1.1 Georgia, serif; letter-spacing: -.04em; }
 .overview-masthead h2 { font: bold 14px/1.5 Arial, sans-serif; margin: 0; }
@@ -418,14 +423,14 @@ body { background-color: #e8e8e4; background-image: none; }
 .newspaper-journey #open-toleen .scene-copy { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
 .newspaper-journey #open-toleen:not(.is-journey-active) .scene-actions { display: none; }
 /* The black plane covers the entire viewport, including every paper edge, before the question appears. */
-.paper-zoom-layer { position: fixed; inset: 0; z-index: 60; background: var(--paper) url('paper-grain.svg'); pointer-events: none; overflow: clip; }
+.paper-zoom-layer { position: fixed; inset: 0; z-index: 60; background: var(--paper) url('website-design/images/paper-grain.svg'); pointer-events: none; overflow: clip; }
 .paper-zoom-layer::before { content: ''; position: absolute; inset: 8px; border: 1px solid #000; }
 .journey-miniature { position: absolute; inset: 0 16px auto; min-height: 0; padding-inline: 12px; transform-origin: center top; }
 .journey-miniature .overview-controls { visibility: visible; }
 .journey-black { position: absolute; inset: 0; z-index: 3; background: #000; opacity: 0; }
 .zoom-question { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 4; width: min(1100px, calc(100% - 64px)); max-height: calc(100% - 80px); margin: 0; color: #fff; background: transparent; text-align: center; font: 800 clamp(34px, 4.8vw, 76px)/1.1 Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif; letter-spacing: -.025em; overflow-wrap: anywhere; }
 /* Animate one inert article frame; the actual maps, paths, filters, and tooltips remain untransformed. */
-.zoom-article { position: absolute; z-index: 2; transform-origin: left top; background: var(--paper) url('paper-grain.svg'); border: 1px solid #000; padding: 24px; display: flex; flex-direction: column; overflow: clip; }
+.zoom-article { position: absolute; z-index: 2; transform-origin: left top; background: var(--paper) url('website-design/images/paper-grain.svg'); border: 1px solid #000; padding: 24px; display: flex; flex-direction: column; overflow: clip; }
 .ghost-masthead { font: bold clamp(24px, 3vw, 42px)/1.1 Georgia, serif; margin: 0 0 16px; padding-bottom: 12px; border-bottom: 3px double #000; }
 .ghost-headline { font: normal clamp(30px, 4vw, 58px)/1.1 Georgia, serif; margin: 0 0 24px; letter-spacing: -.035em; }
 .ghost-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,4fr); gap: 24px; }
@@ -477,7 +482,7 @@ body { background-color: #e8e8e4; background-image: none; }
 
 /* The zoom copy and the one live conclusion share the same frame, text rules, and paragraph layout. */
 #conclusion { display: block; min-height: 0; padding: 8px 0 0; }
-.conclusion-reading { width: calc(100% + 16px); margin-inline: -8px; min-height: calc(100svh - 16px); padding: 24px; border: 1px solid #000; background: var(--paper) url('paper-grain.svg'); display: flex; flex-direction: column; justify-content: flex-start; }
+.conclusion-reading { width: calc(100% + 16px); margin-inline: -8px; min-height: calc(100svh - 16px); padding: 24px; border: 1px solid #000; background: var(--paper) url('website-design/images/paper-grain.svg'); display: flex; flex-direction: column; justify-content: flex-start; }
 .conclusion-masthead { font: bold clamp(24px,3vw,42px)/1.1 Georgia,serif; margin: 0 0 16px; padding-bottom: 12px; border-bottom: 3px double #000; }
 .conclusion-reading > h2 { font: normal clamp(32px,5vw,64px)/1.1 Georgia,serif; letter-spacing: -.035em; max-width: none; margin: 0 0 24px; }
 .conclusion-reading .closing-columns { display: block; max-width: 80ch; width: 100%; margin-inline: auto; font: 20px/1.65 Georgia,serif; }
@@ -577,7 +582,7 @@ body { background-color: #e8e8e4; background-image: none; }
 
 /* Fade over an exact-size newspaper copy and its continuous side edges, without adding a smaller box. */
 .paper-zoom-layer.is-live-paper { background: var(--paper-surround); }
-.paper-zoom-layer.is-live-paper::before { inset: 0 8px; border-block: 0; background: var(--paper) url('paper-grain.svg'); }
+.paper-zoom-layer.is-live-paper::before { inset: 0 8px; border-block: 0; background: var(--paper) url('website-design/images/paper-grain.svg'); }
 /* The compact context photo replaces the former detailed explanation and its reserved empty space. */
 .map-context-photo { margin: 12px 0 0; }
 .map-context-photo img { height: clamp(100px,14svh,180px); max-height: 180px; object-fit: cover; object-position: center 12%; }
@@ -593,7 +598,7 @@ body { background-color: #e8e8e4; background-image: none; }
  .paper-zoom-layer.is-live-paper::before { inset-inline: 4px; }
  /* Only the map pins on narrow screens; its new photo flows between the map and historical years. */
  .detainer-story .map-column { display: contents; }
- .detainer-story .map-panel { position: sticky; top: 0; grid-column: 1 / -1; grid-row: 1; z-index: 4; background: var(--paper) url('paper-grain.svg'); }
+ .detainer-story .map-panel { position: sticky; top: 0; grid-column: 1 / -1; grid-row: 1; z-index: 4; background: var(--paper) url('website-design/images/paper-grain.svg'); }
  /* Leave room for the sticky Return/Next controls above the map's introductory reminder. */
  .detainer-story .map-panel { padding-top: 48px; }
  .detainer-story .map-context-photo { grid-column: 1 / -1; grid-row: 2; }
@@ -640,7 +645,7 @@ body { background-color: #e8e8e4; background-image: none; }
 .newspaper-journey .buffered-story { min-height: calc(var(--article-base-height,100svh) + 100svh); }
 .newspaper-journey .buffered-story > .article-reading { position: sticky; top: var(--article-reading-top,16px); }
 .newspaper-journey #return-brian, .newspaper-journey #return-faith,
-.newspaper-journey #return-megan, .newspaper-journey #return-shelby { background: var(--paper) url('paper-grain.svg'); }
+.newspaper-journey #return-megan, .newspaper-journey #return-shelby { background: var(--paper) url('website-design/images/paper-grain.svg'); }
 /* Shared exploration panels distinguish editable chart controls from newspaper copy. */
 #arrest-calendar { max-width: none; width: 100%; container-type: inline-size; container-name: calendar; }
 .chart-explore-controls { min-width: 0; margin: 14px 0 18px; padding: 16px; border: 1px solid var(--chart-rose-7); background: var(--chart-rose-1); color: #000; font-family: Arial, sans-serif; }
