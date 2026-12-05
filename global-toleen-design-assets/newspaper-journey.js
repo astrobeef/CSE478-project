@@ -59,6 +59,12 @@
     conclusionCopy.hidden = true;
     layer.append(miniature, ghost, conclusionCopy, black, question, creditMirror);
     document.body.append(layer);
+    const topButton = document.createElement('a');
+    topButton.className = 'credits-top-button';
+    topButton.href = '#top';
+    topButton.textContent = 'Return to front page ↑';
+    topButton.hidden = true;
+    document.body.append(topButton);
     for (const card of overview.querySelectorAll('[data-overview-story]')) {
         const key = card.dataset.overviewStory;
         const chapter = document.getElementById(key);
@@ -340,6 +346,7 @@
         paintBlack(fade, 0, '');
         creditMirror.style.opacity = String(names);
         layer.style.opacity = '1';
+        topButton.hidden = names < 0.5;
     }
 
     /* Remove every presentation layer before readers interact with the actual article. */
@@ -347,6 +354,7 @@
         active?.scene.classList.remove('is-journey-active');
         active = null;
         layer.hidden = true;
+        topButton.hidden = true;
         layer.classList.remove('is-live-paper', 'is-ending', 'is-conclusion-zoom');
         creditMirror.hidden = true;
         conclusionCopy.hidden = true;
@@ -609,6 +617,7 @@
 
     /* Keep real article controls visible when reached by keyboard; question skip links remain independent. */
     function revealFocusedContent(event) {
+        if (event.target === topButton) return;
         if (!event.target.closest('.paper-scene')) bypassCurrentScene();
     }
 
